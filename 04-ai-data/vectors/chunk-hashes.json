@@ -1,5 +1,5 @@
 {
-  "chunk_count": 233,
+  "chunk_count": 245,
   "chunks": {
     "constitution#c01": {
       "sha256": "d1879e7f6b786020f9b1cee0c910a6e8ee2b2643f2ab3bdb748e33ec3d2a5058",
@@ -379,6 +379,66 @@
     "tool-task-routing-matrix#c05": {
       "sha256": "58bd90b26a1bbe83376b2ff6820b38cd2200b073e810c4d187b4987768757779",
       "doc_id": "tool-task-routing-matrix",
+      "status": "proven"
+    },
+    "antigravity-chip-ai-research-guide#c01": {
+      "sha256": "c95bdbcdda59e7afc7a7d4b45e788d02077a151447e0b265fa87d6f2768961dc",
+      "doc_id": "antigravity-chip-ai-research-guide",
+      "status": "proven"
+    },
+    "antigravity-chip-ai-research-guide#c02": {
+      "sha256": "5751707ea187c1df2e19abf1ca6f896cc6d987ae7c485aadba6d6f6e6a0a5640",
+      "doc_id": "antigravity-chip-ai-research-guide",
+      "status": "proven"
+    },
+    "antigravity-chip-ai-research-guide#c03": {
+      "sha256": "c6787ee4345eceefef098d66650c70eda29531646106f62f5f02d9c4005920e2",
+      "doc_id": "antigravity-chip-ai-research-guide",
+      "status": "proven"
+    },
+    "antigravity-chip-ai-research-guide#c04": {
+      "sha256": "a9503eba88a61e8e669c1c45def9d17d77cc5f768ad7b143a2510c782716b62c",
+      "doc_id": "antigravity-chip-ai-research-guide",
+      "status": "proven"
+    },
+    "antigravity-chip-ai-research-guide#c05": {
+      "sha256": "72661d0c9f9c3dc55748cae93a628589681e28841b42530eb3f260babb5aa633",
+      "doc_id": "antigravity-chip-ai-research-guide",
+      "status": "proven"
+    },
+    "antigravity-chip-ai-research-guide#c06": {
+      "sha256": "315123b56155c634e221abb585ef6f336966b3d26e09b4638a020d68095ebffd",
+      "doc_id": "antigravity-chip-ai-research-guide",
+      "status": "proven"
+    },
+    "antigravity-chip-ai-research-guide#c07": {
+      "sha256": "55849abc9c3aac06e735929541352bbd96ee5d5c7588b3da11062f0e107c1a01",
+      "doc_id": "antigravity-chip-ai-research-guide",
+      "status": "proven"
+    },
+    "antigravity-chip-ai-research-guide#c08": {
+      "sha256": "0a8f969429b723147c966b7b23e1f531c3e8bd11344d18848decf3f1b9af5578",
+      "doc_id": "antigravity-chip-ai-research-guide",
+      "status": "proven"
+    },
+    "antigravity-chip-ai-research-guide#c09": {
+      "sha256": "ab69988bb671da9ff17ce9005a14a6166f99cccb55b5997135f512ff7234a680",
+      "doc_id": "antigravity-chip-ai-research-guide",
+      "status": "proven"
+    },
+    "antigravity-chip-ai-research-guide#c10": {
+      "sha256": "2d4a9c2d8c66ef4942a72a5e0def8674c883fb836ca00f5b681e2aa2fb53707c",
+      "doc_id": "antigravity-chip-ai-research-guide",
+      "status": "proven"
+    },
+    "antigravity-chip-ai-research-guide#c11": {
+      "sha256": "0a3ebbcb3e37ca3922b5112273244a0eb81a2b2fb6ebf084dbaa8c42c20c9bdb",
+      "doc_id": "antigravity-chip-ai-research-guide",
+      "status": "proven"
+    },
+    "antigravity-chip-ai-research-guide#c12": {
+      "sha256": "4a1fb75ebadcbef7c1d4b933c2d1874708ae9c126085abdc7a8fa536d4281ffb",
+      "doc_id": "antigravity-chip-ai-research-guide",
       "status": "proven"
     },
     "antigravity-killer-workflows#c01": {

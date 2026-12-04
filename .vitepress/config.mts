@@ -154,6 +154,7 @@ export default defineConfig({
           { text: '多工具黄金组合拳', link: '/02-curated-knowledge/01-routing-matrix/multi-tool-combo-patterns' },
           { text: 'Antigravity 概览与配置', link: '/02-curated-knowledge/02-tools/antigravity/antigravity-overview-and-setup' },
           { text: 'Antigravity 杀手工作流', link: '/02-curated-knowledge/02-tools/antigravity/antigravity-killer-workflows' },
+          { text: 'Antigravity 芯片与 AI 科研实践', link: '/02-curated-knowledge/02-tools/antigravity/antigravity-chip-ai-research-guide' },
           { text: 'Antigravity 避坑指南', link: '/02-curated-knowledge/02-tools/antigravity/antigravity-pitfalls' },
           { text: 'Claude Code 概览（主力编码）', link: '/02-curated-knowledge/02-tools/claude-code/claude-code-overview-and-setup' },
           { text: 'Claude Code 杀手工作流', link: '/02-curated-knowledge/02-tools/claude-code/claude-code-killer-workflows' },

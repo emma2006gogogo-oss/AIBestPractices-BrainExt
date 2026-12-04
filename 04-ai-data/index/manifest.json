@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "doc_count": 56,
+  "doc_count": 57,
   "documents": [
     {
       "id": "constitution",
@@ -598,6 +598,38 @@
       ],
       "trigger_summary": "v2.1 全局任务路由总表，明确 Claude Code 为日常主力编码引擎、NotebookLM 负责论文伴学、Antigravity 主导科研与超长上下文写作、Codex 负责异步验证审计、Grok 负责实时情报。",
       "approx_tokens": 1078
+    },
+    {
+      "id": "antigravity-chip-ai-research-guide",
+      "slug": "antigravity-chip-ai-research-guide",
+      "path": "02-curated-knowledge/02-tools/antigravity/antigravity-chip-ai-research-guide.md",
+      "title": "Google Antigravity 芯片与 AI 算法科研最佳实践（官方文档版）",
+      "layer": "curated-knowledge",
+      "doc_type": "tool-guide",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "scientific-research",
+        "paper-learning"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini"
+      ],
+      "tags": [
+        "antigravity",
+        "scientific-research",
+        "ai-chips",
+        "algorithms",
+        "official-docs",
+        "verification-loop",
+        "sandbox"
+      ],
+      "trigger_summary": "严格依据 Google Antigravity 官方文档整理芯片与 AI 算法科研最佳实践，涵盖官方能力边界、四端形态选型、Scientific Literature 插件、验证闭环、多智能体编排、.agents 定制体系与 IP 沙箱安全基线。",
+      "approx_tokens": 2600
     },
     {
       "id": "antigravity-killer-workflows",

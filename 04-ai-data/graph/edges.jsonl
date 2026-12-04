@@ -45,6 +45,13 @@
 {"source": "tool-task-routing-matrix", "target": "codex-overview-and-setup", "type": "RELATES_TO"}
 {"source": "tool-task-routing-matrix", "target": "grok-overview-and-workflows", "type": "RELATES_TO"}
 {"source": "tool-task-routing-matrix", "target": "notebooklm-overview-and-workflows", "type": "RELATES_TO"}
+{"source": "antigravity-chip-ai-research-guide", "target": "raw-google-antigravity-and-gemini-guide", "type": "DERIVED_FROM"}
+{"source": "antigravity-chip-ai-research-guide", "target": "template-research-agents-md", "type": "IMPLEMENTS"}
+{"source": "antigravity-chip-ai-research-guide", "target": "checklist-experiment-rigor", "type": "IMPLEMENTS"}
+{"source": "antigravity-chip-ai-research-guide", "target": "antigravity-overview-and-setup", "type": "RELATES_TO"}
+{"source": "antigravity-chip-ai-research-guide", "target": "antigravity-killer-workflows", "type": "RELATES_TO"}
+{"source": "antigravity-chip-ai-research-guide", "target": "antigravity-pitfalls", "type": "RELATES_TO"}
+{"source": "antigravity-chip-ai-research-guide", "target": "playbook-scientific-research", "type": "RELATES_TO"}
 {"source": "antigravity-killer-workflows", "target": "raw-google-antigravity-and-gemini-guide", "type": "DERIVED_FROM"}
 {"source": "antigravity-killer-workflows", "target": "case-multi-paper-world-model-synthesis", "type": "VALIDATED_BY"}
 {"source": "antigravity-killer-workflows", "target": "prompt-de-ai-slop-editor", "type": "RELATES_TO"}
