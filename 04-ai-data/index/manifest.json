@@ -1,0 +1,1798 @@
+{
+  "schema_version": "2.1",
+  "doc_count": 56,
+  "documents": [
+    {
+      "id": "constitution",
+      "slug": "constitution",
+      "path": "00-governance/constitution.md",
+      "title": "AIBestPractices-BrainExt 知识库宪章",
+      "layer": "governance",
+      "doc_type": "constitution",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code",
+        "codex",
+        "grok",
+        "notebooklm"
+      ],
+      "models": [
+        "claude",
+        "gpt-and-codex",
+        "gemini",
+        "grok",
+        "open-weights"
+      ],
+      "tags": [
+        "governance",
+        "architecture",
+        "lifecycle",
+        "progressive-disclosure"
+      ],
+      "trigger_summary": "定义 AIBestPractices-BrainExt 的五层正交架构、动静分离契约、五态演进机制、跨平台双链规范、渐进式披露协议与公开仓库红线。",
+      "approx_tokens": 940
+    },
+    {
+      "id": "kb-architecture-plan",
+      "slug": "kb-architecture-plan",
+      "path": "00-governance/kb-architecture-plan.md",
+      "title": "AIBestPractices-BrainExt 知识库完整规划与演进蓝图（v1.0 → v2.1）",
+      "layer": "governance",
+      "doc_type": "constitution",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code",
+        "codex",
+        "grok",
+        "notebooklm"
+      ],
+      "models": [
+        "claude",
+        "gpt-and-codex",
+        "gemini",
+        "grok",
+        "open-weights"
+      ],
+      "tags": [
+        "governance",
+        "architecture",
+        "planning",
+        "blueprint",
+        "progressive-disclosure"
+      ],
+      "trigger_summary": "完整留档 AIBestPractices-BrainExt 知识库从 v1.0 初始构想到 v2.0 五层正交架构与 AI 数据层设计，再到 v2.1 定稿方案的全部规划细节、协同矩阵与落地路线图。",
+      "approx_tokens": 5474
+    },
+    {
+      "id": "sop-deprecation-and-review",
+      "slug": "sop-deprecation-and-review",
+      "path": "00-governance/sops/sop-deprecation-and-review.md",
+      "title": "SOP：知识过期巡检与废弃归档流程",
+      "layer": "governance",
+      "doc_type": "sop",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code"
+      ],
+      "models": [
+        "claude",
+        "gemini"
+      ],
+      "tags": [
+        "sop",
+        "deprecation",
+        "lifecycle"
+      ],
+      "trigger_summary": "规范如何定期巡检超过 90 天未验证的文档，并将失效实践安全迁移至 99-deprecated 归档区。",
+      "approx_tokens": 324
+    },
+    {
+      "id": "sop-intake-and-curation",
+      "slug": "sop-intake-and-curation",
+      "path": "00-governance/sops/sop-intake-and-curation.md",
+      "title": "SOP：日常随手记入库与知识精炼流程",
+      "layer": "governance",
+      "doc_type": "sop",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code"
+      ],
+      "models": [
+        "claude",
+        "gemini"
+      ],
+      "tags": [
+        "sop",
+        "inbox",
+        "curation"
+      ],
+      "trigger_summary": "规范如何将日常灵感从 00-inbox 快速收集并提炼晋升为结构化的 proven 文档及可执行资产。",
+      "approx_tokens": 335
+    },
+    {
+      "id": "sop-public-release-checklist",
+      "slug": "sop-public-release-checklist",
+      "path": "00-governance/sops/sop-public-release-checklist.md",
+      "title": "SOP：GitHub Public 公开发布安全与合规审查",
+      "layer": "governance",
+      "doc_type": "sop",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "research-and-writing"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code",
+        "codex"
+      ],
+      "models": [
+        "claude",
+        "gpt-and-codex"
+      ],
+      "tags": [
+        "sop",
+        "security",
+        "open-source"
+      ],
+      "trigger_summary": "定义向 GitHub Public 仓库推送更新前的版权、脱敏、死链与 AI 数据层一致性审查流程。",
+      "approx_tokens": 241
+    },
+    {
+      "id": "raw-anthropic-claude-code-guide",
+      "slug": "raw-anthropic-claude-code-guide",
+      "path": "01-raw-sources/official-guides/anthropic/raw-anthropic-claude-code-guide.md",
+      "title": "Anthropic 官方指南指针：Claude Code、Agent 构建与提示词工程",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "scientific-research",
+        "data-analysis"
+      ],
+      "tools": [
+        "claude-code"
+      ],
+      "models": [
+        "claude"
+      ],
+      "tags": [
+        "official-guide",
+        "anthropic",
+        "claude-code"
+      ],
+      "trigger_summary": "汇总 Anthropic 官方关于 Claude Code 最佳实践、CLAUDE.md 记忆分层、Hooks/Subagents 与 Building Effective Agents 的核心官方原则与出处链接。",
+      "approx_tokens": 364
+    },
+    {
+      "id": "raw-google-antigravity-and-gemini-guide",
+      "slug": "raw-google-antigravity-and-gemini-guide",
+      "path": "01-raw-sources/official-guides/google/raw-google-antigravity-and-gemini-guide.md",
+      "title": "Google 官方指南指针：Antigravity、Gemini 长上下文与 NotebookLM",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity",
+        "notebooklm"
+      ],
+      "models": [
+        "gemini"
+      ],
+      "tags": [
+        "official-guide",
+        "google",
+        "antigravity",
+        "notebooklm",
+        "long-context"
+      ],
+      "trigger_summary": "汇总 Google Antigravity 官方文档 Sitemap（llms.txt）、Gemini 长上下文与多模态开发指南及 NotebookLM 官方文档指针。",
+      "approx_tokens": 394
+    },
+    {
+      "id": "raw-openai-codex-and-reasoning-guide",
+      "slug": "raw-openai-codex-and-reasoning-guide",
+      "path": "01-raw-sources/official-guides/openai/raw-openai-codex-and-reasoning-guide.md",
+      "title": "OpenAI 官方指南指针：Codex、AGENTS.md 与推理模型提示规范",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "scientific-research",
+        "data-analysis"
+      ],
+      "tools": [
+        "codex"
+      ],
+      "models": [
+        "gpt-and-codex"
+      ],
+      "tags": [
+        "official-guide",
+        "openai",
+        "codex",
+        "reasoning-models"
+      ],
+      "trigger_summary": "汇总 OpenAI 官方关于 Codex 沙箱执行、AGENTS.md 仓库指令标准及推理模型（o 系列 / GPT-5 系列）提示词原则的官方出处。",
+      "approx_tokens": 341
+    },
+    {
+      "id": "raw-xai-grok-guide",
+      "slug": "raw-xai-grok-guide",
+      "path": "01-raw-sources/official-guides/xai/raw-xai-grok-guide.md",
+      "title": "xAI 官方指南指针：Grok、Live Search 与 DeepSearch",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "paper-learning",
+        "product-design",
+        "research-and-writing"
+      ],
+      "tools": [
+        "grok"
+      ],
+      "models": [
+        "grok"
+      ],
+      "tags": [
+        "official-guide",
+        "xai",
+        "grok",
+        "live-search"
+      ],
+      "trigger_summary": "汇总 xAI 官方关于 Grok 模型系列、实时 X/Web 检索（Live Search）与深度检索（DeepSearch）的文档出处。",
+      "approx_tokens": 250
+    },
+    {
+      "id": "raw-chip-ai-systems-reading-list",
+      "slug": "raw-chip-ai-systems-reading-list",
+      "path": "01-raw-sources/papers-and-reports/chip-and-ai-systems/raw-chip-ai-systems-reading-list.md",
+      "title": "AI 芯片架构与算子系统核心论文元数据卡",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "paper-learning",
+        "scientific-research"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code",
+        "codex"
+      ],
+      "models": [
+        "gemini",
+        "gpt-and-codex"
+      ],
+      "tags": [
+        "papers",
+        "ai-chips",
+        "microarchitecture",
+        "kernels"
+      ],
+      "trigger_summary": "整理 Roofline 性能建模、IO 感知算子（FlashAttention）、NPU/TPU 脉动阵列微架构与大模型推理系统（PagedAttention）的公开论文元数据卡。",
+      "approx_tokens": 395
+    },
+    {
+      "id": "raw-embodied-world-models-reading-list",
+      "slug": "raw-embodied-world-models-reading-list",
+      "path": "01-raw-sources/papers-and-reports/embodied-and-world-models/raw-embodied-world-models-reading-list.md",
+      "title": "具身智能与世界模型核心论文元数据卡（VLA / Sim2Real / World Models）",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "paper-learning",
+        "scientific-research"
+      ],
+      "tools": [
+        "antigravity",
+        "notebooklm",
+        "grok"
+      ],
+      "models": [
+        "gemini",
+        "claude"
+      ],
+      "tags": [
+        "papers",
+        "embodied-ai",
+        "world-models",
+        "vla"
+      ],
+      "trigger_summary": "整理具身智能（VLA 策略、双系统控制、Sim2Real）与世界模型（潜空间动力学、交互式视频世界模拟）的公开论文元数据与链接。",
+      "approx_tokens": 510
+    },
+    {
+      "id": "raw-frontier-llm-reading-list",
+      "slug": "raw-frontier-llm-reading-list",
+      "path": "01-raw-sources/papers-and-reports/frontier-llms/raw-frontier-llm-reading-list.md",
+      "title": "前沿大模型必读论文与报告元数据卡（LLM / Reasoning / Agents）",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "paper-learning",
+        "scientific-research"
+      ],
+      "tools": [
+        "antigravity",
+        "notebooklm"
+      ],
+      "models": [
+        "claude",
+        "gpt-and-codex",
+        "gemini",
+        "open-weights"
+      ],
+      "tags": [
+        "papers",
+        "frontier-llms",
+        "reasoning",
+        "agents"
+      ],
+      "trigger_summary": "整理前沿大模型架构、Scaling Laws、推理强化学习（RLVR）与 Agent 评测的代表性论文元数据卡与公开链接（无全文 PDF）。",
+      "approx_tokens": 366
+    },
+    {
+      "id": "changelog-radar",
+      "slug": "changelog-radar",
+      "path": "02-curated-knowledge/00-inbox/changelog-radar.md",
+      "title": "工具与前沿模型特性雷达（Changelog Radar）",
+      "layer": "curated-knowledge",
+      "doc_type": "inbox",
+      "status": "experimental",
+      "confidence": "medium",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "research-and-writing"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code",
+        "codex",
+        "grok",
+        "notebooklm"
+      ],
+      "models": [
+        "claude",
+        "gpt-and-codex",
+        "gemini",
+        "grok",
+        "open-weights"
+      ],
+      "tags": [
+        "radar",
+        "changelog",
+        "evolution"
+      ],
+      "trigger_summary": "追踪工具与模型重大版本更新中“哪些新特性改变了旧最佳实践”，触发相关文档复核或废弃迁移。",
+      "approx_tokens": 316
+    },
+    {
+      "id": "quick-notes",
+      "slug": "quick-notes",
+      "path": "02-curated-knowledge/00-inbox/quick-notes.md",
+      "title": "日常随手记收件箱（Inbox）",
+      "layer": "curated-knowledge",
+      "doc_type": "inbox",
+      "status": "draft",
+      "confidence": "low",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code",
+        "codex",
+        "grok",
+        "notebooklm"
+      ],
+      "models": [
+        "claude",
+        "gpt-and-codex",
+        "gemini",
+        "grok",
+        "open-weights"
+      ],
+      "tags": [
+        "inbox",
+        "capture"
+      ],
+      "trigger_summary": "零摩擦收集日常踩坑、临时解法与灵感碎片，每周通过知识库管家 Skill 提炼归档。",
+      "approx_tokens": 227
+    },
+    {
+      "id": "model-capability-matrix",
+      "slug": "model-capability-matrix",
+      "path": "02-curated-knowledge/01-routing-matrix/model-capability-matrix.md",
+      "title": "前沿模型家族能力对比与路由矩阵",
+      "layer": "curated-knowledge",
+      "doc_type": "model-card",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code",
+        "codex",
+        "grok",
+        "notebooklm"
+      ],
+      "models": [
+        "claude",
+        "gpt-and-codex",
+        "gemini",
+        "grok",
+        "open-weights"
+      ],
+      "tags": [
+        "models",
+        "routing",
+        "comparison"
+      ],
+      "trigger_summary": "对比 Claude、GPT/Codex、Gemini、Grok 与开源权重模型（DeepSeek/Qwen）的核心优势区、上下文特性与典型误区。",
+      "approx_tokens": 530
+    },
+    {
+      "id": "multi-tool-combo-patterns",
+      "slug": "multi-tool-combo-patterns",
+      "path": "02-curated-knowledge/01-routing-matrix/multi-tool-combo-patterns.md",
+      "title": "高杠杆多工具协同组合拳（Multi-Tool Combo Patterns）",
+      "layer": "curated-knowledge",
+      "doc_type": "routing-matrix",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "research-and-writing"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code",
+        "codex",
+        "grok",
+        "notebooklm"
+      ],
+      "models": [
+        "claude",
+        "gpt-and-codex",
+        "gemini",
+        "grok"
+      ],
+      "tags": [
+        "multi-tool",
+        "workflow",
+        "cross-review"
+      ],
+      "trigger_summary": "总结四套经实战验证的跨工具协作模式，用工具间的结构互补消除单模型幻觉与盲区。",
+      "approx_tokens": 422
+    },
+    {
+      "id": "tool-task-routing-matrix",
+      "slug": "tool-task-routing-matrix",
+      "path": "02-curated-knowledge/01-routing-matrix/tool-task-routing-matrix.md",
+      "title": "全局路由决策矩阵：六大工作域 × 五大核心工具（v2.1）",
+      "layer": "curated-knowledge",
+      "doc_type": "routing-matrix",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code",
+        "codex",
+        "grok",
+        "notebooklm"
+      ],
+      "models": [
+        "claude",
+        "gpt-and-codex",
+        "gemini",
+        "grok",
+        "open-weights"
+      ],
+      "tags": [
+        "routing",
+        "decision-matrix",
+        "workflow"
+      ],
+      "trigger_summary": "v2.1 全局任务路由总表，明确 Claude Code 为日常主力编码引擎、NotebookLM 负责论文伴学、Antigravity 主导科研与超长上下文写作、Codex 负责异步验证审计、Grok 负责实时情报。",
+      "approx_tokens": 1078
+    },
+    {
+      "id": "antigravity-killer-workflows",
+      "slug": "antigravity-killer-workflows",
+      "path": "02-curated-knowledge/02-tools/antigravity/antigravity-killer-workflows.md",
+      "title": "Google Antigravity 杀手级工作流：科研插件流、超长上下文与多智能体编排",
+      "layer": "curated-knowledge",
+      "doc_type": "tool-guide",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini",
+        "claude"
+      ],
+      "tags": [
+        "antigravity",
+        "scientific-literature",
+        "swarm",
+        "boost",
+        "long-context"
+      ],
+      "trigger_summary": "详解 Antigravity 的六大高杠杆工作流，重点包含 Scientific Literature 科研文献全链路、/grill-me、/boost、/goal、/swarm、Browser 验证与百万上下文统筹。",
+      "approx_tokens": 754
+    },
+    {
+      "id": "antigravity-overview-and-setup",
+      "slug": "antigravity-overview-and-setup",
+      "path": "02-curated-knowledge/02-tools/antigravity/antigravity-overview-and-setup.md",
+      "title": "Google Antigravity：平台定位、四大界面与核心配置架构",
+      "layer": "curated-knowledge",
+      "doc_type": "tool-guide",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini",
+        "claude"
+      ],
+      "tags": [
+        "antigravity",
+        "setup",
+        "skills",
+        "mcp",
+        "sandbox"
+      ],
+      "trigger_summary": "梳理 Google Antigravity（App/CLI/IDE/SDK）的核心定位、Rules/Skills/Plugins/MCP 定制体系、Terminal Sandbox 与 Plan/Execute 协同架构。",
+      "approx_tokens": 488
+    },
+    {
+      "id": "antigravity-pitfalls",
+      "slug": "antigravity-pitfalls",
+      "path": "02-curated-knowledge/02-tools/antigravity/antigravity-pitfalls.md",
+      "title": "Google Antigravity 常见踩坑与避坑清单",
+      "layer": "curated-knowledge",
+      "doc_type": "tool-guide",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini",
+        "claude"
+      ],
+      "tags": [
+        "antigravity",
+        "pitfalls",
+        "sandbox"
+      ],
+      "trigger_summary": "总结 Antigravity 在工作区路径、终端沙箱、Subagent 隔离与浏览器验证中最高频的翻车点及预防策略。",
+      "approx_tokens": 381
+    },
+    {
+      "id": "claude-code-killer-workflows",
+      "slug": "claude-code-killer-workflows",
+      "path": "02-curated-knowledge/02-tools/claude-code/claude-code-killer-workflows.md",
+      "title": "Claude Code 杀手级工作流：主力编码、Worktree 并行与 Hooks 守护",
+      "layer": "curated-knowledge",
+      "doc_type": "tool-guide",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "data-analysis"
+      ],
+      "tools": [
+        "claude-code"
+      ],
+      "models": [
+        "claude"
+      ],
+      "tags": [
+        "claude-code",
+        "worktree",
+        "hooks",
+        "tdd",
+        "refactoring"
+      ],
+      "trigger_summary": "沉淀 Claude Code 作为主力编码引擎的四大高频实战流：Plan-Edit-Verify、Git Worktree 并行、Hooks 确定性门禁与论文公式对齐源码验证。",
+      "approx_tokens": 476
+    },
+    {
+      "id": "claude-code-overview-and-setup",
+      "slug": "claude-code-overview-and-setup",
+      "path": "02-curated-knowledge/02-tools/claude-code/claude-code-overview-and-setup.md",
+      "title": "Claude Code（编码主力）：定位、CLAUDE.md 分层与核心配置",
+      "layer": "curated-knowledge",
+      "doc_type": "tool-guide",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "scientific-research",
+        "data-analysis"
+      ],
+      "tools": [
+        "claude-code"
+      ],
+      "models": [
+        "claude"
+      ],
+      "tags": [
+        "claude-code",
+        "primary-coder",
+        "claude-md",
+        "hooks"
+      ],
+      "trigger_summary": "确立 Claude Code 为日常软件研发/工程编码主力引擎，详解分层 CLAUDE.md、权限配置、Hooks 与 MCP 工程基线。",
+      "approx_tokens": 393
+    },
+    {
+      "id": "claude-code-pitfalls",
+      "slug": "claude-code-pitfalls",
+      "path": "02-curated-knowledge/02-tools/claude-code/claude-code-pitfalls.md",
+      "title": "Claude Code 常见踩坑与上下文防腐指南",
+      "layer": "curated-knowledge",
+      "doc_type": "tool-guide",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "scientific-research"
+      ],
+      "tools": [
+        "claude-code"
+      ],
+      "models": [
+        "claude"
+      ],
+      "tags": [
+        "claude-code",
+        "pitfalls",
+        "context-rot"
+      ],
+      "trigger_summary": "总结 Claude Code 长会话上下文腐化、过度重构、测试断言弱化与配置膨胀等典型坑点。",
+      "approx_tokens": 300
+    },
+    {
+      "id": "codex-killer-workflows",
+      "slug": "codex-killer-workflows",
+      "path": "02-curated-knowledge/02-tools/codex/codex-killer-workflows.md",
+      "title": "OpenAI Codex 杀手级工作流：对抗式 Code Review 与自治测试闭环",
+      "layer": "curated-knowledge",
+      "doc_type": "tool-guide",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "scientific-research",
+        "data-analysis"
+      ],
+      "tools": [
+        "codex"
+      ],
+      "models": [
+        "gpt-and-codex"
+      ],
+      "tags": [
+        "codex",
+        "code-review",
+        "testing",
+        "ablations"
+      ],
+      "trigger_summary": "详解 Codex 的三大高收益场景：跨模型对抗式 Diff 审计、后台自治单测修复环以及科研消融实验自动化执行。",
+      "approx_tokens": 365
+    },
+    {
+      "id": "codex-overview-and-setup",
+      "slug": "codex-overview-and-setup",
+      "path": "02-curated-knowledge/02-tools/codex/codex-overview-and-setup.md",
+      "title": "OpenAI Codex：异步沙箱验证与异构代码审计定位",
+      "layer": "curated-knowledge",
+      "doc_type": "tool-guide",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "scientific-research",
+        "data-analysis"
+      ],
+      "tools": [
+        "codex"
+      ],
+      "models": [
+        "gpt-and-codex"
+      ],
+      "tags": [
+        "codex",
+        "sandbox",
+        "agents-md",
+        "async-execution"
+      ],
+      "trigger_summary": "定位 Codex 在个人栈中的角色——异步沙箱测试回归、批量迁移与对 Claude Code 产出的跨模型对抗审计。",
+      "approx_tokens": 350
+    },
+    {
+      "id": "codex-pitfalls",
+      "slug": "codex-pitfalls",
+      "path": "02-curated-knowledge/02-tools/codex/codex-pitfalls.md",
+      "title": "OpenAI Codex 常见踩坑与任务派发清单",
+      "layer": "curated-knowledge",
+      "doc_type": "tool-guide",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "scientific-research"
+      ],
+      "tools": [
+        "codex"
+      ],
+      "models": [
+        "gpt-and-codex"
+      ],
+      "tags": [
+        "codex",
+        "pitfalls"
+      ],
+      "trigger_summary": "梳理 Codex 在异步任务描述、测试命令缺失、沙箱网络限制与过度推理延迟上的常见踩坑。",
+      "approx_tokens": 218
+    },
+    {
+      "id": "grok-overview-and-workflows",
+      "slug": "grok-overview-and-workflows",
+      "path": "02-curated-knowledge/02-tools/grok/grok-overview-and-workflows.md",
+      "title": "Grok：X 实时情报雷达、作者一手解读与竞品口碑挖掘",
+      "layer": "curated-knowledge",
+      "doc_type": "tool-guide",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing"
+      ],
+      "tools": [
+        "grok"
+      ],
+      "models": [
+        "grok"
+      ],
+      "tags": [
+        "grok",
+        "deepsearch",
+        "real-time-intel",
+        "x-threads"
+      ],
+      "trigger_summary": "定义 Grok 在知识工作流中的“前哨情报官”角色：追踪论文作者 X Thread、开源复现坑点、实时行业争议与竞品真实槽点。",
+      "approx_tokens": 472
+    },
+    {
+      "id": "grok-pitfalls",
+      "slug": "grok-pitfalls",
+      "path": "02-curated-knowledge/02-tools/grok/grok-pitfalls.md",
+      "title": "Grok 常见踩坑与实时信源防噪守则",
+      "layer": "curated-knowledge",
+      "doc_type": "tool-guide",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "paper-learning",
+        "product-design",
+        "research-and-writing"
+      ],
+      "tools": [
+        "grok"
+      ],
+      "models": [
+        "grok"
+      ],
+      "tags": [
+        "grok",
+        "pitfalls",
+        "fact-checking"
+      ],
+      "trigger_summary": "规避社交媒体回音室、营销号转发失真、未核实基准传言与时效错位等 Grok 使用陷阱。",
+      "approx_tokens": 253
+    },
+    {
+      "id": "notebooklm-overview-and-workflows",
+      "slug": "notebooklm-overview-and-workflows",
+      "path": "02-curated-knowledge/02-tools/notebooklm/notebooklm-overview-and-workflows.md",
+      "title": "NotebookLM：零幻觉信源伴学、思维导图与深度播客流",
+      "layer": "curated-knowledge",
+      "doc_type": "tool-guide",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "paper-learning",
+        "research-and-writing",
+        "scientific-research"
+      ],
+      "tools": [
+        "notebooklm"
+      ],
+      "models": [
+        "gemini"
+      ],
+      "tags": [
+        "notebooklm",
+        "paper-learning",
+        "audio-overview",
+        "grounded-qa"
+      ],
+      "trigger_summary": "定位 NotebookLM 为科技论文与专题资料的“零幻觉伴学中枢”，通过严格信源溯源问答、思维导图与 Audio Overview 建立领域直觉。",
+      "approx_tokens": 445
+    },
+    {
+      "id": "notebooklm-pitfalls",
+      "slug": "notebooklm-pitfalls",
+      "path": "02-curated-knowledge/02-tools/notebooklm/notebooklm-pitfalls.md",
+      "title": "NotebookLM 常见踩坑与适用边界说明",
+      "layer": "curated-knowledge",
+      "doc_type": "tool-guide",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "paper-learning",
+        "research-and-writing"
+      ],
+      "tools": [
+        "notebooklm"
+      ],
+      "models": [
+        "gemini"
+      ],
+      "tags": [
+        "notebooklm",
+        "pitfalls"
+      ],
+      "trigger_summary": "明确 NotebookLM 的能力边界：非代码 IDE、非实时爬虫、不适合替代原文数学推导与低信噪比二手资料堆砌。",
+      "approx_tokens": 251
+    },
+    {
+      "id": "model-claude-best-practices",
+      "slug": "model-claude-best-practices",
+      "path": "02-curated-knowledge/03-models/claude/model-claude-best-practices.md",
+      "title": "Claude 系列模型最佳实践卡",
+      "layer": "curated-knowledge",
+      "doc_type": "model-card",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "scientific-research",
+        "research-and-writing",
+        "data-analysis"
+      ],
+      "tools": [
+        "claude-code",
+        "antigravity"
+      ],
+      "models": [
+        "claude"
+      ],
+      "tags": [
+        "claude",
+        "xml-tags",
+        "coding",
+        "prompting"
+      ],
+      "trigger_summary": "总结 Claude 系列在主力编码、长程工具调用与高质感中文写作中的提示词结构、上下文控制与避坑心法。",
+      "approx_tokens": 337
+    },
+    {
+      "id": "model-gemini-best-practices",
+      "slug": "model-gemini-best-practices",
+      "path": "02-curated-knowledge/03-models/gemini/model-gemini-best-practices.md",
+      "title": "Gemini 系列模型最佳实践卡（超长上下文与原生多模态）",
+      "layer": "curated-knowledge",
+      "doc_type": "model-card",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing",
+        "software-engineering"
+      ],
+      "tools": [
+        "antigravity",
+        "notebooklm"
+      ],
+      "models": [
+        "gemini"
+      ],
+      "tags": [
+        "gemini",
+        "long-context",
+        "multimodal",
+        "scientific-research"
+      ],
+      "trigger_summary": "沉淀 Gemini 系列在百万级长上下文统合、原生多模态（论文架构图/波形/芯片 Spec）与科研多视角推演中的调优方法。",
+      "approx_tokens": 432
+    },
+    {
+      "id": "model-gpt-codex-best-practices",
+      "slug": "model-gpt-codex-best-practices",
+      "path": "02-curated-knowledge/03-models/gpt-and-codex/model-gpt-codex-best-practices.md",
+      "title": "GPT & Codex 推理模型最佳实践卡",
+      "layer": "curated-knowledge",
+      "doc_type": "model-card",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "scientific-research",
+        "data-analysis"
+      ],
+      "tools": [
+        "codex",
+        "antigravity"
+      ],
+      "models": [
+        "gpt-and-codex"
+      ],
+      "tags": [
+        "gpt",
+        "codex",
+        "reasoning-models",
+        "prompting"
+      ],
+      "trigger_summary": "总结 GPT 与 Codex 推理模型的正确打开方式：目标导向提示、定界符隔离上下文、高难度理论推演与代码对抗审计。",
+      "approx_tokens": 309
+    },
+    {
+      "id": "model-grok-best-practices",
+      "slug": "model-grok-best-practices",
+      "path": "02-curated-knowledge/03-models/grok/model-grok-best-practices.md",
+      "title": "Grok 系列模型最佳实践卡（实时信号与反共识探测）",
+      "layer": "curated-knowledge",
+      "doc_type": "model-card",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "paper-learning",
+        "product-design",
+        "research-and-writing"
+      ],
+      "tools": [
+        "grok"
+      ],
+      "models": [
+        "grok"
+      ],
+      "tags": [
+        "grok",
+        "real-time",
+        "social-signal"
+      ],
+      "trigger_summary": "总结 Grok 模型在实时 X/Web 情报检索、技术路线争议探测与一手链接溯源上的提示词技巧。",
+      "approx_tokens": 236
+    },
+    {
+      "id": "model-open-weights-best-practices",
+      "slug": "model-open-weights-best-practices",
+      "path": "02-curated-knowledge/03-models/open-weights/model-open-weights-best-practices.md",
+      "title": "开源权重模型最佳实践卡（DeepSeek / Qwen 家族）",
+      "layer": "curated-knowledge",
+      "doc_type": "model-card",
+      "status": "experimental",
+      "confidence": "medium",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "scientific-research",
+        "data-analysis"
+      ],
+      "tools": [
+        "claude-code",
+        "codex"
+      ],
+      "models": [
+        "open-weights"
+      ],
+      "tags": [
+        "open-weights",
+        "deepseek",
+        "qwen",
+        "local-inference"
+      ],
+      "trigger_summary": "梳理 DeepSeek、Qwen 等开源权重模型在本地隐私部署、高频低成本批处理与算法基线对照中的使用策略。",
+      "approx_tokens": 295
+    },
+    {
+      "id": "playbook-data-analysis",
+      "slug": "playbook-data-analysis",
+      "path": "02-curated-knowledge/04-domain-playbooks/data-analysis/playbook-data-analysis.md",
+      "title": "工作域 Playbook：可复现数据分析与指标归因",
+      "layer": "curated-knowledge",
+      "doc_type": "domain-playbook",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "data-analysis"
+      ],
+      "tools": [
+        "claude-code",
+        "codex",
+        "antigravity"
+      ],
+      "models": [
+        "claude",
+        "gpt-and-codex",
+        "gemini"
+      ],
+      "tags": [
+        "playbook",
+        "data-analysis",
+        "reproducibility",
+        "duckdb"
+      ],
+      "trigger_summary": "确立“严禁大模型心算统计量”铁律：由 Claude Code（主力）/ Codex 编写本地可复现 Python/DuckDB 脚本计算统计检验与图表，再由 Antigravity 生成可视化洞察与归因。",
+      "approx_tokens": 362
+    },
+    {
+      "id": "playbook-paper-learning",
+      "slug": "playbook-paper-learning",
+      "path": "02-curated-knowledge/04-domain-playbooks/paper-learning/playbook-paper-learning.md",
+      "title": "工作域 Playbook：科技论文学习（前沿大模型 / 具身智能 / 世界模型）",
+      "layer": "curated-knowledge",
+      "doc_type": "domain-playbook",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "paper-learning"
+      ],
+      "tools": [
+        "grok",
+        "notebooklm",
+        "antigravity",
+        "claude-code"
+      ],
+      "models": [
+        "gemini",
+        "claude",
+        "grok"
+      ],
+      "tags": [
+        "playbook",
+        "paper-learning",
+        "notebooklm",
+        "scientific-literature",
+        "world-models"
+      ],
+      "trigger_summary": "构建“Grok 抓一手社区情报 -> NotebookLM 零幻觉伴学播客 -> Antigravity Scientific Literature 与百万上下文对比精读 -> Claude Code 源码映射复现”的四阶学习闭环。",
+      "approx_tokens": 575
+    },
+    {
+      "id": "playbook-product-design",
+      "slug": "playbook-product-design",
+      "path": "02-curated-knowledge/04-domain-playbooks/product-design/playbook-product-design.md",
+      "title": "工作域 Playbook：产品设计与原型验证",
+      "layer": "curated-knowledge",
+      "doc_type": "domain-playbook",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "product-design"
+      ],
+      "tools": [
+        "antigravity",
+        "grok"
+      ],
+      "models": [
+        "claude",
+        "gemini",
+        "grok"
+      ],
+      "tags": [
+        "playbook",
+        "product-design",
+        "grill-me",
+        "prototype"
+      ],
+      "trigger_summary": "结合 Antigravity /grill-me 压力测试、Grok 竞品真实用户槽点挖掘与交互式 HTML 原型/PRD 快速验证的产品设计工作流。",
+      "approx_tokens": 335
+    },
+    {
+      "id": "playbook-research-and-writing",
+      "slug": "playbook-research-and-writing",
+      "path": "02-curated-knowledge/04-domain-playbooks/research-and-writing/playbook-research-and-writing.md",
+      "title": "工作域 Playbook：深度调研与高质量长文写作",
+      "layer": "curated-knowledge",
+      "doc_type": "domain-playbook",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "research-and-writing"
+      ],
+      "tools": [
+        "antigravity",
+        "grok",
+        "notebooklm"
+      ],
+      "models": [
+        "gemini",
+        "claude",
+        "grok"
+      ],
+      "tags": [
+        "playbook",
+        "research-and-writing",
+        "long-context",
+        "anti-slop"
+      ],
+      "trigger_summary": "以 Google Antigravity 超长上下文为全局统合与成文中枢，协同 Grok 实时情报、01-raw-sources 权威报告与去 AI 腔精修流完成高质量深度输出。",
+      "approx_tokens": 545
+    },
+    {
+      "id": "playbook-scientific-research",
+      "slug": "playbook-scientific-research",
+      "path": "02-curated-knowledge/04-domain-playbooks/scientific-research/playbook-scientific-research.md",
+      "title": "工作域 Playbook：科学研究（AI 芯片架构与前沿算法）",
+      "layer": "curated-knowledge",
+      "doc_type": "domain-playbook",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "scientific-research"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code",
+        "codex"
+      ],
+      "models": [
+        "gemini",
+        "gpt-and-codex",
+        "claude",
+        "open-weights"
+      ],
+      "tags": [
+        "playbook",
+        "scientific-research",
+        "ai-chips",
+        "algorithms",
+        "boost",
+        "goal"
+      ],
+      "trigger_summary": "深度融入 Google Antigravity 科研能力（Science 插件生态、/boost、/goal、run_workflow、超长多模态上下文）与高阶推理模型，结合 Claude Code / Codex 完成芯片微架构与 AI 算法科研闭环。",
+      "approx_tokens": 728
+    },
+    {
+      "id": "playbook-software-engineering",
+      "slug": "playbook-software-engineering",
+      "path": "02-curated-knowledge/04-domain-playbooks/software-engineering/playbook-software-engineering.md",
+      "title": "工作域 Playbook：软件研发与工程编码",
+      "layer": "curated-knowledge",
+      "doc_type": "domain-playbook",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering"
+      ],
+      "tools": [
+        "claude-code",
+        "antigravity",
+        "codex"
+      ],
+      "models": [
+        "claude",
+        "gpt-and-codex",
+        "gemini"
+      ],
+      "tags": [
+        "playbook",
+        "software-engineering",
+        "claude-code",
+        "cross-review"
+      ],
+      "trigger_summary": "定义以 Claude Code 为日常主力编码引擎、Google Antigravity 负责架构规划与 UI 验证、Codex 负责异步单测与跨模型审计的工程闭环。",
+      "approx_tokens": 554
+    },
+    {
+      "id": "case-cross-model-code-review",
+      "slug": "case-cross-model-code-review",
+      "path": "02-curated-knowledge/05-case-studies/case-cross-model-code-review.md",
+      "title": "战例复盘：Claude Code 主力实现 + Codex 跨模型对抗审计",
+      "layer": "curated-knowledge",
+      "doc_type": "case-study",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering"
+      ],
+      "tools": [
+        "claude-code",
+        "codex",
+        "antigravity"
+      ],
+      "models": [
+        "claude",
+        "gpt-and-codex"
+      ],
+      "tags": [
+        "case-study",
+        "cross-review",
+        "concurrency"
+      ],
+      "trigger_summary": "复盘在增量缓存与并发索引任务中，如何用 Claude Code 主力编码后再交由 Codex 带着红队提示词抓出隐蔽并发与幂等性漏洞。",
+      "approx_tokens": 394
+    },
+    {
+      "id": "case-multi-paper-world-model-synthesis",
+      "slug": "case-multi-paper-world-model-synthesis",
+      "path": "02-curated-knowledge/05-case-studies/case-multi-paper-world-model-synthesis.md",
+      "title": "战例复盘：世界模型论文集群四阶精读（Grok → NotebookLM → Antigravity → Claude Code）",
+      "layer": "curated-knowledge",
+      "doc_type": "case-study",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "paper-learning",
+        "scientific-research"
+      ],
+      "tools": [
+        "grok",
+        "notebooklm",
+        "antigravity",
+        "claude-code"
+      ],
+      "models": [
+        "gemini",
+        "claude",
+        "grok"
+      ],
+      "tags": [
+        "case-study",
+        "world-models",
+        "paper-learning",
+        "scientific-literature"
+      ],
+      "trigger_summary": "完整演练如何用四阶闭环高效吃透 DreamerV3、JEPA、Genie 与 Cosmos 等世界模型论文集群，并核验公式与开源实现差异。",
+      "approx_tokens": 399
+    },
+    {
+      "id": "deprecated-manual-cot-for-reasoning-models",
+      "slug": "deprecated-manual-cot-for-reasoning-models",
+      "path": "02-curated-knowledge/99-deprecated/deprecated-manual-cot-for-reasoning-models.md",
+      "title": "已废弃实践：对现代推理模型使用“一步步思考”手动 CoT 脚手架",
+      "layer": "curated-knowledge",
+      "doc_type": "deprecated",
+      "status": "deprecated",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "scientific-research"
+      ],
+      "tools": [
+        "codex",
+        "antigravity"
+      ],
+      "models": [
+        "gpt-and-codex",
+        "gemini"
+      ],
+      "tags": [
+        "deprecated",
+        "cot",
+        "reasoning-models"
+      ],
+      "trigger_summary": "历史“Let's think step by step”及冗长手写思维链示范在原生推理模型上已成负优化，正式废弃并由目标导向提示规范替代。",
+      "approx_tokens": 259
+    },
+    {
+      "id": "checklist-experiment-rigor",
+      "slug": "checklist-experiment-rigor",
+      "path": "03-reusable-assets/checklists/checklist-experiment-rigor.md",
+      "title": "核查清单：科研实验与数据分析严谨性门禁",
+      "layer": "reusable-assets",
+      "doc_type": "checklist",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "scientific-research",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code",
+        "codex"
+      ],
+      "models": [],
+      "tags": [
+        "checklist",
+        "scientific-research",
+        "data-analysis",
+        "reproducibility"
+      ],
+      "trigger_summary": "防范数值心算幻觉、数据泄漏、基线不公与遗漏失败实验的科研与分析核查清单。",
+      "approx_tokens": 237
+    },
+    {
+      "id": "checklist-pr-merge-gate",
+      "slug": "checklist-pr-merge-gate",
+      "path": "03-reusable-assets/checklists/checklist-pr-merge-gate.md",
+      "title": "核查清单：代码合入（PR Merge）质量门禁",
+      "layer": "reusable-assets",
+      "doc_type": "checklist",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering"
+      ],
+      "tools": [
+        "claude-code",
+        "codex",
+        "antigravity"
+      ],
+      "models": [],
+      "tags": [
+        "checklist",
+        "code-review",
+        "qa"
+      ],
+      "trigger_summary": "主力编码完成后合并主干前的必查清单，防止测试断言弱化、幽灵依赖与 UI 未实测合入。",
+      "approx_tokens": 246
+    },
+    {
+      "id": "checklist-public-publish-gate",
+      "slug": "checklist-public-publish-gate",
+      "path": "03-reusable-assets/checklists/checklist-public-publish-gate.md",
+      "title": "核查清单：GitHub Public 公开发布安全与版权门禁",
+      "layer": "reusable-assets",
+      "doc_type": "checklist",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "research-and-writing"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code",
+        "codex"
+      ],
+      "models": [],
+      "tags": [
+        "checklist",
+        "security",
+        "public-release"
+      ],
+      "trigger_summary": "面向 GitHub Public 仓库推送与公开发文前的脱敏、版权、链接及索引同步最终核查清单。",
+      "approx_tokens": 201
+    },
+    {
+      "id": "template-coding-agents-md",
+      "slug": "template-coding-agents-md",
+      "path": "03-reusable-assets/project-configs/template-coding-agents-md.md",
+      "title": "项目配置模板：软件研发 / 工程编码（AGENTS.md & CLAUDE.md）",
+      "layer": "reusable-assets",
+      "doc_type": "project-config",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering"
+      ],
+      "tools": [
+        "claude-code",
+        "antigravity",
+        "codex"
+      ],
+      "models": [],
+      "tags": [
+        "template",
+        "agents-md",
+        "claude-md"
+      ],
+      "trigger_summary": "面向工程编码仓库的精简高信噪比 AGENTS.md / CLAUDE.md 起始模板，确立 Claude Code 主力编码、Antigravity 规划/UI、Codex 审计分工。",
+      "approx_tokens": 247
+    },
+    {
+      "id": "template-research-agents-md",
+      "slug": "template-research-agents-md",
+      "path": "03-reusable-assets/project-configs/template-research-agents-md.md",
+      "title": "项目配置模板：科学研究与芯片/算法实验（AGENTS.md）",
+      "layer": "reusable-assets",
+      "doc_type": "project-config",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "scientific-research",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code",
+        "codex"
+      ],
+      "models": [],
+      "tags": [
+        "template",
+        "scientific-research",
+        "reproducibility"
+      ],
+      "trigger_summary": "面向芯片微架构、算子优化与 AI 算法实验仓库的 AGENTS.md 模板，强调随机种子固定、基线对照与严禁编造实验指标。",
+      "approx_tokens": 239
+    },
+    {
+      "id": "template-writing-agents-md",
+      "slug": "template-writing-agents-md",
+      "path": "03-reusable-assets/project-configs/template-writing-agents-md.md",
+      "title": "项目配置模板：深度调研与长文写作仓库（AGENTS.md）",
+      "layer": "reusable-assets",
+      "doc_type": "project-config",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "research-and-writing"
+      ],
+      "tools": [
+        "antigravity",
+        "grok",
+        "notebooklm"
+      ],
+      "models": [],
+      "tags": [
+        "template",
+        "research-and-writing",
+        "citations"
+      ],
+      "trigger_summary": "面向长篇行业/技术研报与综述写作仓库的 AGENTS.md 模板，约束信源目录隔离、长上下文全量引用与去 AI 腔风格要求。",
+      "approx_tokens": 188
+    },
+    {
+      "id": "prompt-cross-model-review",
+      "slug": "prompt-cross-model-review",
+      "path": "03-reusable-assets/prompts/prompt-cross-model-review.md",
+      "title": "元提示词：跨模型红队对抗式 Code Review",
+      "layer": "reusable-assets",
+      "doc_type": "prompt",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "scientific-research"
+      ],
+      "tools": [
+        "codex",
+        "antigravity"
+      ],
+      "models": [
+        "gpt-and-codex",
+        "gemini"
+      ],
+      "tags": [
+        "prompt",
+        "code-review",
+        "red-team"
+      ],
+      "trigger_summary": "专用于由 Codex 或异构模型对 Claude Code 产出的 Git Diff 执行只找真 Bug、禁讲客套话的红队审计提示词。",
+      "approx_tokens": 247
+    },
+    {
+      "id": "prompt-de-ai-slop-editor",
+      "slug": "prompt-de-ai-slop-editor",
+      "path": "03-reusable-assets/prompts/prompt-de-ai-slop-editor.md",
+      "title": "元提示词：深度长文去 AI 腔精修编辑器",
+      "layer": "reusable-assets",
+      "doc_type": "prompt",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "research-and-writing",
+        "product-design"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code"
+      ],
+      "models": [
+        "claude",
+        "gemini"
+      ],
+      "tags": [
+        "prompt",
+        "writing",
+        "editing"
+      ],
+      "trigger_summary": "清除长篇调研报告与技术文章中的空洞模板套话、伪平衡排比与无证据形容词，提升信息密度与可读性。",
+      "approx_tokens": 265
+    },
+    {
+      "id": "prompt-paper-critical-reading",
+      "slug": "prompt-paper-critical-reading",
+      "path": "03-reusable-assets/prompts/prompt-paper-critical-reading.md",
+      "title": "元提示词：科技论文集群批判性精读与谱系对比",
+      "layer": "reusable-assets",
+      "doc_type": "prompt",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "paper-learning",
+        "scientific-research"
+      ],
+      "tools": [
+        "antigravity",
+        "notebooklm"
+      ],
+      "models": [
+        "gemini",
+        "claude"
+      ],
+      "tags": [
+        "prompt",
+        "paper-learning",
+        "synthesis"
+      ],
+      "trigger_summary": "面向 Gemini 超长上下文与 Antigravity Scientific Literature 的多篇论文对比精读、隐藏假设挖掘与公式核查提示词。",
+      "approx_tokens": 310
+    },
+    {
+      "id": "prompt-research-hypothesis-stress-test",
+      "slug": "prompt-research-hypothesis-stress-test",
+      "path": "03-reusable-assets/prompts/prompt-research-hypothesis-stress-test.md",
+      "title": "元提示词：芯片与算法科研假设压力测试",
+      "layer": "reusable-assets",
+      "doc_type": "prompt",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "scientific-research"
+      ],
+      "tools": [
+        "antigravity",
+        "codex"
+      ],
+      "models": [
+        "gpt-and-codex",
+        "gemini"
+      ],
+      "tags": [
+        "prompt",
+        "scientific-research",
+        "ai-chips",
+        "roofline"
+      ],
+      "trigger_summary": "面向 AI 芯片微架构与算法创新的严密反驳与定量边界核查提示词，防伪创新与盲目调参。",
+      "approx_tokens": 247
+    },
+    {
+      "id": "skill-kb-steward",
+      "slug": "skill-kb-steward",
+      "path": "03-reusable-assets/skills/kb-steward/SKILL.md",
+      "title": "Skill：AIBestPractices-BrainExt 知识库管家",
+      "layer": "reusable-assets",
+      "doc_type": "skill",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity",
+        "claude-code",
+        "codex"
+      ],
+      "models": [
+        "claude",
+        "gemini"
+      ],
+      "tags": [
+        "skill",
+        "governance",
+        "maintenance"
+      ],
+      "trigger_summary": "知识库日常维护专用 Skill，覆盖口述记入 Inbox、提炼晋升、过期废弃、为新项目生成定制 AGENTS.md 及重编 04-ai-data。",
+      "approx_tokens": 422
+    },
+    {
+      "id": "skill-paper-deep-dive",
+      "slug": "skill-paper-deep-dive",
+      "path": "03-reusable-assets/skills/paper-deep-dive/SKILL.md",
+      "title": "Skill：四阶科技论文集群精读流水线",
+      "layer": "reusable-assets",
+      "doc_type": "skill",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-04",
+      "domains": [
+        "paper-learning",
+        "scientific-research"
+      ],
+      "tools": [
+        "grok",
+        "notebooklm",
+        "antigravity",
+        "claude-code"
+      ],
+      "models": [
+        "gemini",
+        "claude",
+        "grok"
+      ],
+      "tags": [
+        "skill",
+        "paper-learning",
+        "scientific-literature"
+      ],
+      "trigger_summary": "封装前沿大模型、具身智能、世界模型与 AI 芯片论文的四阶伴学精读与源码核验流程。",
+      "approx_tokens": 313
+    }
+  ]
+}

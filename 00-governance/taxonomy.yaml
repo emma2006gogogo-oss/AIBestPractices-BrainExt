@@ -1,0 +1,67 @@
+version: "2.1"
+stale_after_days: 90
+
+layers:
+  - governance
+  - raw-sources
+  - curated-knowledge
+  - reusable-assets
+  - ai-data
+
+doc_types:
+  - constitution
+  - sop
+  - raw-source
+  - inbox
+  - routing-matrix
+  - tool-guide
+  - model-card
+  - domain-playbook
+  - case-study
+  - deprecated
+  - skill
+  - project-config
+  - prompt
+  - checklist
+
+statuses:
+  - draft
+  - experimental
+  - proven
+  - stale
+  - deprecated
+
+confidence_levels:
+  - high
+  - medium
+  - low
+
+tools:
+  - antigravity
+  - claude-code
+  - codex
+  - grok
+  - notebooklm
+
+model_families:
+  - claude
+  - gpt-and-codex
+  - gemini
+  - grok
+  - open-weights
+
+domains:
+  - software-engineering
+  - paper-learning
+  - scientific-research
+  - product-design
+  - research-and-writing
+  - data-analysis
+
+edge_types:
+  - DERIVED_FROM
+  - VALIDATED_BY
+  - SUPERSEDES
+  - CONFLICTS_WITH
+  - IMPLEMENTS
+  - RELATES_TO

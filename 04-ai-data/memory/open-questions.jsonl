@@ -1,0 +1,1 @@
+{"id": "model-open-weights-best-practices#oq1", "source_doc": "model-open-weights-best-practices", "status": "experimental", "domains": ["software-engineering", "scientific-research", "data-analysis"], "question": "持续评估本地 FP8/INT4 推理框架在长上下文（>64K）下的代码补全精度退化阈值。"}

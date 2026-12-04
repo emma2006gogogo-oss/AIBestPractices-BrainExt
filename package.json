@@ -1,0 +1,17 @@
+{
+  "name": "ai-best-practices-brain-ext",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Dual-consumer (Human + AI) best practices knowledge base for frontier AI tools and models.",
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview",
+    "kb:validate": "python3 00-governance/scripts/validate_kb.py",
+    "kb:build": "python3 00-governance/scripts/build_ai_layer.py",
+    "kb:check": "python3 00-governance/scripts/build_ai_layer.py --check"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}

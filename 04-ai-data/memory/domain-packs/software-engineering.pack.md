@@ -1,0 +1,36 @@
+# Domain Memory Pack: 软件研发 / 工程编码 (Software Engineering)
+
+> 自动编译的高密度工作域记忆包（仅供 AI 极速加载，严禁手改）。`domain: software-engineering`
+
+## 核心 Playbook：`playbook-software-engineering` (`02-curated-knowledge/04-domain-playbooks/software-engineering/playbook-software-engineering.md`)
+- **定位**：定义以 Claude Code 为日常主力编码引擎、Google Antigravity 负责架构规划与 UI 验证、Codex 负责异步单测与跨模型审计的工程闭环。
+- **主力编码确立**：**Claude Code** 是日常核心代码实现、复杂仓库级重构、终端深潜调试、Hooks 自动化守护与 Git Worktree 多线并行的**主力引擎（Primary Workhorse）**。
+- **规划与 UI 闭环**：**Google Antigravity** 承担 `/grill-me` 需求澄清、Plan/Execute 架构设计、Browser Subagent 真实网页/前端交互验证与 `/swarm` 复杂协同。
+- **异步验证与异构审计**：**Codex** 负责隔离沙箱内跑通长耗单测回归，并对 Claude Code 产出的核心 Diff 进行跨模型对抗式 Code Review。
+
+## 关联工具、路由与实战指南（按 `kb_query.py digest <slug>` 按需下钻）
+- `case-cross-model-code-review` (proven, `02-curated-knowledge/05-case-studies/case-cross-model-code-review.md`): 复盘在增量缓存与并发索引任务中，如何用 Claude Code 主力编码后再交由 Codex 带着红队提示词抓出隐蔽并发与幂等性漏洞。
+- `claude-code-pitfalls` (proven, `02-curated-knowledge/02-tools/claude-code/claude-code-pitfalls.md`): 总结 Claude Code 长会话上下文腐化、过度重构、测试断言弱化与配置膨胀等典型坑点。
+- `codex-pitfalls` (proven, `02-curated-knowledge/02-tools/codex/codex-pitfalls.md`): 梳理 Codex 在异步任务描述、测试命令缺失、沙箱网络限制与过度推理延迟上的常见踩坑。
+- `claude-code-overview-and-setup` (proven, `02-curated-knowledge/02-tools/claude-code/claude-code-overview-and-setup.md`): 确立 Claude Code 为日常软件研发/工程编码主力引擎，详解分层 CLAUDE.md、权限配置、Hooks 与 MCP 工程基线。
+- `codex-killer-workflows` (proven, `02-curated-knowledge/02-tools/codex/codex-killer-workflows.md`): 详解 Codex 的三大高收益场景：跨模型对抗式 Diff 审计、后台自治单测修复环以及科研消融实验自动化执行。
+- `codex-overview-and-setup` (proven, `02-curated-knowledge/02-tools/codex/codex-overview-and-setup.md`): 定位 Codex 在个人栈中的角色——异步沙箱测试回归、批量迁移与对 Claude Code 产出的跨模型对抗审计。
+
+## 可直接调用资产 (`03-reusable-assets/`)
+- `checklist-pr-merge-gate` (`03-reusable-assets/checklists/checklist-pr-merge-gate.md`): 主力编码完成后合并主干前的必查清单，防止测试断言弱化、幽灵依赖与 UI 未实测合入。
+- `template-coding-agents-md` (`03-reusable-assets/project-configs/template-coding-agents-md.md`): 面向工程编码仓库的精简高信噪比 AGENTS.md / CLAUDE.md 起始模板，确立 Claude Code 主力编码、Antigravity 规划/UI、Codex 审计分工。
+- `checklist-public-publish-gate` (`03-reusable-assets/checklists/checklist-public-publish-gate.md`): 面向 GitHub Public 仓库推送与公开发文前的脱敏、版权、链接及索引同步最终核查清单。
+- `prompt-cross-model-review` (`03-reusable-assets/prompts/prompt-cross-model-review.md`): 专用于由 Codex 或异构模型对 Claude Code 产出的 Git Diff 执行只找真 Bug、禁讲客套话的红队审计提示词。
+- `skill-kb-steward` (`03-reusable-assets/skills/kb-steward/SKILL.md`): 知识库日常维护专用 Skill，覆盖口述记入 Inbox、提炼晋升、过期废弃、为新项目生成定制 AGENTS.md 及重编 04-ai-data。
+
+## 权威溯源锚点 (`01-raw-sources/`)
+- `raw-anthropic-claude-code-guide` (`01-raw-sources/official-guides/anthropic/raw-anthropic-claude-code-guide.md`)
+- `raw-openai-codex-and-reasoning-guide` (`01-raw-sources/official-guides/openai/raw-openai-codex-and-reasoning-guide.md`)
+- `raw-google-antigravity-and-gemini-guide` (`01-raw-sources/official-guides/google/raw-google-antigravity-and-gemini-guide.md`)
+
+## 高频避坑铁律
+- [playbook-software-engineering] 用单一模型“自写自审”，导致隐藏的边界假设共振漏网（见 [[case-cross-model-code-review|跨模型代码审计战例]]）。
+- [playbook-software-engineering] 跳过 `browser` subagent，仅凭静态编译通过或 `curl` 返回 200 就宣布前端功能完成。
+- [case-cross-model-code-review] 以为“自己写的代码跑通了 18 个单测”就等于没有逻辑死角（单测往往复刻了编码者同一套心智假设）。
+- [claude-code-pitfalls] 让 Claude Code 在没有 Git 提交备份的工作区里直接执行跨 20+ 文件的大重构。
+- [claude-code-pitfalls] 把一次性临时脚本散落在项目根目录而不清理。

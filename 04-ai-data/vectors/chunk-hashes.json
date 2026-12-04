@@ -1,0 +1,1170 @@
+{
+  "chunk_count": 233,
+  "chunks": {
+    "constitution#c01": {
+      "sha256": "d1879e7f6b786020f9b1cee0c910a6e8ee2b2643f2ab3bdb748e33ec3d2a5058",
+      "doc_id": "constitution",
+      "status": "proven"
+    },
+    "constitution#c02": {
+      "sha256": "85d9c7a9269c149eb6b0956fab0c3bf88d6131c631f64d6f657beba82f998f93",
+      "doc_id": "constitution",
+      "status": "proven"
+    },
+    "constitution#c03": {
+      "sha256": "8859c7bdefcb79db1fe006f1e754374d329251df6f431f6cd4ef67f3a60a0ac9",
+      "doc_id": "constitution",
+      "status": "proven"
+    },
+    "constitution#c04": {
+      "sha256": "cfebc27230dfdf42ee24f51a2844be4b30b6bb7a60eae0459e54be6b8178ad20",
+      "doc_id": "constitution",
+      "status": "proven"
+    },
+    "constitution#c05": {
+      "sha256": "d241d2a7f513819c04563d8c8769ef85dc152f2886a02bd690afcf44ca9ce317",
+      "doc_id": "constitution",
+      "status": "proven"
+    },
+    "constitution#c06": {
+      "sha256": "8a219d1a743fe0ea11eedb70950e026f1f80099f6d21c5dbdf8db918e9c4a656",
+      "doc_id": "constitution",
+      "status": "proven"
+    },
+    "kb-architecture-plan#c01": {
+      "sha256": "e54cb4a86676c379e63f797f9afbf64942bbc6f9cfd24548b8aabedb1107143c",
+      "doc_id": "kb-architecture-plan",
+      "status": "proven"
+    },
+    "kb-architecture-plan#c02": {
+      "sha256": "9815e3928d8e67ae4956b21260f4a0d6b5e05e6f672c0a88ccddf410e4625254",
+      "doc_id": "kb-architecture-plan",
+      "status": "proven"
+    },
+    "kb-architecture-plan#c03": {
+      "sha256": "fa42e99a2e5abb22297cf693ac7c462ce66bb2c76dd865031080643b87a90ac9",
+      "doc_id": "kb-architecture-plan",
+      "status": "proven"
+    },
+    "kb-architecture-plan#c04": {
+      "sha256": "92dec2d13c19e9828c241318e1d63127b650b906875e18d4fbc40cce9430485b",
+      "doc_id": "kb-architecture-plan",
+      "status": "proven"
+    },
+    "kb-architecture-plan#c05": {
+      "sha256": "b00ab3cb67bcd751efd22a5f08a4fec3ece852f3ae99da2d018cfc823b820514",
+      "doc_id": "kb-architecture-plan",
+      "status": "proven"
+    },
+    "kb-architecture-plan#c06": {
+      "sha256": "5c8c99d0c96a277d533bcbd26ddcb7e990d42b40963eac8ba25a0cf21a5a6178",
+      "doc_id": "kb-architecture-plan",
+      "status": "proven"
+    },
+    "kb-architecture-plan#c07": {
+      "sha256": "bcb9874552edf1825bfb5d346bd009913370c100ddecdc1903c48180dfb7357f",
+      "doc_id": "kb-architecture-plan",
+      "status": "proven"
+    },
+    "kb-architecture-plan#c08": {
+      "sha256": "ac37fa01a79c6ac3efe43a834017492000198e7d80e0e0528f117becfd4f61c2",
+      "doc_id": "kb-architecture-plan",
+      "status": "proven"
+    },
+    "kb-architecture-plan#c09": {
+      "sha256": "de4e72383a4c655ed66aa65d8547ade25446e3daadc98140706abf372ef3e285",
+      "doc_id": "kb-architecture-plan",
+      "status": "proven"
+    },
+    "kb-architecture-plan#c10": {
+      "sha256": "626c028868c6e40e6cad7f841761ad30ef5000c931e8466b7bf47c18f6b9ad05",
+      "doc_id": "kb-architecture-plan",
+      "status": "proven"
+    },
+    "kb-architecture-plan#c11": {
+      "sha256": "90c07666ad74fd9641166224b1f1cd9009f94cb20f684df4df0f38b12bb197e6",
+      "doc_id": "kb-architecture-plan",
+      "status": "proven"
+    },
+    "kb-architecture-plan#c12": {
+      "sha256": "6beeb63703c361376a24c3b229b51c241461ba7259eb30737fdebe55247d5c76",
+      "doc_id": "kb-architecture-plan",
+      "status": "proven"
+    },
+    "kb-architecture-plan#c13": {
+      "sha256": "7052dae5cf85825f2d07cedd908016bb1fe33434edf0b60e9fa68d83ef5ffa5e",
+      "doc_id": "kb-architecture-plan",
+      "status": "proven"
+    },
+    "kb-architecture-plan#c14": {
+      "sha256": "e6ac5413176754df5bdbac6209428c98f53693c700f65b609049e4fcff699f0b",
+      "doc_id": "kb-architecture-plan",
+      "status": "proven"
+    },
+    "kb-architecture-plan#c15": {
+      "sha256": "44dead4cefa7b49120bea952fd005bbfdad98cf920b0f6277ed6d5b1553e9963",
+      "doc_id": "kb-architecture-plan",
+      "status": "proven"
+    },
+    "kb-architecture-plan#c16": {
+      "sha256": "128c9ba8be4c0998062236a633a96c026a9900551bab905a9dc9e9a980d69076",
+      "doc_id": "kb-architecture-plan",
+      "status": "proven"
+    },
+    "sop-deprecation-and-review#c01": {
+      "sha256": "5918ccf1a99a29859a9822554ed19b0a397d68c47cf19b6b1c04af56a88d3481",
+      "doc_id": "sop-deprecation-and-review",
+      "status": "proven"
+    },
+    "sop-deprecation-and-review#c02": {
+      "sha256": "65f6faaf127a3efc70b69ac748760c6a14cb907c57d20007ff849ccf900916ff",
+      "doc_id": "sop-deprecation-and-review",
+      "status": "proven"
+    },
+    "sop-deprecation-and-review#c03": {
+      "sha256": "fa926d147939b959c8551cbdba89cff91d6da350187c38324bda654ebfa8fbf1",
+      "doc_id": "sop-deprecation-and-review",
+      "status": "proven"
+    },
+    "sop-deprecation-and-review#c04": {
+      "sha256": "08965d7b4296b15c9d3835158a25c6134f08967f0a2e104306070bd5829aee00",
+      "doc_id": "sop-deprecation-and-review",
+      "status": "proven"
+    },
+    "sop-intake-and-curation#c01": {
+      "sha256": "84dcc7bbde54644fd61c677a5f0957269c1749b8150d62cb95254dff40dd6e22",
+      "doc_id": "sop-intake-and-curation",
+      "status": "proven"
+    },
+    "sop-intake-and-curation#c02": {
+      "sha256": "bc11cec9ce4cf854e56ba6891bdea5e6990b8c28f76a85544095fee2c2fbf0e5",
+      "doc_id": "sop-intake-and-curation",
+      "status": "proven"
+    },
+    "sop-intake-and-curation#c03": {
+      "sha256": "23ddd764d7b5487592aa5caa64446fd021c3bfb6d9372a8689ea120cd7645d97",
+      "doc_id": "sop-intake-and-curation",
+      "status": "proven"
+    },
+    "sop-intake-and-curation#c04": {
+      "sha256": "3341d047fe83d49d0ba9bc5f14142d2f6783d18696ef2de928b2cc06b10beb0e",
+      "doc_id": "sop-intake-and-curation",
+      "status": "proven"
+    },
+    "sop-public-release-checklist#c01": {
+      "sha256": "2635b681a9b81bcb973963eb0c343f0713696370069680fa670b02902a0c748c",
+      "doc_id": "sop-public-release-checklist",
+      "status": "proven"
+    },
+    "sop-public-release-checklist#c02": {
+      "sha256": "e04f2c16bec379fec2b383f1b536c4e5a6f6704f46328b23a3fb2a117fd976d0",
+      "doc_id": "sop-public-release-checklist",
+      "status": "proven"
+    },
+    "sop-public-release-checklist#c03": {
+      "sha256": "683b5ad6ca7c82b9eb1823b7ebca99b191683268b0527f8231303940c8908c9b",
+      "doc_id": "sop-public-release-checklist",
+      "status": "proven"
+    },
+    "sop-public-release-checklist#c04": {
+      "sha256": "3e0306315f240beb6890ada2475fba9a265a6086474daeeed4ca0f91b28d8265",
+      "doc_id": "sop-public-release-checklist",
+      "status": "proven"
+    },
+    "raw-anthropic-claude-code-guide#c01": {
+      "sha256": "e078e875c39e8a68dfbd839bd0ea7d8edaf4d22bab9fa6eef599c188678e72fd",
+      "doc_id": "raw-anthropic-claude-code-guide",
+      "status": "proven"
+    },
+    "raw-anthropic-claude-code-guide#c02": {
+      "sha256": "154ea0040872b729a025a69973b05b08fd17772b301aa3cf1302594c4fc09a6f",
+      "doc_id": "raw-anthropic-claude-code-guide",
+      "status": "proven"
+    },
+    "raw-anthropic-claude-code-guide#c03": {
+      "sha256": "7bbe7735c7607e042a2252f8815b359166fdbc574527756d5c37d7bf94fd5e74",
+      "doc_id": "raw-anthropic-claude-code-guide",
+      "status": "proven"
+    },
+    "raw-google-antigravity-and-gemini-guide#c01": {
+      "sha256": "9365cee91bd44bc713895e425a92e3ae07ce50411d797a3fa633bdb5ab2b3edc",
+      "doc_id": "raw-google-antigravity-and-gemini-guide",
+      "status": "proven"
+    },
+    "raw-google-antigravity-and-gemini-guide#c02": {
+      "sha256": "449ddcfcac1218a700b6a51849a996687bb05ba36a7f9cf73e67b5152b57ca43",
+      "doc_id": "raw-google-antigravity-and-gemini-guide",
+      "status": "proven"
+    },
+    "raw-google-antigravity-and-gemini-guide#c03": {
+      "sha256": "523464d078cff00e355fb8e2e6864a710cd892cb72d681dc7594d0a12a926d07",
+      "doc_id": "raw-google-antigravity-and-gemini-guide",
+      "status": "proven"
+    },
+    "raw-openai-codex-and-reasoning-guide#c01": {
+      "sha256": "b949543bacbaaec16730e703cb12cea06939b1de649b51a2f7b264a03d9dce53",
+      "doc_id": "raw-openai-codex-and-reasoning-guide",
+      "status": "proven"
+    },
+    "raw-openai-codex-and-reasoning-guide#c02": {
+      "sha256": "879b3913794efc18150d5923a3a97a75b10aa39ed157f656299ad0862ebc5c52",
+      "doc_id": "raw-openai-codex-and-reasoning-guide",
+      "status": "proven"
+    },
+    "raw-openai-codex-and-reasoning-guide#c03": {
+      "sha256": "1171ae8b776ce55d84413d3c667a4d3e810b7178572f749c9f82107f6e70d1fb",
+      "doc_id": "raw-openai-codex-and-reasoning-guide",
+      "status": "proven"
+    },
+    "raw-xai-grok-guide#c01": {
+      "sha256": "ecef203af58738a8947746f80b12eb0705ec99cadc97344f43c43ca7c9c73907",
+      "doc_id": "raw-xai-grok-guide",
+      "status": "proven"
+    },
+    "raw-xai-grok-guide#c02": {
+      "sha256": "6aab38e50a845b075cc027590f02234f9f5a916860f80a1a752bc5e9424cdc4d",
+      "doc_id": "raw-xai-grok-guide",
+      "status": "proven"
+    },
+    "raw-xai-grok-guide#c03": {
+      "sha256": "3ed2a33a204e0e27b764478dd077872259a89bc4fbfc9378cfe33ad0693ce4ac",
+      "doc_id": "raw-xai-grok-guide",
+      "status": "proven"
+    },
+    "raw-chip-ai-systems-reading-list#c01": {
+      "sha256": "6c31a04b7a2e784526be2c804b9226c9b69c80235b8f07337770f894da763c9b",
+      "doc_id": "raw-chip-ai-systems-reading-list",
+      "status": "proven"
+    },
+    "raw-chip-ai-systems-reading-list#c02": {
+      "sha256": "5733e6dad1f3ae11f881da96bdeb5996b66e66a76655688283446af5218a11ff",
+      "doc_id": "raw-chip-ai-systems-reading-list",
+      "status": "proven"
+    },
+    "raw-chip-ai-systems-reading-list#c03": {
+      "sha256": "a0cc180e8ad7fe2a895197ab263d1866ffc2123853e0e33dd60f0e989b467b35",
+      "doc_id": "raw-chip-ai-systems-reading-list",
+      "status": "proven"
+    },
+    "raw-embodied-world-models-reading-list#c01": {
+      "sha256": "0ea26915f7efb3bc7de1402b3a3207d67ca1afac9b09c8fdb4d6ee574e2769e5",
+      "doc_id": "raw-embodied-world-models-reading-list",
+      "status": "proven"
+    },
+    "raw-embodied-world-models-reading-list#c02": {
+      "sha256": "9bdc086dbe6069a56fc9d4c9cffcbd9ee9aadf669279fb207312b60276d0ab76",
+      "doc_id": "raw-embodied-world-models-reading-list",
+      "status": "proven"
+    },
+    "raw-embodied-world-models-reading-list#c03": {
+      "sha256": "ec89004d32c1b41194576b465dec789b6923fe77c503805eb7fe1260aeedacf8",
+      "doc_id": "raw-embodied-world-models-reading-list",
+      "status": "proven"
+    },
+    "raw-frontier-llm-reading-list#c01": {
+      "sha256": "54b27b39d8a3017359dd4f8d406638c039f09f26ba7a8a5ec8027e7f763b5166",
+      "doc_id": "raw-frontier-llm-reading-list",
+      "status": "proven"
+    },
+    "raw-frontier-llm-reading-list#c02": {
+      "sha256": "c4967aed560a0af2df1fa0131576a97e98db7d7aef7fc5d7ebdf5cc84a07b7c7",
+      "doc_id": "raw-frontier-llm-reading-list",
+      "status": "proven"
+    },
+    "raw-frontier-llm-reading-list#c03": {
+      "sha256": "654b557f7f63d869bd5dd4e2add6a11ec904176f8f52b2c1b7cad796eb668c7d",
+      "doc_id": "raw-frontier-llm-reading-list",
+      "status": "proven"
+    },
+    "changelog-radar#c01": {
+      "sha256": "0fce0e68ffac486937fcf6f1cbac5cadabfda67dde30531824070a6581146cc5",
+      "doc_id": "changelog-radar",
+      "status": "experimental"
+    },
+    "changelog-radar#c02": {
+      "sha256": "f660e412ae72a07ba99359739ab6d11dd4f589c1e441ce7fd6e21aa7fbdb2146",
+      "doc_id": "changelog-radar",
+      "status": "experimental"
+    },
+    "changelog-radar#c03": {
+      "sha256": "29395bb52827ac243eb3006e24d1a50a99470987039227a95aa9558b285126c1",
+      "doc_id": "changelog-radar",
+      "status": "experimental"
+    },
+    "changelog-radar#c04": {
+      "sha256": "01d5f9e00020e3f49b8558f289ec170f50cefe9155d916d5abeb937a2efbf0b4",
+      "doc_id": "changelog-radar",
+      "status": "experimental"
+    },
+    "quick-notes#c01": {
+      "sha256": "6d694a3aa78ac63372a4d908cdfe15a79091e9a41f385dcc45a5c6350b50f089",
+      "doc_id": "quick-notes",
+      "status": "draft"
+    },
+    "quick-notes#c02": {
+      "sha256": "8e27e332c3ab790dd8f64df8231eafe80e9ec558ca64cf2d8e0272c3a00f3ba8",
+      "doc_id": "quick-notes",
+      "status": "draft"
+    },
+    "quick-notes#c03": {
+      "sha256": "36946f70aacb8ea10f1c3904f08ee3f5ce99b7e179ece181faf6d51d8d5da255",
+      "doc_id": "quick-notes",
+      "status": "draft"
+    },
+    "quick-notes#c04": {
+      "sha256": "8b2998c5b8c589037725db396daa5a3a6916b18b68fbb196c67afccd72c8d789",
+      "doc_id": "quick-notes",
+      "status": "draft"
+    },
+    "model-capability-matrix#c01": {
+      "sha256": "d2cb88ed190b72fabef5b5b4f7ef2e7bbe781cc0537e0e3e3eb3c7231e1b5a43",
+      "doc_id": "model-capability-matrix",
+      "status": "proven"
+    },
+    "model-capability-matrix#c02": {
+      "sha256": "358610c097af65e8c95d75ceb39ed236a9011b2e5512b8d610f9edf057c1ce60",
+      "doc_id": "model-capability-matrix",
+      "status": "proven"
+    },
+    "model-capability-matrix#c03": {
+      "sha256": "b790ea892f312487173f9307c74c28dccc17e9d1f5efcce2414383195d005393",
+      "doc_id": "model-capability-matrix",
+      "status": "proven"
+    },
+    "model-capability-matrix#c04": {
+      "sha256": "f0fa1322e17e0b7e5317786d2694fd48386dbc5a9c4c193ce44bdb4870e6d2a8",
+      "doc_id": "model-capability-matrix",
+      "status": "proven"
+    },
+    "multi-tool-combo-patterns#c01": {
+      "sha256": "4f49342313241e0ea7ce400d0ace532c1cc411d219601d264755a98f747e7684",
+      "doc_id": "multi-tool-combo-patterns",
+      "status": "proven"
+    },
+    "multi-tool-combo-patterns#c02": {
+      "sha256": "a5d60cf48589fb81d9b19dd86bf16d24fd121627e52f8a320038f1c784751968",
+      "doc_id": "multi-tool-combo-patterns",
+      "status": "proven"
+    },
+    "multi-tool-combo-patterns#c03": {
+      "sha256": "67cd3ab44b90eba97af7860658de7b0779f2b1abd0a69a13a943e9a18f45c4fd",
+      "doc_id": "multi-tool-combo-patterns",
+      "status": "proven"
+    },
+    "multi-tool-combo-patterns#c04": {
+      "sha256": "f83a9c1c06b77ee0ed9c278db2061471bd5b1b33c0792fd87783faa71eae51de",
+      "doc_id": "multi-tool-combo-patterns",
+      "status": "proven"
+    },
+    "tool-task-routing-matrix#c01": {
+      "sha256": "464142d89b426992637dec8a1ce8645e395ccd2aa853181299a6eaa2b9df05e3",
+      "doc_id": "tool-task-routing-matrix",
+      "status": "proven"
+    },
+    "tool-task-routing-matrix#c02": {
+      "sha256": "11e3cd81270a7466f9551a2072ade30998a9f132037f4bbe07ee80f23527b95b",
+      "doc_id": "tool-task-routing-matrix",
+      "status": "proven"
+    },
+    "tool-task-routing-matrix#c03": {
+      "sha256": "59566c5fe2312b2fd018479a210e2bb67d45a8d3b6a7b2dc04b456ce1d51e8b4",
+      "doc_id": "tool-task-routing-matrix",
+      "status": "proven"
+    },
+    "tool-task-routing-matrix#c04": {
+      "sha256": "276c4fb0ac53ac075250120bd66d704af3c31b45e08924dd13edc068835fb751",
+      "doc_id": "tool-task-routing-matrix",
+      "status": "proven"
+    },
+    "tool-task-routing-matrix#c05": {
+      "sha256": "58bd90b26a1bbe83376b2ff6820b38cd2200b073e810c4d187b4987768757779",
+      "doc_id": "tool-task-routing-matrix",
+      "status": "proven"
+    },
+    "antigravity-killer-workflows#c01": {
+      "sha256": "e0f0eba94cc8b892601d6ecff64790a2123532634148237d8eade883fc9a3e32",
+      "doc_id": "antigravity-killer-workflows",
+      "status": "proven"
+    },
+    "antigravity-killer-workflows#c02": {
+      "sha256": "eee4010e5822aabc01ec15f8464140b3373be1b44e8fc4f2b9fed2dbca0ff583",
+      "doc_id": "antigravity-killer-workflows",
+      "status": "proven"
+    },
+    "antigravity-killer-workflows#c03": {
+      "sha256": "7f2377ca0df9bfefee0606b9bc780d8e44513303832c6c6226ab3586c58f23c8",
+      "doc_id": "antigravity-killer-workflows",
+      "status": "proven"
+    },
+    "antigravity-killer-workflows#c04": {
+      "sha256": "f241fd80736c266a43b87d77ca11af412f8508a2e6ff69194e939a586dc1ba14",
+      "doc_id": "antigravity-killer-workflows",
+      "status": "proven"
+    },
+    "antigravity-killer-workflows#c05": {
+      "sha256": "6b20f5a3c2c27a607acdb1802392e23f6382d06b1f5158fd87ac7a90c0207a04",
+      "doc_id": "antigravity-killer-workflows",
+      "status": "proven"
+    },
+    "antigravity-killer-workflows#c06": {
+      "sha256": "f0b4621f8036baf5d5162cf846b42976f0227752fb4cadb1c2d93dcc154b2b24",
+      "doc_id": "antigravity-killer-workflows",
+      "status": "proven"
+    },
+    "antigravity-overview-and-setup#c01": {
+      "sha256": "c112174900954261343b8ab78e1e7e2816037cd6634d6c894703a8c90c4bf4dd",
+      "doc_id": "antigravity-overview-and-setup",
+      "status": "proven"
+    },
+    "antigravity-overview-and-setup#c02": {
+      "sha256": "3627a40efede549f61409c69ce39795f67f3573b508ca2921e43229f837e3039",
+      "doc_id": "antigravity-overview-and-setup",
+      "status": "proven"
+    },
+    "antigravity-overview-and-setup#c03": {
+      "sha256": "2a07f83c8f05d79a0eeb5845e494b1271cbcb04a3195ab4ad4cc58368074ab48",
+      "doc_id": "antigravity-overview-and-setup",
+      "status": "proven"
+    },
+    "antigravity-overview-and-setup#c04": {
+      "sha256": "71d364dac06625bac15aa69c4aa9b2198626830b474f5ad971f51da92b090042",
+      "doc_id": "antigravity-overview-and-setup",
+      "status": "proven"
+    },
+    "antigravity-overview-and-setup#c05": {
+      "sha256": "b5941310bc37dfaad6b9b7521d6b5f5bf4325995d3822fb9cc654041c0d4978c",
+      "doc_id": "antigravity-overview-and-setup",
+      "status": "proven"
+    },
+    "antigravity-pitfalls#c01": {
+      "sha256": "999c009bb3817d53a1176f7684bd36e79ee6003ee65323439909c7a2e3c9cd40",
+      "doc_id": "antigravity-pitfalls",
+      "status": "proven"
+    },
+    "antigravity-pitfalls#c02": {
+      "sha256": "252165bfc1ed7bb93a24cba34c8b4993f531a8dcb3fbb77be194e19686c4ff50",
+      "doc_id": "antigravity-pitfalls",
+      "status": "proven"
+    },
+    "antigravity-pitfalls#c03": {
+      "sha256": "fc70e588485a748da1beed52f9e80d8c38b4f3e4762137c9a3b24a23d46ebd50",
+      "doc_id": "antigravity-pitfalls",
+      "status": "proven"
+    },
+    "antigravity-pitfalls#c04": {
+      "sha256": "70dd56fd5ba1061d7c354b03d74e6cf1c388156ccea27a35a3e2563adec77e33",
+      "doc_id": "antigravity-pitfalls",
+      "status": "proven"
+    },
+    "claude-code-killer-workflows#c01": {
+      "sha256": "3d5c8183cffaa5ecf3834c8949caf667ca24e6771b1c4c220a3ec7341646beeb",
+      "doc_id": "claude-code-killer-workflows",
+      "status": "proven"
+    },
+    "claude-code-killer-workflows#c02": {
+      "sha256": "46aaac60c6e6be59fcc58f6e1c868ac85f8f7311d19a403b79149cd30d5928c1",
+      "doc_id": "claude-code-killer-workflows",
+      "status": "proven"
+    },
+    "claude-code-killer-workflows#c03": {
+      "sha256": "3c8b6ecfe97ed22d69ea98da0f61ae1045fa8c9175d6b1578e78e4b58ab0a8aa",
+      "doc_id": "claude-code-killer-workflows",
+      "status": "proven"
+    },
+    "claude-code-killer-workflows#c04": {
+      "sha256": "f39e40eaa397a7fefa7a5be55f1664b66d04637b775b81b62906ceb95eef317e",
+      "doc_id": "claude-code-killer-workflows",
+      "status": "proven"
+    },
+    "claude-code-overview-and-setup#c01": {
+      "sha256": "4674e8e55fc3cee65e7f58c72f6a5db8fc815c2b5bcb23d683956bc258a7115e",
+      "doc_id": "claude-code-overview-and-setup",
+      "status": "proven"
+    },
+    "claude-code-overview-and-setup#c02": {
+      "sha256": "187d0171da9693a67d3da1012d52a4dbdbe0be46cc2fa6df1cd612c2e908223e",
+      "doc_id": "claude-code-overview-and-setup",
+      "status": "proven"
+    },
+    "claude-code-overview-and-setup#c03": {
+      "sha256": "49bfa23903e3980e9ed1a24f075aca4571ef539386ff4053d397453340f35bb6",
+      "doc_id": "claude-code-overview-and-setup",
+      "status": "proven"
+    },
+    "claude-code-overview-and-setup#c04": {
+      "sha256": "bc5057f8e058f812a20a916574d678ed72a9122f97ca5a816d4673f536758734",
+      "doc_id": "claude-code-overview-and-setup",
+      "status": "proven"
+    },
+    "claude-code-pitfalls#c01": {
+      "sha256": "05d7ac6828d9a4de3e38899ad9e98c3bd5ce78c7f8c1d4568bf187f51eccba46",
+      "doc_id": "claude-code-pitfalls",
+      "status": "proven"
+    },
+    "claude-code-pitfalls#c02": {
+      "sha256": "72120165fc0b49b5ecd104cd4d4f1e02fbc18ba0abfdd48499dc8b11a53960a2",
+      "doc_id": "claude-code-pitfalls",
+      "status": "proven"
+    },
+    "claude-code-pitfalls#c03": {
+      "sha256": "4481c316c35200f32c42324d296d1c7a12c1e2ec14d41da26631c6d60fa9b6f8",
+      "doc_id": "claude-code-pitfalls",
+      "status": "proven"
+    },
+    "claude-code-pitfalls#c04": {
+      "sha256": "72557d0eaaabf61a0e078f0bfea99c0164160daa365d100a0f14401ae26636af",
+      "doc_id": "claude-code-pitfalls",
+      "status": "proven"
+    },
+    "codex-killer-workflows#c01": {
+      "sha256": "686be670f88ee208bba8450143e78f2dbcda6cc86257f4972aaac8444944dcd7",
+      "doc_id": "codex-killer-workflows",
+      "status": "proven"
+    },
+    "codex-killer-workflows#c02": {
+      "sha256": "c515a7bfe346b95858855726e0edfafa71873991c841ed8ebc4466bc65d55838",
+      "doc_id": "codex-killer-workflows",
+      "status": "proven"
+    },
+    "codex-killer-workflows#c03": {
+      "sha256": "4482d13ff4aa346cb99245a1b982e8060bdc59eb077a630c1a632e52389aee04",
+      "doc_id": "codex-killer-workflows",
+      "status": "proven"
+    },
+    "codex-killer-workflows#c04": {
+      "sha256": "02501f74a5572e8ac78b58c85189b9ad70fed80cafa6e83896201f94ea3c3fde",
+      "doc_id": "codex-killer-workflows",
+      "status": "proven"
+    },
+    "codex-overview-and-setup#c01": {
+      "sha256": "64856fdbbcf61da81ca2607e0f263a1876499f46f68614446ffffe479bed53ca",
+      "doc_id": "codex-overview-and-setup",
+      "status": "proven"
+    },
+    "codex-overview-and-setup#c02": {
+      "sha256": "541428d72c766a01bf244ef1c88bb961e98fab536162ba7ae1c3fb7559cf6d98",
+      "doc_id": "codex-overview-and-setup",
+      "status": "proven"
+    },
+    "codex-overview-and-setup#c03": {
+      "sha256": "f8bcf75ae1a2d5a6e41fb1cb94dd7edaa1a38d07fd3a8100fe843cbedfbea6c3",
+      "doc_id": "codex-overview-and-setup",
+      "status": "proven"
+    },
+    "codex-overview-and-setup#c04": {
+      "sha256": "6d7d09cd322d50300f55f726b1493d0125841934f9f311751a5665d8f336bc88",
+      "doc_id": "codex-overview-and-setup",
+      "status": "proven"
+    },
+    "codex-pitfalls#c01": {
+      "sha256": "c0b35ba7736ebb459e8134f59455b3b4f825dce7d6aa20e93037bb4af6c83325",
+      "doc_id": "codex-pitfalls",
+      "status": "proven"
+    },
+    "codex-pitfalls#c02": {
+      "sha256": "aa9139069dee47486a21f239338b6531ce808aefd787180fd9528304510c08f1",
+      "doc_id": "codex-pitfalls",
+      "status": "proven"
+    },
+    "codex-pitfalls#c03": {
+      "sha256": "4ff3e4e9dbf0d6add4469f62c368faf433841032a33afb880b1fa52e8e6f757a",
+      "doc_id": "codex-pitfalls",
+      "status": "proven"
+    },
+    "codex-pitfalls#c04": {
+      "sha256": "7cf44885fff5cd310cdbdf760213b894a5c2e8086de0774e1be8d65a71ccada6",
+      "doc_id": "codex-pitfalls",
+      "status": "proven"
+    },
+    "grok-overview-and-workflows#c01": {
+      "sha256": "14b620a3296ebccd402b06feaf0c2b17e0238854053f52441ce02cb04f62fc44",
+      "doc_id": "grok-overview-and-workflows",
+      "status": "proven"
+    },
+    "grok-overview-and-workflows#c02": {
+      "sha256": "a3a684b5e382be4f9c982249efef75eb233cd76299c5110189f844ebd96152a3",
+      "doc_id": "grok-overview-and-workflows",
+      "status": "proven"
+    },
+    "grok-overview-and-workflows#c03": {
+      "sha256": "63f21c727700ac5a321368e0d8f781b2978a4a348e43bd3cb308454d349e2769",
+      "doc_id": "grok-overview-and-workflows",
+      "status": "proven"
+    },
+    "grok-overview-and-workflows#c04": {
+      "sha256": "f4890800458788f4e13fccb904964925a32ed356183084c910506747a2043fdb",
+      "doc_id": "grok-overview-and-workflows",
+      "status": "proven"
+    },
+    "grok-pitfalls#c01": {
+      "sha256": "8bb897354d6db51d088f6cefb5f8ca8858ff726a83c0d3a1775c7c3f5ae8b219",
+      "doc_id": "grok-pitfalls",
+      "status": "proven"
+    },
+    "grok-pitfalls#c02": {
+      "sha256": "1357372566739e4a4cd6f28d9438c4eafd070c467773ded5d5013130b6e4c670",
+      "doc_id": "grok-pitfalls",
+      "status": "proven"
+    },
+    "grok-pitfalls#c03": {
+      "sha256": "14d4a15043089dbd80fa5ec069a8f1b910013ada1f78c2a38b5f795714f7d1cd",
+      "doc_id": "grok-pitfalls",
+      "status": "proven"
+    },
+    "grok-pitfalls#c04": {
+      "sha256": "24c3b146e2fdcd7cd02f8c695300b15af7fbabb6ddd03b0601e20cd0142142f6",
+      "doc_id": "grok-pitfalls",
+      "status": "proven"
+    },
+    "notebooklm-overview-and-workflows#c01": {
+      "sha256": "0c95097701e2168cead847d5fb256a8f2be4e6bac7ccf32b92b4fc8d694ab8ae",
+      "doc_id": "notebooklm-overview-and-workflows",
+      "status": "proven"
+    },
+    "notebooklm-overview-and-workflows#c02": {
+      "sha256": "2eac0c69f2dbe45b56e11a4dc9bc0a4db3e1e0ad43c5a20eeccde022ee351f67",
+      "doc_id": "notebooklm-overview-and-workflows",
+      "status": "proven"
+    },
+    "notebooklm-overview-and-workflows#c03": {
+      "sha256": "6c2f04878ef1fc6b6dfe863d728454955f9e7a0307afd00117b93ab80d65fc2d",
+      "doc_id": "notebooklm-overview-and-workflows",
+      "status": "proven"
+    },
+    "notebooklm-overview-and-workflows#c04": {
+      "sha256": "df9b1a560487839247bdb7f0d99d4ae58257e20b2839f962b2b4e10bd098aaf0",
+      "doc_id": "notebooklm-overview-and-workflows",
+      "status": "proven"
+    },
+    "notebooklm-pitfalls#c01": {
+      "sha256": "74c7054e7149789ddc70b822445fe4b904d567fd814ddc1a5e7dc040f23115f0",
+      "doc_id": "notebooklm-pitfalls",
+      "status": "proven"
+    },
+    "notebooklm-pitfalls#c02": {
+      "sha256": "b819e1461836ef149e4b3903fe29ca13350a0e3f28bb8a819f975ef158e6376e",
+      "doc_id": "notebooklm-pitfalls",
+      "status": "proven"
+    },
+    "notebooklm-pitfalls#c03": {
+      "sha256": "c785606f27528ec959e89bb3d7581092bf2cd00767293c22b159aa72b08b28b3",
+      "doc_id": "notebooklm-pitfalls",
+      "status": "proven"
+    },
+    "notebooklm-pitfalls#c04": {
+      "sha256": "0d9eff98f37132a2b8b516a044831cfb9507a596e98ee94ecce922ef5989f8a2",
+      "doc_id": "notebooklm-pitfalls",
+      "status": "proven"
+    },
+    "model-claude-best-practices#c01": {
+      "sha256": "16a8e3e5c3cf83be14350dbedef708fc7f832f39f42157cb380af1c1fc068d51",
+      "doc_id": "model-claude-best-practices",
+      "status": "proven"
+    },
+    "model-claude-best-practices#c02": {
+      "sha256": "bf34833faa51176c8f35ded0d3d637f6fc1371d575abb945140e8b610fb0420d",
+      "doc_id": "model-claude-best-practices",
+      "status": "proven"
+    },
+    "model-claude-best-practices#c03": {
+      "sha256": "4c7542ee43b05cc3870dd508d29789b707596a05e413e649ff91bfc96af945e4",
+      "doc_id": "model-claude-best-practices",
+      "status": "proven"
+    },
+    "model-claude-best-practices#c04": {
+      "sha256": "e0740e732fa65b85daff18ea36a87de70787be72cf2cdb6396e26ad9de0da109",
+      "doc_id": "model-claude-best-practices",
+      "status": "proven"
+    },
+    "model-gemini-best-practices#c01": {
+      "sha256": "84b1dd68b16973d91dfe5da809e99c95feff9538de7dccde6b6275d08d8691ae",
+      "doc_id": "model-gemini-best-practices",
+      "status": "proven"
+    },
+    "model-gemini-best-practices#c02": {
+      "sha256": "33203cf55e9e21e67ff6a60e507a5dee4179318c9469351e382d39856bdce56e",
+      "doc_id": "model-gemini-best-practices",
+      "status": "proven"
+    },
+    "model-gemini-best-practices#c03": {
+      "sha256": "0487a220527ef2e1d586393739a65f4d7c82808be6bb3f56ba6f0485b39d1a6e",
+      "doc_id": "model-gemini-best-practices",
+      "status": "proven"
+    },
+    "model-gemini-best-practices#c04": {
+      "sha256": "1a3212ab8bc44820f717a94fdf79a0d482e960bc5aa223b84b079e1db74f55c3",
+      "doc_id": "model-gemini-best-practices",
+      "status": "proven"
+    },
+    "model-gpt-codex-best-practices#c01": {
+      "sha256": "2520cd01c17db8c51abce56ef462317a363940dcc3948f22ca422867c8f79d3d",
+      "doc_id": "model-gpt-codex-best-practices",
+      "status": "proven"
+    },
+    "model-gpt-codex-best-practices#c02": {
+      "sha256": "8c821ff5a043a65c67cc8d49d61ee0427846d898d862716b0203489712b5f838",
+      "doc_id": "model-gpt-codex-best-practices",
+      "status": "proven"
+    },
+    "model-gpt-codex-best-practices#c03": {
+      "sha256": "bbaf07412b4a3b49b1dacef19a51a8ea0b46267526bd182b9f14b268ed5d9599",
+      "doc_id": "model-gpt-codex-best-practices",
+      "status": "proven"
+    },
+    "model-gpt-codex-best-practices#c04": {
+      "sha256": "9f05620d977288e51f17223345c78de9bb867146fe12b81b034a16bdfa13912b",
+      "doc_id": "model-gpt-codex-best-practices",
+      "status": "proven"
+    },
+    "model-grok-best-practices#c01": {
+      "sha256": "96c8c3ceab8119415326143f9edc6fe81a4fccc8cf0a1c6382dd7e67bcfef89b",
+      "doc_id": "model-grok-best-practices",
+      "status": "proven"
+    },
+    "model-grok-best-practices#c02": {
+      "sha256": "464e83bde8447d6eafba7b6b91ecc738cff9c1253c42856e694a4d76b9582f3d",
+      "doc_id": "model-grok-best-practices",
+      "status": "proven"
+    },
+    "model-grok-best-practices#c03": {
+      "sha256": "ea299de864d82c339fa4be8cbfc9824a2c604e2c37bf5589b7b0f09d7d827adc",
+      "doc_id": "model-grok-best-practices",
+      "status": "proven"
+    },
+    "model-grok-best-practices#c04": {
+      "sha256": "c3d6e02c5fdd240d50afa651b614348d0e61f62dc7f6a435f686400e253c7939",
+      "doc_id": "model-grok-best-practices",
+      "status": "proven"
+    },
+    "model-open-weights-best-practices#c01": {
+      "sha256": "149ba8d7693eb6cc6dd9cc0015975ab54cfa1b80d20e9a1cdaece776a05406c4",
+      "doc_id": "model-open-weights-best-practices",
+      "status": "experimental"
+    },
+    "model-open-weights-best-practices#c02": {
+      "sha256": "90b866c325e3fa27dd8a56636a67a455768e886e704f0abfb4d5b256d7e5b807",
+      "doc_id": "model-open-weights-best-practices",
+      "status": "experimental"
+    },
+    "model-open-weights-best-practices#c03": {
+      "sha256": "0485bec3e7a7f3337ef2cadccca3f4e31aa9fe2d3c8c24fbe4a6805e9ee29131",
+      "doc_id": "model-open-weights-best-practices",
+      "status": "experimental"
+    },
+    "model-open-weights-best-practices#c04": {
+      "sha256": "2bc671ed52dc841483ff8fdd96413550afb3493c7f9f32369cb9c726ff3fc78a",
+      "doc_id": "model-open-weights-best-practices",
+      "status": "experimental"
+    },
+    "model-open-weights-best-practices#c05": {
+      "sha256": "5dc346cf4d003840415d31dfba316d170bba021085b9c5abca26f5c56161bcd3",
+      "doc_id": "model-open-weights-best-practices",
+      "status": "experimental"
+    },
+    "playbook-data-analysis#c01": {
+      "sha256": "06dea73f430269a155b3db53440582e829b3573e295bf6d5b2fb0a8240900973",
+      "doc_id": "playbook-data-analysis",
+      "status": "proven"
+    },
+    "playbook-data-analysis#c02": {
+      "sha256": "756b435dc907ba195fc3a8aa499b19c36d4d7c11b99599d862c5406d8ebf20c1",
+      "doc_id": "playbook-data-analysis",
+      "status": "proven"
+    },
+    "playbook-data-analysis#c03": {
+      "sha256": "cd09ba95918db013b95aae1d121fc4fc1b9242bd55e19f23add3be6fd50d9012",
+      "doc_id": "playbook-data-analysis",
+      "status": "proven"
+    },
+    "playbook-data-analysis#c04": {
+      "sha256": "ea0854db5e21d6cfbdd2cdb9a1f42db15e06b584841a4310e3edbf483955c5ba",
+      "doc_id": "playbook-data-analysis",
+      "status": "proven"
+    },
+    "playbook-paper-learning#c01": {
+      "sha256": "3b791f2733cddc6bb644ddba5af292f766a359e6a142b1e7ce9bd518567540ac",
+      "doc_id": "playbook-paper-learning",
+      "status": "proven"
+    },
+    "playbook-paper-learning#c02": {
+      "sha256": "63641541090955d0480359758218042c45ff327625f5338988ea4e642178ea4c",
+      "doc_id": "playbook-paper-learning",
+      "status": "proven"
+    },
+    "playbook-paper-learning#c03": {
+      "sha256": "46496684b9beb4bf4abd96792728e75b45d04c4e7452ec41b885c10dad952d56",
+      "doc_id": "playbook-paper-learning",
+      "status": "proven"
+    },
+    "playbook-paper-learning#c04": {
+      "sha256": "e6bf5dbf664565f35f3eaead9f77d93783d981829d83c6e07bf90708be7874e4",
+      "doc_id": "playbook-paper-learning",
+      "status": "proven"
+    },
+    "playbook-paper-learning#c05": {
+      "sha256": "b07b6d78bff61af2e47900e41643db395071af235337ca842ffa4e15f8e871b0",
+      "doc_id": "playbook-paper-learning",
+      "status": "proven"
+    },
+    "playbook-product-design#c01": {
+      "sha256": "a65319c9dae4fc3e60f560d2ffde88f11d0bb688fb5d15807fece36a5a088374",
+      "doc_id": "playbook-product-design",
+      "status": "proven"
+    },
+    "playbook-product-design#c02": {
+      "sha256": "435b29ef55d48548b74db58f956d5e6d6002cd040f0b7efb5854d9871c17b22d",
+      "doc_id": "playbook-product-design",
+      "status": "proven"
+    },
+    "playbook-product-design#c03": {
+      "sha256": "e1425987d573001a7b14f845a31f2d7a1933229859c7fd863deffae2cb8942fb",
+      "doc_id": "playbook-product-design",
+      "status": "proven"
+    },
+    "playbook-product-design#c04": {
+      "sha256": "afe57b37cdedaf55366d6e0072b6490aebae36a5a8ddc9a8883d1f37c5af3a7c",
+      "doc_id": "playbook-product-design",
+      "status": "proven"
+    },
+    "playbook-research-and-writing#c01": {
+      "sha256": "6739cad95999bb6b91d79186f15a598ba737684984f24274d90c8c81ec447c0c",
+      "doc_id": "playbook-research-and-writing",
+      "status": "proven"
+    },
+    "playbook-research-and-writing#c02": {
+      "sha256": "5110688f0c0367e5b8fce0f23c4fee992f5655824eb8367b53e8613fb027ee6c",
+      "doc_id": "playbook-research-and-writing",
+      "status": "proven"
+    },
+    "playbook-research-and-writing#c03": {
+      "sha256": "971df8191a00dea9bd0a791c4f7a57e3a8a871ff7d49323a221bd1c817aa646e",
+      "doc_id": "playbook-research-and-writing",
+      "status": "proven"
+    },
+    "playbook-research-and-writing#c04": {
+      "sha256": "a885c3a5321127100fb6095966cacccf76bcc7c999cebc986e8e63882a4a4233",
+      "doc_id": "playbook-research-and-writing",
+      "status": "proven"
+    },
+    "playbook-scientific-research#c01": {
+      "sha256": "a799b2143d39d4455450b92bcf982b4db4070db055771fbef64c1c4ca4e3fdb6",
+      "doc_id": "playbook-scientific-research",
+      "status": "proven"
+    },
+    "playbook-scientific-research#c02": {
+      "sha256": "da5abe74de828b9fdec7eadf48173fb3862af4737af3b2c5958e4bf44528cc0d",
+      "doc_id": "playbook-scientific-research",
+      "status": "proven"
+    },
+    "playbook-scientific-research#c03": {
+      "sha256": "2aca35a8f292711373c0f368f3b51b23d3b0cd0988eeaa62a883542f79507d96",
+      "doc_id": "playbook-scientific-research",
+      "status": "proven"
+    },
+    "playbook-scientific-research#c04": {
+      "sha256": "5c992af926da2d87becc9a7c82fd62daa474fbb575cb0a3cab168d4abe224e80",
+      "doc_id": "playbook-scientific-research",
+      "status": "proven"
+    },
+    "playbook-scientific-research#c05": {
+      "sha256": "d4bb31d047924c355924c2889bb551945361b77060bf9df561f387599158dfb6",
+      "doc_id": "playbook-scientific-research",
+      "status": "proven"
+    },
+    "playbook-software-engineering#c01": {
+      "sha256": "57ba31488c67f9ef8a8c8b71a710c3c87c7862e9341ffa7ccae729994fa88706",
+      "doc_id": "playbook-software-engineering",
+      "status": "proven"
+    },
+    "playbook-software-engineering#c02": {
+      "sha256": "ee071400f11850a3283c0db45b87e129eecc5ae00d6eafdfc5a0203f57ff9f3e",
+      "doc_id": "playbook-software-engineering",
+      "status": "proven"
+    },
+    "playbook-software-engineering#c03": {
+      "sha256": "ee3825547ea7b25c32761a05b13929e615dca9de08dd8611ef138272aecd3afa",
+      "doc_id": "playbook-software-engineering",
+      "status": "proven"
+    },
+    "playbook-software-engineering#c04": {
+      "sha256": "27f41e23e4fa9578c37a4c8144095fc56c729eab838b5c0cbc767242af3795d9",
+      "doc_id": "playbook-software-engineering",
+      "status": "proven"
+    },
+    "playbook-software-engineering#c05": {
+      "sha256": "c7d94f809eb626460a1014fe06271ca2ca30713fa9d84a51677a21fac0cae794",
+      "doc_id": "playbook-software-engineering",
+      "status": "proven"
+    },
+    "case-cross-model-code-review#c01": {
+      "sha256": "ecb014ecff0209487e48844ea9605ac2b4201c57c29391cdf43ac0dc3d9a450b",
+      "doc_id": "case-cross-model-code-review",
+      "status": "proven"
+    },
+    "case-cross-model-code-review#c02": {
+      "sha256": "14b5881f5eb6ccccd221238d0a3fbe6882286967789cca3e4d977fe0507c4df1",
+      "doc_id": "case-cross-model-code-review",
+      "status": "proven"
+    },
+    "case-cross-model-code-review#c03": {
+      "sha256": "92e2a4ce84363df5b66b695fc6afaec7e3b4f5632660dad13713100066d03d21",
+      "doc_id": "case-cross-model-code-review",
+      "status": "proven"
+    },
+    "case-cross-model-code-review#c04": {
+      "sha256": "b14c0b6f436ba3f78baed30702400ccea45205aca6417d58ee884b88a94b3123",
+      "doc_id": "case-cross-model-code-review",
+      "status": "proven"
+    },
+    "case-multi-paper-world-model-synthesis#c01": {
+      "sha256": "42301f6283344cfd2fb49956611917c2779110cf5f694e0aca2466fbf17a0e94",
+      "doc_id": "case-multi-paper-world-model-synthesis",
+      "status": "proven"
+    },
+    "case-multi-paper-world-model-synthesis#c02": {
+      "sha256": "8904a3daf7145e2d40583391797d7bfeff3c51a0b41d0a1dc2a8ad35201ecda2",
+      "doc_id": "case-multi-paper-world-model-synthesis",
+      "status": "proven"
+    },
+    "case-multi-paper-world-model-synthesis#c03": {
+      "sha256": "2b9957686281ec2fbd35405999855e0a7e1b14156af3412302a4a35a1a1030fb",
+      "doc_id": "case-multi-paper-world-model-synthesis",
+      "status": "proven"
+    },
+    "case-multi-paper-world-model-synthesis#c04": {
+      "sha256": "f7d391cbec2c9321fd08302b0f8609bbd36c41a2555233522c07a9e08364c17c",
+      "doc_id": "case-multi-paper-world-model-synthesis",
+      "status": "proven"
+    },
+    "deprecated-manual-cot-for-reasoning-models#c01": {
+      "sha256": "aece66f07e9bfc9fe65741b7f70082b91de43fdff994275320498e59928aea4b",
+      "doc_id": "deprecated-manual-cot-for-reasoning-models",
+      "status": "deprecated"
+    },
+    "deprecated-manual-cot-for-reasoning-models#c02": {
+      "sha256": "97ea86bc1ab0db9b8c708c1a14bea7ce6e786d58842518848197e52d34e3406d",
+      "doc_id": "deprecated-manual-cot-for-reasoning-models",
+      "status": "deprecated"
+    },
+    "deprecated-manual-cot-for-reasoning-models#c03": {
+      "sha256": "0d7fb3c4c9f10dbf630196a57765eebc6974d415cc9ea48777108c4b601ca723",
+      "doc_id": "deprecated-manual-cot-for-reasoning-models",
+      "status": "deprecated"
+    },
+    "deprecated-manual-cot-for-reasoning-models#c04": {
+      "sha256": "16047c5b8b869db1bcbf7d7200d319785bd6c947f6c411b6549776566a0d4f3c",
+      "doc_id": "deprecated-manual-cot-for-reasoning-models",
+      "status": "deprecated"
+    },
+    "checklist-experiment-rigor#c01": {
+      "sha256": "1f5e68f6d3b24f946edd6321604cdbf0ff1bf8794be4989504c05a51f8137258",
+      "doc_id": "checklist-experiment-rigor",
+      "status": "proven"
+    },
+    "checklist-experiment-rigor#c02": {
+      "sha256": "b45f03bd107a1dae7d8511926c0241dd82048ba225ad736437476958006f2fb4",
+      "doc_id": "checklist-experiment-rigor",
+      "status": "proven"
+    },
+    "checklist-experiment-rigor#c03": {
+      "sha256": "7c4922bfb9eab13eb757a7084b014f2a097ca13afa8a4f51f955774cd624f04a",
+      "doc_id": "checklist-experiment-rigor",
+      "status": "proven"
+    },
+    "checklist-pr-merge-gate#c01": {
+      "sha256": "97e8b3b48b0cdbc0df01e532b203fe90229f74ed46aa0b45de2b466e39dad94a",
+      "doc_id": "checklist-pr-merge-gate",
+      "status": "proven"
+    },
+    "checklist-pr-merge-gate#c02": {
+      "sha256": "d966bfa309bc8b2eefa2afadd45e8ea2c0aac79a1bbdc7f8aa83c5fd05c8b0f5",
+      "doc_id": "checklist-pr-merge-gate",
+      "status": "proven"
+    },
+    "checklist-pr-merge-gate#c03": {
+      "sha256": "13e53de70471f8bc9eb93fff6b702b181388e0ef6c926d3de91bee8d1c300db9",
+      "doc_id": "checklist-pr-merge-gate",
+      "status": "proven"
+    },
+    "checklist-public-publish-gate#c01": {
+      "sha256": "9e2d01864ce53a3bd1cf916cdf0d7f9e51b42b0ab6965b6b4b01e401c2d08064",
+      "doc_id": "checklist-public-publish-gate",
+      "status": "proven"
+    },
+    "checklist-public-publish-gate#c02": {
+      "sha256": "72062d67dc9033841cc805ee689f4d72ede24d77d7074aeb45f1bb4008918f56",
+      "doc_id": "checklist-public-publish-gate",
+      "status": "proven"
+    },
+    "checklist-public-publish-gate#c03": {
+      "sha256": "3f635d070ad6ddb9398fbcd59f64895e5df3b74fffaa68d454956ebfe90f833e",
+      "doc_id": "checklist-public-publish-gate",
+      "status": "proven"
+    },
+    "template-coding-agents-md#c01": {
+      "sha256": "75be23c0b46736ea6d8bb67dca5af180c4e5213040c487d2980cbae2d6d9cf90",
+      "doc_id": "template-coding-agents-md",
+      "status": "proven"
+    },
+    "template-coding-agents-md#c02": {
+      "sha256": "4c24d83a8f2741b4f4decc497aed1bad104c2f7b8f0da900993424d8f97aff65",
+      "doc_id": "template-coding-agents-md",
+      "status": "proven"
+    },
+    "template-coding-agents-md#c03": {
+      "sha256": "7d11e61cd14c70b057d84779ae6c949709a20e8b866574360d62babcde335d31",
+      "doc_id": "template-coding-agents-md",
+      "status": "proven"
+    },
+    "template-research-agents-md#c01": {
+      "sha256": "c3fc421d3898864a550fd897085d05ba7fd927283a26380ec0c31ebad8e5ee0c",
+      "doc_id": "template-research-agents-md",
+      "status": "proven"
+    },
+    "template-research-agents-md#c02": {
+      "sha256": "a02cc1aed8301c9e10c7f1c94535593200ca62077ad262c1a4c2cf4115f5862d",
+      "doc_id": "template-research-agents-md",
+      "status": "proven"
+    },
+    "template-research-agents-md#c03": {
+      "sha256": "7cb064cabc43086354f5a546b985109c8a2a8bdec6c3a4bf27c044d3a1cac616",
+      "doc_id": "template-research-agents-md",
+      "status": "proven"
+    },
+    "template-writing-agents-md#c01": {
+      "sha256": "9d6d5a562cf016a8e209dd9d8cb42c2a6181d3fef3eeac82cba6a7c2693bb016",
+      "doc_id": "template-writing-agents-md",
+      "status": "proven"
+    },
+    "template-writing-agents-md#c02": {
+      "sha256": "c25dd637df13212bc4a4b956ac14f74c79e80dc1bf1c1712cf29b24222ce321d",
+      "doc_id": "template-writing-agents-md",
+      "status": "proven"
+    },
+    "template-writing-agents-md#c03": {
+      "sha256": "30c63b9ece3193aa935329a5fb958b55f579595b5880d5ffade83873df76ab5f",
+      "doc_id": "template-writing-agents-md",
+      "status": "proven"
+    },
+    "prompt-cross-model-review#c01": {
+      "sha256": "31ee4304f82921e5c367c1db82112e721f92572ae406c4adce942159da56aedb",
+      "doc_id": "prompt-cross-model-review",
+      "status": "proven"
+    },
+    "prompt-cross-model-review#c02": {
+      "sha256": "eb780393f162596e023715328b508fb512c921513b61828872f8079ef79aaa71",
+      "doc_id": "prompt-cross-model-review",
+      "status": "proven"
+    },
+    "prompt-cross-model-review#c03": {
+      "sha256": "58ef240602dfa8d615fdc7499dec47b944b8c8ebd7741b94caed56062b65445f",
+      "doc_id": "prompt-cross-model-review",
+      "status": "proven"
+    },
+    "prompt-de-ai-slop-editor#c01": {
+      "sha256": "8ebcce3f46af47d90e7ab0b77eec079fcff74f200c1c2c53a01549ca0f490842",
+      "doc_id": "prompt-de-ai-slop-editor",
+      "status": "proven"
+    },
+    "prompt-de-ai-slop-editor#c02": {
+      "sha256": "462b8ebca5d0f987aea3fa55d74842af3c55bd95eac6f4da37cce31af62d9502",
+      "doc_id": "prompt-de-ai-slop-editor",
+      "status": "proven"
+    },
+    "prompt-de-ai-slop-editor#c03": {
+      "sha256": "0c5ed7f8e86bb9220e515f0ed0abd76f4e7fa1d1a1c7e8a088b86b0ca65a999f",
+      "doc_id": "prompt-de-ai-slop-editor",
+      "status": "proven"
+    },
+    "prompt-paper-critical-reading#c01": {
+      "sha256": "7351f19986b62b09d404d8934ccf9df9ed7234721d0fc3172e6b38ec691a1a68",
+      "doc_id": "prompt-paper-critical-reading",
+      "status": "proven"
+    },
+    "prompt-paper-critical-reading#c02": {
+      "sha256": "3b7db662a35530d7c168f36a67eb61eb19543cff384b6bf0771904ba8197c9eb",
+      "doc_id": "prompt-paper-critical-reading",
+      "status": "proven"
+    },
+    "prompt-paper-critical-reading#c03": {
+      "sha256": "50fff0c0c890947b3a71784c635d9ca60a143a8ede1a4465e22cab7b0340c71e",
+      "doc_id": "prompt-paper-critical-reading",
+      "status": "proven"
+    },
+    "prompt-research-hypothesis-stress-test#c01": {
+      "sha256": "d52d80dbd7570f00553a77c9812d77051625a591e5f9c3722141d15729d60321",
+      "doc_id": "prompt-research-hypothesis-stress-test",
+      "status": "proven"
+    },
+    "prompt-research-hypothesis-stress-test#c02": {
+      "sha256": "8053e760141f19a0c6fa0879ba4cc3cad2b96b41b06888eaf79bef3f33d75cb8",
+      "doc_id": "prompt-research-hypothesis-stress-test",
+      "status": "proven"
+    },
+    "prompt-research-hypothesis-stress-test#c03": {
+      "sha256": "9c6250f58bcde9ddb01083aee483923d3ce02e8bbab1708c302dedf1024b50e8",
+      "doc_id": "prompt-research-hypothesis-stress-test",
+      "status": "proven"
+    },
+    "skill-kb-steward#c01": {
+      "sha256": "01688d26e1fbeb7a0bc511f72b3dad95067b5d70271d2bdcf627e64e0252cd2c",
+      "doc_id": "skill-kb-steward",
+      "status": "proven"
+    },
+    "skill-kb-steward#c02": {
+      "sha256": "b28349d410443ebd842d53f3355cee0c5531cbfb30f4ab4966656bab8d451b99",
+      "doc_id": "skill-kb-steward",
+      "status": "proven"
+    },
+    "skill-kb-steward#c03": {
+      "sha256": "008b0de8a594e327e9a10513e095b86d32c8caec14ed8d0927ebac23a55289a5",
+      "doc_id": "skill-kb-steward",
+      "status": "proven"
+    },
+    "skill-kb-steward#c04": {
+      "sha256": "d0444b84fd953e16ff825132f29a4ff5b61209e6ac91215a9111ddbb691dc63e",
+      "doc_id": "skill-kb-steward",
+      "status": "proven"
+    },
+    "skill-kb-steward#c05": {
+      "sha256": "a40f8fb8faa617e3faf78e956f28cc2b7822ef5a2fa738e5064ce9a3a48a5da9",
+      "doc_id": "skill-kb-steward",
+      "status": "proven"
+    },
+    "skill-kb-steward#c06": {
+      "sha256": "f299383594a8145233b871d4b581290e6456551dd4f2e94fb324667e353b9cdd",
+      "doc_id": "skill-kb-steward",
+      "status": "proven"
+    },
+    "skill-kb-steward#c07": {
+      "sha256": "90b0728fd692866d3bed70f50f40bc72b85401db5be5a3f84333a181a7007445",
+      "doc_id": "skill-kb-steward",
+      "status": "proven"
+    },
+    "skill-kb-steward#c08": {
+      "sha256": "7276c97ecc1c7d17ebc33b86adbe6337370f220e2fd926240ffb02fb4b60b552",
+      "doc_id": "skill-kb-steward",
+      "status": "proven"
+    },
+    "skill-kb-steward#c09": {
+      "sha256": "b66474cc10722005c238525204b5ddd3bf3560878f571b4db012b4c4a5de08d4",
+      "doc_id": "skill-kb-steward",
+      "status": "proven"
+    },
+    "skill-paper-deep-dive#c01": {
+      "sha256": "2883378cf8beb9b71b4533b92c8db40b50a8db61a4ed74651e5f1341b393d790",
+      "doc_id": "skill-paper-deep-dive",
+      "status": "proven"
+    },
+    "skill-paper-deep-dive#c02": {
+      "sha256": "1ffbb0f4e17e792f30274481ce31e215221a8d58207bac7b6f0df543c68f7733",
+      "doc_id": "skill-paper-deep-dive",
+      "status": "proven"
+    },
+    "skill-paper-deep-dive#c03": {
+      "sha256": "6f50beea3b2e7219109c3cfd9ab252c4dabf675c9d86f3b0cbca5182164f52b4",
+      "doc_id": "skill-paper-deep-dive",
+      "status": "proven"
+    }
+  }
+}

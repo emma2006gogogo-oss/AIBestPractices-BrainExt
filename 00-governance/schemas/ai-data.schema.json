@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aibestpractices-brainext.local/schemas/ai-data.schema.json",
+  "title": "AIBestPractices-BrainExt AI Data Layer Contracts",
+  "type": "object",
+  "properties": {
+    "manifest": {
+      "type": "object",
+      "required": ["schema_version", "doc_count", "documents"],
+      "properties": {
+        "schema_version": { "type": "string" },
+        "doc_count": { "type": "integer" },
+        "documents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "slug", "path", "title", "layer", "doc_type", "status", "trigger_summary", "approx_tokens"]
+          }
+        }
+      }
+    },
+    "digest_record": {
+      "type": "object",
+      "required": ["id", "slug", "path", "title", "status", "summary", "key_takeaways", "section_map"]
+    },
+    "chunk_record": {
+      "type": "object",
+      "required": ["chunk_id", "doc_id", "slug", "path", "layer", "status", "breadcrumb", "start_line", "end_line", "approx_tokens", "sha256", "text"]
+    },
+    "graph_edge": {
+      "type": "object",
+      "required": ["source", "target", "type"],
+      "properties": {
+        "type": {
+          "enum": ["DERIVED_FROM", "VALIDATED_BY", "SUPERSEDES", "CONFLICTS_WITH", "IMPLEMENTS", "RELATES_TO"]
+        }
+      }
+    }
+  }
+}

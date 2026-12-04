@@ -1,0 +1,31 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Node / VitePress
+node_modules/
+.vitepress/cache/
+.vitepress/dist/
+
+# Local private overrides & secrets
+*.local.md
+.env
+.env.*
+!.env.example
+
+# Heavy binary vector stores (rebuilt locally via build_ai_layer.py --embed)
+04-ai-data/vectors/kb.lance/
+04-ai-data/vectors/*.sqlite
+04-ai-data/vectors/*.db
+04-ai-data/vectors/embeddings.npy

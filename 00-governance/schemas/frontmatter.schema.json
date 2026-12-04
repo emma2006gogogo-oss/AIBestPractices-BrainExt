@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aibestpractices-brainext.local/schemas/frontmatter.schema.json",
+  "title": "AIBestPractices-BrainExt Markdown Frontmatter Schema",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "layer",
+    "doc_type",
+    "status",
+    "confidence",
+    "last_verified",
+    "domains",
+    "tools",
+    "tags",
+    "summary"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 2
+    },
+    "layer": {
+      "type": "string",
+      "enum": ["governance", "raw-sources", "curated-knowledge", "reusable-assets", "ai-data"]
+    },
+    "doc_type": {
+      "type": "string",
+      "enum": [
+        "constitution",
+        "sop",
+        "raw-source",
+        "inbox",
+        "routing-matrix",
+        "tool-guide",
+        "model-card",
+        "domain-playbook",
+        "case-study",
+        "deprecated",
+        "skill",
+        "project-config",
+        "prompt",
+        "checklist"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "experimental", "proven", "stale", "deprecated"]
+    },
+    "confidence": {
+      "type": "string",
+      "enum": ["high", "medium", "low"]
+    },
+    "last_verified": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "domains": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "software-engineering",
+          "paper-learning",
+          "scientific-research",
+          "product-design",
+          "research-and-writing",
+          "data-analysis"
+        ]
+      }
+    },
+    "tools": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["antigravity", "claude-code", "codex", "grok", "notebooklm"]
+      }
+    },
+    "models": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["claude", "gpt-and-codex", "gemini", "grok", "open-weights"]
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 10
+    },
+    "derived_from": { "type": "array", "items": { "type": "string" } },
+    "validated_by": { "type": "array", "items": { "type": "string" } },
+    "implements": { "type": "array", "items": { "type": "string" } },
+    "supersedes": { "type": "array", "items": { "type": "string" } },
+    "superseded_by": { "type": "array", "items": { "type": "string" } },
+    "conflicts_with": { "type": "array", "items": { "type": "string" } },
+    "deprecation_reason": { "type": "string" },
+    "source_url": { "type": "string" },
+    "publisher": { "type": "string" },
+    "fetched_at": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "content_sha256": { "type": "string" },
+    "license_note": { "type": "string" }
+  }
+}
