@@ -9,12 +9,12 @@
 - **异步验证与异构审计**：**Codex** 负责隔离沙箱内跑通长耗单测回归，并对 Claude Code 产出的核心 Diff 进行跨模型对抗式 Code Review。
 
 ## 关联工具、路由与实战指南（按 `kb_query.py digest <slug>` 按需下钻）
+- `antigravity-large-codebase-context-guide` (proven, `02-curated-knowledge/02-tools/antigravity/antigravity-large-codebase-context-guide.md`): 依据 Google Antigravity 官方文档与大仓上下文工程实践，规范中大规模代码库中的四层渐进式项目认知架构、多 AI 工具文件只读隔离与三重零污染守护，以及四级定期增量防漂移更新闭环。
 - `case-cross-model-code-review` (proven, `02-curated-knowledge/05-case-studies/case-cross-model-code-review.md`): 复盘在增量缓存与并发索引任务中，如何用 Claude Code 主力编码后再交由 Codex 带着红队提示词抓出隐蔽并发与幂等性漏洞。
 - `claude-code-pitfalls` (proven, `02-curated-knowledge/02-tools/claude-code/claude-code-pitfalls.md`): 总结 Claude Code 长会话上下文腐化、过度重构、测试断言弱化与配置膨胀等典型坑点。
 - `codex-pitfalls` (proven, `02-curated-knowledge/02-tools/codex/codex-pitfalls.md`): 梳理 Codex 在异步任务描述、测试命令缺失、沙箱网络限制与过度推理延迟上的常见踩坑。
 - `claude-code-overview-and-setup` (proven, `02-curated-knowledge/02-tools/claude-code/claude-code-overview-and-setup.md`): 确立 Claude Code 为日常软件研发/工程编码主力引擎，详解分层 CLAUDE.md、权限配置、Hooks 与 MCP 工程基线。
 - `codex-killer-workflows` (proven, `02-curated-knowledge/02-tools/codex/codex-killer-workflows.md`): 详解 Codex 的三大高收益场景：跨模型对抗式 Diff 审计、后台自治单测修复环以及科研消融实验自动化执行。
-- `codex-overview-and-setup` (proven, `02-curated-knowledge/02-tools/codex/codex-overview-and-setup.md`): 定位 Codex 在个人栈中的角色——异步沙箱测试回归、批量迁移与对 Claude Code 产出的跨模型对抗审计。
 
 ## 可直接调用资产 (`03-reusable-assets/`)
 - `checklist-pr-merge-gate` (`03-reusable-assets/checklists/checklist-pr-merge-gate.md`): 主力编码完成后合并主干前的必查清单，防止测试断言弱化、幽灵依赖与 UI 未实测合入。
@@ -31,6 +31,6 @@
 ## 高频避坑铁律
 - [playbook-software-engineering] 用单一模型“自写自审”，导致隐藏的边界假设共振漏网（见 [[case-cross-model-code-review|跨模型代码审计战例]]）。
 - [playbook-software-engineering] 跳过 `browser` subagent，仅凭静态编译通过或 `curl` 返回 200 就宣布前端功能完成。
-- [case-cross-model-code-review] 以为“自己写的代码跑通了 18 个单测”就等于没有逻辑死角（单测往往复刻了编码者同一套心智假设）。
-- [claude-code-pitfalls] 让 Claude Code 在没有 Git 提交备份的工作区里直接执行跨 20+ 文件的大重构。
-- [claude-code-pitfalls] 把一次性临时脚本散落在项目根目录而不清理。
+- [antigravity-large-codebase-context-guide] 直接修改、覆盖或用 symlink 替换 `CLAUDE.md`、`.cursorrules` 等其他 AI 工具文件，导致跨工具配置冲突或破坏团队既有工作流。
+- [antigravity-large-codebase-context-guide] 在 `GEMINI.md` 中盲目用 `@` 全量展开冗长的 `CLAUDE.md`，既挤占 24 KB 单文件上限与 20,000 tokens 规则预算，又混入 Claude Code 专属命令造成指令冲突。
+- [antigravity-large-codebase-context-guide] 把静态 `tree` 完整文件列表或大段易变接口清单硬编码进根 `GEMINI.md`，上线一周即漂移失效。

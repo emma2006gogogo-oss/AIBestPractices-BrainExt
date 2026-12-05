@@ -55,8 +55,16 @@
 {"source": "antigravity-killer-workflows", "target": "raw-google-antigravity-and-gemini-guide", "type": "DERIVED_FROM"}
 {"source": "antigravity-killer-workflows", "target": "case-multi-paper-world-model-synthesis", "type": "VALIDATED_BY"}
 {"source": "antigravity-killer-workflows", "target": "prompt-de-ai-slop-editor", "type": "RELATES_TO"}
+{"source": "antigravity-large-codebase-context-guide", "target": "raw-google-antigravity-and-gemini-guide", "type": "DERIVED_FROM"}
+{"source": "antigravity-large-codebase-context-guide", "target": "template-coding-agents-md", "type": "IMPLEMENTS"}
+{"source": "antigravity-large-codebase-context-guide", "target": "antigravity-overview-and-setup", "type": "RELATES_TO"}
+{"source": "antigravity-large-codebase-context-guide", "target": "antigravity-killer-workflows", "type": "RELATES_TO"}
+{"source": "antigravity-large-codebase-context-guide", "target": "antigravity-pitfalls", "type": "RELATES_TO"}
+{"source": "antigravity-large-codebase-context-guide", "target": "playbook-software-engineering", "type": "RELATES_TO"}
+{"source": "antigravity-large-codebase-context-guide", "target": "claude-code-overview-and-setup", "type": "RELATES_TO"}
 {"source": "antigravity-overview-and-setup", "target": "raw-google-antigravity-and-gemini-guide", "type": "DERIVED_FROM"}
 {"source": "antigravity-overview-and-setup", "target": "template-coding-agents-md", "type": "RELATES_TO"}
+{"source": "antigravity-overview-and-setup", "target": "antigravity-large-codebase-context-guide", "type": "RELATES_TO"}
 {"source": "antigravity-overview-and-setup", "target": "antigravity-pitfalls", "type": "RELATES_TO"}
 {"source": "antigravity-pitfalls", "target": "raw-google-antigravity-and-gemini-guide", "type": "DERIVED_FROM"}
 {"source": "claude-code-killer-workflows", "target": "raw-anthropic-claude-code-guide", "type": "DERIVED_FROM"}
@@ -125,6 +133,7 @@
 {"source": "playbook-software-engineering", "target": "prompt-cross-model-review", "type": "IMPLEMENTS"}
 {"source": "playbook-software-engineering", "target": "checklist-pr-merge-gate", "type": "IMPLEMENTS"}
 {"source": "playbook-software-engineering", "target": "claude-code-pitfalls", "type": "RELATES_TO"}
+{"source": "playbook-software-engineering", "target": "antigravity-large-codebase-context-guide", "type": "RELATES_TO"}
 {"source": "case-cross-model-code-review", "target": "prompt-cross-model-review", "type": "RELATES_TO"}
 {"source": "case-cross-model-code-review", "target": "claude-code-killer-workflows", "type": "RELATES_TO"}
 {"source": "case-cross-model-code-review", "target": "codex-killer-workflows", "type": "RELATES_TO"}

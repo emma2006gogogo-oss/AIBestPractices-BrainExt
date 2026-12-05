@@ -5,7 +5,7 @@ layer: curated-knowledge
 doc_type: tool-guide
 status: proven
 confidence: high
-last_verified: 2026-12-04
+last_verified: 2026-12-05
 domains:
   - software-engineering
   - paper-learning
@@ -49,7 +49,7 @@ derived_from:
 ## 推荐配置基线
 
 1. **项目级权限策略**：开启 Terminal Sandbox（`proceed-in-sandbox`）作为默认安全网；仅对明确需要联网的拉取操作放行。
-2. **工作区入口规范**：在仓库根目录维护 `AGENTS.md`（见 [[template-coding-agents-md|工程编码模板]]），明确检索优先顺序与校验命令。
+2. **工作区入口规范**：在仓库根目录维护 `AGENTS.md`（见 [[template-coding-agents-md|工程编码模板]]），明确检索优先顺序与校验命令。中大规模或多 AI 共存仓库改用独立 `GEMINI.md` + `.agents/` 分层并严格只读外部 AI 文件（详见 [[antigravity-large-codebase-context-guide|Antigravity 中大项目上下文治理指南]]）。
 3. **内置科研插件栈**：在科研与论文场景下安装并启用 `Scientific Literature` 插件（以及按需配合 `Science Overview`）。
 
 ## 反模式与避坑

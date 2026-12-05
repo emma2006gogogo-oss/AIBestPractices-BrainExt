@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "doc_count": 57,
+  "doc_count": 58,
   "documents": [
     {
       "id": "constitution",
@@ -666,6 +666,39 @@
       "approx_tokens": 754
     },
     {
+      "id": "antigravity-large-codebase-context-guide",
+      "slug": "antigravity-large-codebase-context-guide",
+      "path": "02-curated-knowledge/02-tools/antigravity/antigravity-large-codebase-context-guide.md",
+      "title": "Google Antigravity 中大规模项目渐进式上下文治理指南（官方文档版）",
+      "layer": "curated-knowledge",
+      "doc_type": "tool-guide",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-05",
+      "domains": [
+        "software-engineering"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini"
+      ],
+      "tags": [
+        "antigravity",
+        "context-engineering",
+        "large-codebase",
+        "rules",
+        "skills",
+        "hooks",
+        "automation",
+        "multi-tool-isolation",
+        "official-docs"
+      ],
+      "trigger_summary": "依据 Google Antigravity 官方文档与大仓上下文工程实践，规范中大规模代码库中的四层渐进式项目认知架构、多 AI 工具文件只读隔离与三重零污染守护，以及四级定期增量防漂移更新闭环。",
+      "approx_tokens": 3935
+    },
+    {
       "id": "antigravity-overview-and-setup",
       "slug": "antigravity-overview-and-setup",
       "path": "02-curated-knowledge/02-tools/antigravity/antigravity-overview-and-setup.md",
@@ -674,7 +707,7 @@
       "doc_type": "tool-guide",
       "status": "proven",
       "confidence": "high",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-05",
       "domains": [
         "software-engineering",
         "paper-learning",
@@ -698,7 +731,7 @@
         "sandbox"
       ],
       "trigger_summary": "梳理 Google Antigravity（App/CLI/IDE/SDK）的核心定位、Rules/Skills/Plugins/MCP 定制体系、Terminal Sandbox 与 Plan/Execute 协同架构。",
-      "approx_tokens": 488
+      "approx_tokens": 527
     },
     {
       "id": "antigravity-pitfalls",
@@ -1355,7 +1388,7 @@
       "doc_type": "domain-playbook",
       "status": "proven",
       "confidence": "high",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-05",
       "domains": [
         "software-engineering"
       ],
@@ -1376,7 +1409,7 @@
         "cross-review"
       ],
       "trigger_summary": "定义以 Claude Code 为日常主力编码引擎、Google Antigravity 负责架构规划与 UI 验证、Codex 负责异步单测与跨模型审计的工程闭环。",
-      "approx_tokens": 554
+      "approx_tokens": 606
     },
     {
       "id": "case-cross-model-code-review",

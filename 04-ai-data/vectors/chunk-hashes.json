@@ -1,5 +1,5 @@
 {
-  "chunk_count": 245,
+  "chunk_count": 260,
   "chunks": {
     "constitution#c01": {
       "sha256": "d1879e7f6b786020f9b1cee0c910a6e8ee2b2643f2ab3bdb748e33ec3d2a5058",
@@ -471,6 +471,81 @@
       "doc_id": "antigravity-killer-workflows",
       "status": "proven"
     },
+    "antigravity-large-codebase-context-guide#c01": {
+      "sha256": "0cdbb7a7890fe3ee172b8fe830341accca2ca4563e0772f9e8ddb1de3392c3bf",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c02": {
+      "sha256": "9a208b05a5fa3fbdf61ccf2271da3b444c1361996b8c0d17906e689e1b395533",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c03": {
+      "sha256": "9a3405e28c97a9549d7f7d84f331322e818b82568d69085ec0379a883947d4ce",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c04": {
+      "sha256": "3207bdc3a0418c61ac322f352cd33c07ced8b7e676b72af5e1ad8dad011d4dfb",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c05": {
+      "sha256": "5f2eda063ec02dbe4c73052883b0fd87983854af9fb6a0948849810ea9de5e58",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c06": {
+      "sha256": "15a0988a25475f433fc56112c475c6aba706c3212e7347fc7e609eb67ef94b5b",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c07": {
+      "sha256": "56e5e1566f1816f909796e8d3eebb7922226496a0c6c5124b2c260f72990267f",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c08": {
+      "sha256": "9292ad882ff41bec76615cedabf4ecaa0d8c90d4ad08e7278617ab56c2dbf088",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c09": {
+      "sha256": "7cfe7e1d4bdc45070977fac1b1b74be96f0ae246a110d91c530eeec14b57626f",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c10": {
+      "sha256": "d43e833b2537a66a0c591e5840ebd226a5636b4dc70ec394c04761b2fb4d55c2",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c11": {
+      "sha256": "f27702a04c26d10af850aa2712f1182874eb6c3e75b0fa56f215b728fa9fa38b",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c12": {
+      "sha256": "0b6b95e824cfd22b9cac15242e4e7359e2019325a47de9e23d086ffd380003c1",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c13": {
+      "sha256": "2164e3d43ae592423bf6ee23257c6e5170d9bc108662dfe1a73e9e1ef343376b",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c14": {
+      "sha256": "441d69c1165399fe30fad7d53158520631b11efce5f39f1c594f6c863257e102",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c15": {
+      "sha256": "ac4a623f98f4d6b1ccd4b0b3240a44c5a185964f3de81e6d80006962dad57054",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
     "antigravity-overview-and-setup#c01": {
       "sha256": "c112174900954261343b8ab78e1e7e2816037cd6634d6c894703a8c90c4bf4dd",
       "doc_id": "antigravity-overview-and-setup",
@@ -487,7 +562,7 @@
       "status": "proven"
     },
     "antigravity-overview-and-setup#c04": {
-      "sha256": "71d364dac06625bac15aa69c4aa9b2198626830b474f5ad971f51da92b090042",
+      "sha256": "ea1470bbc84a1e22fd4fa9434f54c7922ad89af2523c9910381b38c60857ca12",
       "doc_id": "antigravity-overview-and-setup",
       "status": "proven"
     },
@@ -947,7 +1022,7 @@
       "status": "proven"
     },
     "playbook-software-engineering#c04": {
-      "sha256": "27f41e23e4fa9578c37a4c8144095fc56c729eab838b5c0cbc767242af3795d9",
+      "sha256": "f095a272a42fae0c44b2f3b57a91a920fc01241e2a2de05cb41a3860cfe33898",
       "doc_id": "playbook-software-engineering",
       "status": "proven"
     },

@@ -5,7 +5,7 @@ layer: curated-knowledge
 doc_type: domain-playbook
 status: proven
 confidence: high
-last_verified: 2026-12-04
+last_verified: 2026-12-05
 domains:
   - software-engineering
 tools:
@@ -56,6 +56,7 @@ implements:
 
 1. 新建工程仓库直接套用 [[template-coding-agents-md|工程编码 AGENTS.md 模板]]，确保构建/测试命令一行可跑。
 2. 完成每个独立子功能后，在 Claude Code 中及时 `/clear`，严禁多任务堆叠引发上下文腐化（详见 [[claude-code-pitfalls|Claude Code 避坑]]）。
+3. 中大规模或多 AI 共存仓库接入 Antigravity 时，遵循 [[antigravity-large-codebase-context-guide|Antigravity 中大项目上下文治理指南]]，保持对 `CLAUDE.md` 等外部 AI 文件只读隔离，并通过增量游标定期防漂移更新。
 
 ## 反模式与避坑
 
