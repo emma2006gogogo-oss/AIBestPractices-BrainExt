@@ -24,9 +24,9 @@
 - `skill-paper-deep-dive` (`03-reusable-assets/skills/paper-deep-dive/SKILL.md`): 封装前沿大模型、具身智能、世界模型与 AI 芯片论文的四阶伴学精读与源码核验流程。
 
 ## 权威溯源锚点 (`01-raw-sources/`)
+- `raw-antigravity-migration-guides` (`01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-migration-guides.md`)
+- `raw-antigravity-remote-and-ssh` (`01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-remote-and-ssh.md`)
 - `raw-chip-ai-systems-reading-list` (`01-raw-sources/papers-and-reports/chip-and-ai-systems/raw-chip-ai-systems-reading-list.md`)
-- `raw-embodied-world-models-reading-list` (`01-raw-sources/papers-and-reports/embodied-and-world-models/raw-embodied-world-models-reading-list.md`)
-- `raw-frontier-llm-reading-list` (`01-raw-sources/papers-and-reports/frontier-llms/raw-frontier-llm-reading-list.md`)
 
 ## 高频避坑铁律
 - [playbook-scientific-research] 让大模型在没有真实仿真/Profile 数据的情况下“脑补加速比或能耗数字”。

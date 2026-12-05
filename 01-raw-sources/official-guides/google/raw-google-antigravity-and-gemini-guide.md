@@ -5,7 +5,7 @@ layer: raw-sources
 doc_type: raw-source
 status: proven
 confidence: high
-last_verified: 2026-12-04
+last_verified: 2026-12-05
 domains:
   - software-engineering
   - paper-learning
@@ -27,7 +27,7 @@ tags:
 summary: 汇总 Google Antigravity 官方文档 Sitemap（llms.txt）、Gemini 长上下文与多模态开发指南及 NotebookLM 官方文档指针。
 source_url: https://antigravity.google/llms.txt
 publisher: Google
-fetched_at: 2026-12-04
+fetched_at: 2026-12-05
 content_sha256: pointer-card
 license_note: Official public documentation pointer; copyright belongs to Google.
 ---
@@ -53,3 +53,20 @@ license_note: Official public documentation pointer; copyright belongs to Google
 | Antigravity Python SDK | `https://github.com/google-antigravity/antigravity-sdk-python` | 编程式 Agent 调度、编排 API 与自定义工具暴露 |
 | Gemini Long Context & Prompting | `https://ai.google.dev/gemini-api/docs/long-context` | 百万级上下文最佳实践、多模态输入组织与缓存策略 |
 | NotebookLM 官方帮助 | `https://support.google.com/notebooklm` | 信源上限、引用溯源机制、Audio Overview 与思维导图 |
+
+## Antigravity 官方权威文档库（`official-docs/`）
+
+基于 `https://antigravity.google/llms.txt` 筛选精编的 12 篇只读权威文档，全部保留原始英文术语、命令参数与出处链接：
+
+- 平台与模型：[[raw-antigravity-platform-and-models|平台形态选型、快速上手与模型策略]]
+- 工程基石：[[raw-antigravity-learn-foundations|提示工程、上下文窗口、Agent 机制与验证护栏]]
+- CLI 专题：[[raw-antigravity-cli-best-practices|CLI（agy）核心工作流、执行模式与无头自动化]]
+- App 专题：[[raw-antigravity-app-core-workflows|App 核心交互、上下文引用、Artifacts 与变更审阅]]
+- 命令与编排：[[raw-antigravity-orchestration-commands|斜杠命令、深度推理与多智能体编排]]
+- 规则与技能：[[raw-antigravity-customization-rules-skills|定制发现机制、Rules 规则、Agent Skills 与自定义 Subagents]]
+- 扩展与协议：[[raw-antigravity-hooks-mcp-plugins|Hooks 确定性拦截、MCP / MCP Apps、Plugins 与 Sidecars]]
+- 安全与沙箱：[[raw-antigravity-permissions-and-sandbox|Agent 权限治理与 OS 原生终端沙箱]]
+- 浏览器与 IDE：[[raw-antigravity-browser-and-ide|浏览器自动化验证与 IDE 扩展生态]]
+- 远程开发：[[raw-antigravity-remote-and-ssh|Remote Agents、Remote Control 与 SSH 远程开发]]
+- Python SDK：[[raw-antigravity-python-sdk|Python SDK 编程式 Agent、策略、工具与本地模型]]
+- 配置迁移：[[raw-antigravity-migration-guides|从 Claude Code、Codex 与 Cursor 迁移配置与插件]]

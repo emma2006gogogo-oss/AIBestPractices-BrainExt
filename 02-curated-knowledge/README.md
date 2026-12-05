@@ -12,7 +12,7 @@
   - [前沿模型能力对比矩阵](./01-routing-matrix/model-capability-matrix.md)
   - [多工具黄金组合拳](./01-routing-matrix/multi-tool-combo-patterns.md)
 - **五大主力工具（`02-tools/`）**
-  - **Antigravity**：[概览与配置](./02-tools/antigravity/antigravity-overview-and-setup.md) · [杀手工作流](./02-tools/antigravity/antigravity-killer-workflows.md) · [芯片与 AI 科研实践](./02-tools/antigravity/antigravity-chip-ai-research-guide.md) · [中大项目上下文治理](./02-tools/antigravity/antigravity-large-codebase-context-guide.md) · [避坑指南](./02-tools/antigravity/antigravity-pitfalls.md)
+  - **Antigravity**：[概览与配置](./02-tools/antigravity/antigravity-overview-and-setup.md) · [杀手工作流](./02-tools/antigravity/antigravity-killer-workflows.md) · [芯片与 AI 科研实践](./02-tools/antigravity/antigravity-chip-ai-research-guide.md) · [中大项目上下文治理](./02-tools/antigravity/antigravity-large-codebase-context-guide.md) · [避坑指南](./02-tools/antigravity/antigravity-pitfalls.md) · [官方文档库](../01-raw-sources/official-guides/antigravity/official-docs/README.md)
   - **Claude Code（编码主力）**：[概览与配置](./02-tools/claude-code/claude-code-overview-and-setup.md) · [杀手工作流](./02-tools/claude-code/claude-code-killer-workflows.md) · [避坑指南](./02-tools/claude-code/claude-code-pitfalls.md)
   - **Codex**：[概览与配置](./02-tools/codex/codex-overview-and-setup.md) · [异步与审计流](./02-tools/codex/codex-killer-workflows.md) · [避坑指南](./02-tools/codex/codex-pitfalls.md)
   - **Grok**：[实时情报与 DeepSearch](./02-tools/grok/grok-overview-and-workflows.md) · [避坑指南](./02-tools/grok/grok-pitfalls.md)

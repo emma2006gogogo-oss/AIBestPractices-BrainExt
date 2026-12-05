@@ -23,8 +23,9 @@
 - `skill-kb-steward` (`03-reusable-assets/skills/kb-steward/SKILL.md`): 知识库日常维护专用 Skill，覆盖口述记入 Inbox、提炼晋升、过期废弃、为新项目生成定制 AGENTS.md 及重编 04-ai-data。
 
 ## 权威溯源锚点 (`01-raw-sources/`)
+- `raw-antigravity-browser-and-ide` (`01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-browser-and-ide.md`)
 - `raw-xai-grok-guide` (`01-raw-sources/official-guides/xai/raw-xai-grok-guide.md`)
-- `raw-google-antigravity-and-gemini-guide` (`01-raw-sources/official-guides/google/raw-google-antigravity-and-gemini-guide.md`)
+- `raw-antigravity-customization-rules-skills` (`01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-customization-rules-skills.md`)
 
 ## 高频避坑铁律
 - [playbook-research-and-writing] 未先对齐核心论点与一手证据表，就直接让模型“写一篇 5000 字深度研报”（必然堆砌正确废话与编造数据）。

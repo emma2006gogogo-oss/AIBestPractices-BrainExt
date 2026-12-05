@@ -147,6 +147,25 @@ export default defineConfig({
         ]
       },
       {
+        text: '01 Antigravity 官方文档库 (official-docs)',
+        collapsed: true,
+        items: [
+          { text: '官方文档库总览与筛选记录', link: '/01-raw-sources/official-guides/antigravity/official-docs/README' },
+          { text: '平台形态选型与模型策略', link: '/01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-platform-and-models' },
+          { text: '工程基石：提示、上下文与验证护栏', link: '/01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-learn-foundations' },
+          { text: 'CLI 最佳实践、模式与无头自动化', link: '/01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-cli-best-practices' },
+          { text: 'App 核心工作流：@、Artifacts 与审阅', link: '/01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-app-core-workflows' },
+          { text: '斜杠命令、深度推理与多智能体编排', link: '/01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-orchestration-commands' },
+          { text: '定制发现、Rules、Skills 与 Subagents', link: '/01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-customization-rules-skills' },
+          { text: 'Hooks、MCP / MCP Apps、Plugins 与 Sidecars', link: '/01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-hooks-mcp-plugins' },
+          { text: 'Agent 权限治理与 OS 原生终端沙箱', link: '/01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-permissions-and-sandbox' },
+          { text: '浏览器自动化验证与 IDE 扩展生态', link: '/01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-browser-and-ide' },
+          { text: 'Remote Agents、Remote Control 与 SSH', link: '/01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-remote-and-ssh' },
+          { text: 'Python SDK 编程式 Agent 与本地模型', link: '/01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-python-sdk' },
+          { text: '从 Claude Code / Codex / Cursor 迁移', link: '/01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-migration-guides' }
+        ]
+      },
+      {
         text: '02 路由矩阵与工具深潜',
         items: [
           { text: '工具 × 任务路由矩阵', link: '/02-curated-knowledge/01-routing-matrix/tool-task-routing-matrix' },

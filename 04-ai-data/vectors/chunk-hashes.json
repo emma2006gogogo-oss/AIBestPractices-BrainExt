@@ -1,5 +1,5 @@
 {
-  "chunk_count": 260,
+  "chunk_count": 387,
   "chunks": {
     "constitution#c01": {
       "sha256": "d1879e7f6b786020f9b1cee0c910a6e8ee2b2643f2ab3bdb748e33ec3d2a5058",
@@ -186,6 +186,621 @@
       "doc_id": "raw-anthropic-claude-code-guide",
       "status": "proven"
     },
+    "raw-antigravity-app-core-workflows#c01": {
+      "sha256": "e1b9a9c845b720773171d7d55896da59c9cd42ff376583a1f884c92df09f12bc",
+      "doc_id": "raw-antigravity-app-core-workflows",
+      "status": "proven"
+    },
+    "raw-antigravity-app-core-workflows#c02": {
+      "sha256": "489b7d5fcc057f4992be83b30d44243a636f5c0b0df34fedbb2fc166eb293870",
+      "doc_id": "raw-antigravity-app-core-workflows",
+      "status": "proven"
+    },
+    "raw-antigravity-app-core-workflows#c03": {
+      "sha256": "68bf2589e93f807c5c216970ded7eebe40b898a1a016dc6edeabb6b30c04ae9d",
+      "doc_id": "raw-antigravity-app-core-workflows",
+      "status": "proven"
+    },
+    "raw-antigravity-app-core-workflows#c04": {
+      "sha256": "7fc02a24330134930cd650ff5d070115a3395ec917aecee729ef0754c4dc1292",
+      "doc_id": "raw-antigravity-app-core-workflows",
+      "status": "proven"
+    },
+    "raw-antigravity-app-core-workflows#c05": {
+      "sha256": "46ebcd98cbfe6d0230fe21bd4f2de881ca21aae4d31e8e5b3059e4aba184df41",
+      "doc_id": "raw-antigravity-app-core-workflows",
+      "status": "proven"
+    },
+    "raw-antigravity-app-core-workflows#c06": {
+      "sha256": "92315f7c09ba32bd089427797d9c14d7831ede638a884a787c669971f95386d1",
+      "doc_id": "raw-antigravity-app-core-workflows",
+      "status": "proven"
+    },
+    "raw-antigravity-app-core-workflows#c07": {
+      "sha256": "0d50c35e107351112b943f3af4dcfecbd31bf351805f7cc2a69e4c271ebc63e6",
+      "doc_id": "raw-antigravity-app-core-workflows",
+      "status": "proven"
+    },
+    "raw-antigravity-app-core-workflows#c08": {
+      "sha256": "61428d1f7ddf7b1d9a3ef529f42b51b51dae7c6f1658d2dbb962c5b6b6e867b2",
+      "doc_id": "raw-antigravity-app-core-workflows",
+      "status": "proven"
+    },
+    "raw-antigravity-app-core-workflows#c09": {
+      "sha256": "8a217f0da623f911c8499e7528fc001327d17c4c809b20ef41e5b419a2c0cf29",
+      "doc_id": "raw-antigravity-app-core-workflows",
+      "status": "proven"
+    },
+    "raw-antigravity-app-core-workflows#c10": {
+      "sha256": "6f5c6c63d8598cd18c72a386549956ab46bad628e68e0e8abe7a6ded16b132d1",
+      "doc_id": "raw-antigravity-app-core-workflows",
+      "status": "proven"
+    },
+    "raw-antigravity-app-core-workflows#c11": {
+      "sha256": "6ef360bd68b7d5ef7b99d05ecd782617d1825b7b8c8c44b96c8977369f6a7d95",
+      "doc_id": "raw-antigravity-app-core-workflows",
+      "status": "proven"
+    },
+    "raw-antigravity-browser-and-ide#c01": {
+      "sha256": "6207058e9b443abe3e00c2f9d9323560cc6c91a749926c0270ff9a54643ad01d",
+      "doc_id": "raw-antigravity-browser-and-ide",
+      "status": "proven"
+    },
+    "raw-antigravity-browser-and-ide#c02": {
+      "sha256": "4d7513a5bfe8a293c95376815a78b18e993a93699955faa93feb965598931af9",
+      "doc_id": "raw-antigravity-browser-and-ide",
+      "status": "proven"
+    },
+    "raw-antigravity-browser-and-ide#c03": {
+      "sha256": "f1ae410f6bba1475d90bc93dcd5403c83580dbd14c0c4ea7c7b6b7838a875596",
+      "doc_id": "raw-antigravity-browser-and-ide",
+      "status": "proven"
+    },
+    "raw-antigravity-browser-and-ide#c04": {
+      "sha256": "780f20dd95028b6c47314eedabdeb606e06704b41d538e1178c2db3ac4779faf",
+      "doc_id": "raw-antigravity-browser-and-ide",
+      "status": "proven"
+    },
+    "raw-antigravity-browser-and-ide#c05": {
+      "sha256": "ff7bb763ce2e1be42b41aa273ad91c022bd38a76c5a321f3aa68cd73c287c1de",
+      "doc_id": "raw-antigravity-browser-and-ide",
+      "status": "proven"
+    },
+    "raw-antigravity-browser-and-ide#c06": {
+      "sha256": "1d388e97f01e7fa4dc853dc7432c75bb0aca3292ecffdce12fc7a77a1de7e2a0",
+      "doc_id": "raw-antigravity-browser-and-ide",
+      "status": "proven"
+    },
+    "raw-antigravity-browser-and-ide#c07": {
+      "sha256": "9df31debdd87ddc35f995400d020af7ea3f30c6cbc1b3d4a8fd6eed61da181b4",
+      "doc_id": "raw-antigravity-browser-and-ide",
+      "status": "proven"
+    },
+    "raw-antigravity-browser-and-ide#c08": {
+      "sha256": "dc52a49ac3a689ae4425018044ff75ecd0d9afe51319317761c7b3905e354f35",
+      "doc_id": "raw-antigravity-browser-and-ide",
+      "status": "proven"
+    },
+    "raw-antigravity-browser-and-ide#c09": {
+      "sha256": "ee356b2e25717237cdc20cc473c25b1691610338d1a89c68bc202420c1629f31",
+      "doc_id": "raw-antigravity-browser-and-ide",
+      "status": "proven"
+    },
+    "raw-antigravity-browser-and-ide#c10": {
+      "sha256": "a29ecb1b349f26e8fa890525a3839bffe25cc1dff924fa4e69dc9ee3dcd3fcf0",
+      "doc_id": "raw-antigravity-browser-and-ide",
+      "status": "proven"
+    },
+    "raw-antigravity-cli-best-practices#c01": {
+      "sha256": "6864d59eac305152d7be7eaa81c1c89a24675320568c71714f71bbe650a9271c",
+      "doc_id": "raw-antigravity-cli-best-practices",
+      "status": "proven"
+    },
+    "raw-antigravity-cli-best-practices#c02": {
+      "sha256": "cd1c14e7449abd0c51cde9b591dd41f6c27b7c02e74e5e504d8963da996973f3",
+      "doc_id": "raw-antigravity-cli-best-practices",
+      "status": "proven"
+    },
+    "raw-antigravity-cli-best-practices#c03": {
+      "sha256": "0e5b1e07a91748457a702be816d1ed7069f26325942131f39215a8ce47a4d775",
+      "doc_id": "raw-antigravity-cli-best-practices",
+      "status": "proven"
+    },
+    "raw-antigravity-cli-best-practices#c04": {
+      "sha256": "a33388aef4b2c862e017a34d7d5921d7aca00cb15e101dc0acf458f4be12c9ae",
+      "doc_id": "raw-antigravity-cli-best-practices",
+      "status": "proven"
+    },
+    "raw-antigravity-cli-best-practices#c05": {
+      "sha256": "2b7637aaa53cef9dc670c1d2254c748a3452575cf65af3231295537b57af220f",
+      "doc_id": "raw-antigravity-cli-best-practices",
+      "status": "proven"
+    },
+    "raw-antigravity-cli-best-practices#c06": {
+      "sha256": "e4ae130d764583845f067d06b0d8f7f1bd1dedd69e037be3bed03e1b553477f2",
+      "doc_id": "raw-antigravity-cli-best-practices",
+      "status": "proven"
+    },
+    "raw-antigravity-cli-best-practices#c07": {
+      "sha256": "e7d81733f33a33198a170adb703481ad0af4000be26a54e274e1fb1ed7f454f2",
+      "doc_id": "raw-antigravity-cli-best-practices",
+      "status": "proven"
+    },
+    "raw-antigravity-cli-best-practices#c08": {
+      "sha256": "7a112c359d7d3f3cbad6c69da1d831f52a77f0249b37a740da502479a560304a",
+      "doc_id": "raw-antigravity-cli-best-practices",
+      "status": "proven"
+    },
+    "raw-antigravity-cli-best-practices#c09": {
+      "sha256": "7d5234156f3337a61e04f2239b98a4708e3a1d73a6efc6d640fcbab5925c9315",
+      "doc_id": "raw-antigravity-cli-best-practices",
+      "status": "proven"
+    },
+    "raw-antigravity-cli-best-practices#c10": {
+      "sha256": "caa78763f9d5ffb0440bf856d5b66cfd71310074e86d00a8655783c6a59d7d9d",
+      "doc_id": "raw-antigravity-cli-best-practices",
+      "status": "proven"
+    },
+    "raw-antigravity-cli-best-practices#c11": {
+      "sha256": "81dad6ae7ca342354fa075b15e2e38af8ff7cdd56fe6b925c39350ebf542d93c",
+      "doc_id": "raw-antigravity-cli-best-practices",
+      "status": "proven"
+    },
+    "raw-antigravity-customization-rules-skills#c01": {
+      "sha256": "5aa44648d1599048e6fff534d1478e7ea17952ae22ce3b6cc7259489f549ca82",
+      "doc_id": "raw-antigravity-customization-rules-skills",
+      "status": "proven"
+    },
+    "raw-antigravity-customization-rules-skills#c02": {
+      "sha256": "74dd996d284297cb88152deafaf1de9cf6320e7acab4349790305a80e50df8c9",
+      "doc_id": "raw-antigravity-customization-rules-skills",
+      "status": "proven"
+    },
+    "raw-antigravity-customization-rules-skills#c03": {
+      "sha256": "166e071fa8cc42c738bf4627a6c843eb35e953f30d78b8e76eb12152cfee1c37",
+      "doc_id": "raw-antigravity-customization-rules-skills",
+      "status": "proven"
+    },
+    "raw-antigravity-customization-rules-skills#c04": {
+      "sha256": "f614cdd820f245d02bc8ce4f9ddf79a82dc7e46ef8828012a3e21c4260954b84",
+      "doc_id": "raw-antigravity-customization-rules-skills",
+      "status": "proven"
+    },
+    "raw-antigravity-customization-rules-skills#c05": {
+      "sha256": "143d1e67c8ce60f1b93becacc8dd9d72b90032691847e7d36e456ede891b3d86",
+      "doc_id": "raw-antigravity-customization-rules-skills",
+      "status": "proven"
+    },
+    "raw-antigravity-customization-rules-skills#c06": {
+      "sha256": "80da00b52629a176956f7cad360a357bde4ad2d2c6f82aa623ab0d1ad671f51d",
+      "doc_id": "raw-antigravity-customization-rules-skills",
+      "status": "proven"
+    },
+    "raw-antigravity-customization-rules-skills#c07": {
+      "sha256": "6ffa5febafa057555cadd2f26c8f062069079a41b659c950a9d88bf50efc11ea",
+      "doc_id": "raw-antigravity-customization-rules-skills",
+      "status": "proven"
+    },
+    "raw-antigravity-customization-rules-skills#c08": {
+      "sha256": "657a2b480986a207ee9a90525eebf179859cec72727fdf070f809d0a88bb32e7",
+      "doc_id": "raw-antigravity-customization-rules-skills",
+      "status": "proven"
+    },
+    "raw-antigravity-customization-rules-skills#c09": {
+      "sha256": "c47a8ef4c2d5b6caf99dd62c4ac40b8c0d2121d1f1da97c8723884cf0c9d4ce2",
+      "doc_id": "raw-antigravity-customization-rules-skills",
+      "status": "proven"
+    },
+    "raw-antigravity-customization-rules-skills#c10": {
+      "sha256": "7ce1569f984cbf4ce03d6f50094bc0266d5131ace4f32b8fca01712467297c1c",
+      "doc_id": "raw-antigravity-customization-rules-skills",
+      "status": "proven"
+    },
+    "raw-antigravity-customization-rules-skills#c11": {
+      "sha256": "9786b81916c6f271931879f9de1f74be11a5bf9af65bcff00ef672a46b922bfc",
+      "doc_id": "raw-antigravity-customization-rules-skills",
+      "status": "proven"
+    },
+    "raw-antigravity-hooks-mcp-plugins#c01": {
+      "sha256": "7977d24a858d9420310647b48c53ed13b9ac9360a20de5c830fbc9970346905e",
+      "doc_id": "raw-antigravity-hooks-mcp-plugins",
+      "status": "proven"
+    },
+    "raw-antigravity-hooks-mcp-plugins#c02": {
+      "sha256": "2d379598ee05895ad4c7f783aeb6c0fdf8f74af065acabd37ce4aaa20fc6023e",
+      "doc_id": "raw-antigravity-hooks-mcp-plugins",
+      "status": "proven"
+    },
+    "raw-antigravity-hooks-mcp-plugins#c03": {
+      "sha256": "f58c296b1b6aa6155dc924aea404583fe9e4fe0f7c7218feae5362885fdd3db3",
+      "doc_id": "raw-antigravity-hooks-mcp-plugins",
+      "status": "proven"
+    },
+    "raw-antigravity-hooks-mcp-plugins#c04": {
+      "sha256": "437fa53ddc65d2342b52f3ca044c01bfe7985d52cea951a0d6f1daa8dc75cd78",
+      "doc_id": "raw-antigravity-hooks-mcp-plugins",
+      "status": "proven"
+    },
+    "raw-antigravity-hooks-mcp-plugins#c05": {
+      "sha256": "2d6591850625ee615edadeb10c0fde47a1d09b6185cf5b75812395e13338cef9",
+      "doc_id": "raw-antigravity-hooks-mcp-plugins",
+      "status": "proven"
+    },
+    "raw-antigravity-hooks-mcp-plugins#c06": {
+      "sha256": "8abe9622e7d179d710836724d84c3a14b487a9a775cc70e856773d2618f66ea0",
+      "doc_id": "raw-antigravity-hooks-mcp-plugins",
+      "status": "proven"
+    },
+    "raw-antigravity-hooks-mcp-plugins#c07": {
+      "sha256": "4f8e44db0c0fa5721fb412daf01e2057953844a963a65528d97adec02b0e3274",
+      "doc_id": "raw-antigravity-hooks-mcp-plugins",
+      "status": "proven"
+    },
+    "raw-antigravity-hooks-mcp-plugins#c08": {
+      "sha256": "e9a40a7370d6ecb6e9b3f494586ad4f258e45e43b7d3b8c50471f08678106163",
+      "doc_id": "raw-antigravity-hooks-mcp-plugins",
+      "status": "proven"
+    },
+    "raw-antigravity-hooks-mcp-plugins#c09": {
+      "sha256": "aeda63a9f49695b23a8b9228e011d3ef274084d090bb592756455d7fc2d0a02a",
+      "doc_id": "raw-antigravity-hooks-mcp-plugins",
+      "status": "proven"
+    },
+    "raw-antigravity-hooks-mcp-plugins#c10": {
+      "sha256": "0f7250dfe78621ed5def95626c29a54e4f9611ec37b40a11d2a21032f2816825",
+      "doc_id": "raw-antigravity-hooks-mcp-plugins",
+      "status": "proven"
+    },
+    "raw-antigravity-hooks-mcp-plugins#c11": {
+      "sha256": "f59e8205fc42f4f3ec867abf7c9832592aced17b69cfb46349655b6cf307a6fd",
+      "doc_id": "raw-antigravity-hooks-mcp-plugins",
+      "status": "proven"
+    },
+    "raw-antigravity-hooks-mcp-plugins#c12": {
+      "sha256": "cd5adf906f1f8b35b204799ce2024a5e1c53c49a33ddaac2b8805f8bb0c75e96",
+      "doc_id": "raw-antigravity-hooks-mcp-plugins",
+      "status": "proven"
+    },
+    "raw-antigravity-hooks-mcp-plugins#c13": {
+      "sha256": "486745ed462676b47bb00ea92b1e3d7c7fce0b63d8563a1f317535926298d8fe",
+      "doc_id": "raw-antigravity-hooks-mcp-plugins",
+      "status": "proven"
+    },
+    "raw-antigravity-learn-foundations#c01": {
+      "sha256": "c330f354fc7af62a63c1a62b9a7d96672ff50c0b0a0d602a3b4c205c13c2d9df",
+      "doc_id": "raw-antigravity-learn-foundations",
+      "status": "proven"
+    },
+    "raw-antigravity-learn-foundations#c02": {
+      "sha256": "bab1c8c474ad225ae28288f05e74f9be49f790053c0ce9e1eeb3441f2e374587",
+      "doc_id": "raw-antigravity-learn-foundations",
+      "status": "proven"
+    },
+    "raw-antigravity-learn-foundations#c03": {
+      "sha256": "f2677ef9a5dc520e908352ddf947bd514f69c44c6c81b71e5ccdc56ee4812bee",
+      "doc_id": "raw-antigravity-learn-foundations",
+      "status": "proven"
+    },
+    "raw-antigravity-learn-foundations#c04": {
+      "sha256": "7af33120ed64d81d6d92cbd9295e044486c497894144a30dd46f220de909c073",
+      "doc_id": "raw-antigravity-learn-foundations",
+      "status": "proven"
+    },
+    "raw-antigravity-learn-foundations#c05": {
+      "sha256": "f8c84a6102ac684a670f36c20ab83f4e5d3b692d46777d63f11bb01ed19783a4",
+      "doc_id": "raw-antigravity-learn-foundations",
+      "status": "proven"
+    },
+    "raw-antigravity-learn-foundations#c06": {
+      "sha256": "bd05b02a2edc28a0108b34a948249dfe1a6d4d42942e24b307a38320d7b0e92c",
+      "doc_id": "raw-antigravity-learn-foundations",
+      "status": "proven"
+    },
+    "raw-antigravity-learn-foundations#c07": {
+      "sha256": "158cac421f9badb752f03f9db846d3cf680d6181baabaf0cdcd830252000d36a",
+      "doc_id": "raw-antigravity-learn-foundations",
+      "status": "proven"
+    },
+    "raw-antigravity-learn-foundations#c08": {
+      "sha256": "ef16d508228a5a645bb473c163f786b31fb8074ca110053cabd42ff5fef0ef3c",
+      "doc_id": "raw-antigravity-learn-foundations",
+      "status": "proven"
+    },
+    "raw-antigravity-learn-foundations#c09": {
+      "sha256": "f6c85936d3872bcdca99d00b9f2c2559b99a28049365771cefd34c91a9359d6a",
+      "doc_id": "raw-antigravity-learn-foundations",
+      "status": "proven"
+    },
+    "raw-antigravity-learn-foundations#c10": {
+      "sha256": "2fbe15ed379b597a61250e76903d2f3f867bf3448c355133fcca45261e28cb6c",
+      "doc_id": "raw-antigravity-learn-foundations",
+      "status": "proven"
+    },
+    "raw-antigravity-learn-foundations#c11": {
+      "sha256": "251d6a4b92bed04d7cc517c80f9234bd6223fcf4e73bf022a0b455cbee7851fa",
+      "doc_id": "raw-antigravity-learn-foundations",
+      "status": "proven"
+    },
+    "raw-antigravity-learn-foundations#c12": {
+      "sha256": "b818a22c0b2f0544cad3449176abfad6f932b18ca55fc398be8bca74669b9c9a",
+      "doc_id": "raw-antigravity-learn-foundations",
+      "status": "proven"
+    },
+    "raw-antigravity-learn-foundations#c13": {
+      "sha256": "cb5fb5d8e58f68a3423b9dab94934645c7fb5a6028341f916c9c84dbf5e3d50f",
+      "doc_id": "raw-antigravity-learn-foundations",
+      "status": "proven"
+    },
+    "raw-antigravity-learn-foundations#c14": {
+      "sha256": "da8d12a3eaac6b87e7f2c9787b355d88903d3ea70f01b81ce5ff3c92d6b39055",
+      "doc_id": "raw-antigravity-learn-foundations",
+      "status": "proven"
+    },
+    "raw-antigravity-learn-foundations#c15": {
+      "sha256": "c90707d7402452ef6b98a9156ab69d47ce02756ac3c015ed251b136be05601d3",
+      "doc_id": "raw-antigravity-learn-foundations",
+      "status": "proven"
+    },
+    "raw-antigravity-migration-guides#c01": {
+      "sha256": "7e27b9d793d5d7c0beadfbfb7a988c8e52d732a9d93119a69452d9bef08565c2",
+      "doc_id": "raw-antigravity-migration-guides",
+      "status": "proven"
+    },
+    "raw-antigravity-migration-guides#c02": {
+      "sha256": "f90b3bcb9e0b5134b0b54b68415078274fbcbf093e3082ba3948aff5eaca6d12",
+      "doc_id": "raw-antigravity-migration-guides",
+      "status": "proven"
+    },
+    "raw-antigravity-migration-guides#c03": {
+      "sha256": "5fe99d83c66711ba83be44556f02d223f5a351daf950935945411127ace367b9",
+      "doc_id": "raw-antigravity-migration-guides",
+      "status": "proven"
+    },
+    "raw-antigravity-migration-guides#c04": {
+      "sha256": "a235956a3984fa3c0b8dc7a859df62df5f9b09962d9e9a51b6b501ebfe04203a",
+      "doc_id": "raw-antigravity-migration-guides",
+      "status": "proven"
+    },
+    "raw-antigravity-migration-guides#c05": {
+      "sha256": "48f7b6cd4245d4d0d9a63568bdf6cf9c294a17636bbcc331ab372b1dc7f942da",
+      "doc_id": "raw-antigravity-migration-guides",
+      "status": "proven"
+    },
+    "raw-antigravity-migration-guides#c06": {
+      "sha256": "8ed6eccf2e2ebf93bf881641e01ecd5c081621635713fc3ac7df6a40e371b490",
+      "doc_id": "raw-antigravity-migration-guides",
+      "status": "proven"
+    },
+    "raw-antigravity-migration-guides#c07": {
+      "sha256": "af2cd445b746a233f326f814f9168ef4deaf255c84e24ce66c3fb091e5928acb",
+      "doc_id": "raw-antigravity-migration-guides",
+      "status": "proven"
+    },
+    "raw-antigravity-migration-guides#c08": {
+      "sha256": "5ddbebe8c9c38b19df08858e3a099d5a7ee78dc201bad875152b0fb73a91c806",
+      "doc_id": "raw-antigravity-migration-guides",
+      "status": "proven"
+    },
+    "raw-antigravity-orchestration-commands#c01": {
+      "sha256": "f872f5574ec8e457c4dd86c820fa23e68871813d127412897fb414db78b5f395",
+      "doc_id": "raw-antigravity-orchestration-commands",
+      "status": "proven"
+    },
+    "raw-antigravity-orchestration-commands#c02": {
+      "sha256": "f19af1c2b5d4a37de41de2ed77e9e6cbed64bf5b40db7531844c1cf80604732a",
+      "doc_id": "raw-antigravity-orchestration-commands",
+      "status": "proven"
+    },
+    "raw-antigravity-orchestration-commands#c03": {
+      "sha256": "d6d8496f6d7f011b24bf0b6e4b6f94b1e5d47681edb647877539861a3656296b",
+      "doc_id": "raw-antigravity-orchestration-commands",
+      "status": "proven"
+    },
+    "raw-antigravity-orchestration-commands#c04": {
+      "sha256": "8899cfc7502ecd34c2ac4d9e333d9d91fc6265875ca627601bad27f819a1a8b5",
+      "doc_id": "raw-antigravity-orchestration-commands",
+      "status": "proven"
+    },
+    "raw-antigravity-orchestration-commands#c05": {
+      "sha256": "c13da79268b33d5acdb87fa31031859ac2710d508871cbeb09c574c815a6a23a",
+      "doc_id": "raw-antigravity-orchestration-commands",
+      "status": "proven"
+    },
+    "raw-antigravity-orchestration-commands#c06": {
+      "sha256": "ffbd16ce42c0d39617a1ed0c12daf9c251d5882ff2ee89aab31652fe07d20acf",
+      "doc_id": "raw-antigravity-orchestration-commands",
+      "status": "proven"
+    },
+    "raw-antigravity-orchestration-commands#c07": {
+      "sha256": "36fbad01db191324547d4e8991f92739888c63b8ecaffb681afecaef58158c36",
+      "doc_id": "raw-antigravity-orchestration-commands",
+      "status": "proven"
+    },
+    "raw-antigravity-orchestration-commands#c08": {
+      "sha256": "7f831133488bc2507905fe420d69ab64896c36152223001d1e71a8e4d902fb0b",
+      "doc_id": "raw-antigravity-orchestration-commands",
+      "status": "proven"
+    },
+    "raw-antigravity-permissions-and-sandbox#c01": {
+      "sha256": "897bbe7407e0338703028b78220b82b95456828d178a0288f971093f62805ea4",
+      "doc_id": "raw-antigravity-permissions-and-sandbox",
+      "status": "proven"
+    },
+    "raw-antigravity-permissions-and-sandbox#c02": {
+      "sha256": "eaec3b80217a6ffc61a5fb72451ff722527ca8ca42af5841f3903d5486697916",
+      "doc_id": "raw-antigravity-permissions-and-sandbox",
+      "status": "proven"
+    },
+    "raw-antigravity-permissions-and-sandbox#c03": {
+      "sha256": "053768ecf06c60e6b5ff416b90536444984d556a21a458dc23b7b47ce25f7f33",
+      "doc_id": "raw-antigravity-permissions-and-sandbox",
+      "status": "proven"
+    },
+    "raw-antigravity-permissions-and-sandbox#c04": {
+      "sha256": "a96dedf751dc924f2460742b64a209a38fdb0dc3bbc0038f14ab093478d08b55",
+      "doc_id": "raw-antigravity-permissions-and-sandbox",
+      "status": "proven"
+    },
+    "raw-antigravity-permissions-and-sandbox#c05": {
+      "sha256": "78cc810467a4008953085961fb29e0d0c0c4e61482a02da507ef56c253ad23dc",
+      "doc_id": "raw-antigravity-permissions-and-sandbox",
+      "status": "proven"
+    },
+    "raw-antigravity-permissions-and-sandbox#c06": {
+      "sha256": "d91ad1369841149116b950bbdeb98b18689ec67b5049efdbaaa588dcfa9c1033",
+      "doc_id": "raw-antigravity-permissions-and-sandbox",
+      "status": "proven"
+    },
+    "raw-antigravity-permissions-and-sandbox#c07": {
+      "sha256": "47ae90fe02d41770dc642c84e5ea4cfff0bcb4ed503304fdfe48f5e1ba70e251",
+      "doc_id": "raw-antigravity-permissions-and-sandbox",
+      "status": "proven"
+    },
+    "raw-antigravity-permissions-and-sandbox#c08": {
+      "sha256": "e0c64761a28a02c15da6340e23f7247db1daae4d1b7dd3ecf023e2b105f1e78c",
+      "doc_id": "raw-antigravity-permissions-and-sandbox",
+      "status": "proven"
+    },
+    "raw-antigravity-permissions-and-sandbox#c09": {
+      "sha256": "a3f27cb53d4bfe804ebb9874721436c12c6e34c2fa460cc9d404c1618234ad43",
+      "doc_id": "raw-antigravity-permissions-and-sandbox",
+      "status": "proven"
+    },
+    "raw-antigravity-permissions-and-sandbox#c10": {
+      "sha256": "224f8f6fbd1659acb16ae0f43d3134608f9832298d8c1bd97dc8ac630210336d",
+      "doc_id": "raw-antigravity-permissions-and-sandbox",
+      "status": "proven"
+    },
+    "raw-antigravity-permissions-and-sandbox#c11": {
+      "sha256": "6ce41bc82d0f43e57528bb4dc66b264b5a9c62f389eed27ec6d6c0698da5c17a",
+      "doc_id": "raw-antigravity-permissions-and-sandbox",
+      "status": "proven"
+    },
+    "raw-antigravity-permissions-and-sandbox#c12": {
+      "sha256": "e80d792bbe279fb6207ca68b288781a881a676b42b47e657d1ef46fc3930a7e5",
+      "doc_id": "raw-antigravity-permissions-and-sandbox",
+      "status": "proven"
+    },
+    "raw-antigravity-platform-and-models#c01": {
+      "sha256": "7e5227678601788f5b0b98a113f3dbfa6bdcf54276748c38069ac66d09fe09a3",
+      "doc_id": "raw-antigravity-platform-and-models",
+      "status": "proven"
+    },
+    "raw-antigravity-platform-and-models#c02": {
+      "sha256": "9f9f28357ac5595cde8fcbbf2445a55bddc4c44c7059065493d32bcda503da39",
+      "doc_id": "raw-antigravity-platform-and-models",
+      "status": "proven"
+    },
+    "raw-antigravity-platform-and-models#c03": {
+      "sha256": "c22c4a4aae464000b9eb07e189b8937d3b3259221e5fc0389b9797707d418f7d",
+      "doc_id": "raw-antigravity-platform-and-models",
+      "status": "proven"
+    },
+    "raw-antigravity-platform-and-models#c04": {
+      "sha256": "3e7daa4b421d7074d076cc03de25c9f85a05c0d7844733cc4087a5cebe59735f",
+      "doc_id": "raw-antigravity-platform-and-models",
+      "status": "proven"
+    },
+    "raw-antigravity-platform-and-models#c05": {
+      "sha256": "925a57badfa72820471a10f23d60fd10bdc8cb98884bc0c5cbf28097a3429574",
+      "doc_id": "raw-antigravity-platform-and-models",
+      "status": "proven"
+    },
+    "raw-antigravity-platform-and-models#c06": {
+      "sha256": "6184b38a879739f54afa8fa226a3a0dcdac2854bda8dcf0e4f6d62e34c3c7660",
+      "doc_id": "raw-antigravity-platform-and-models",
+      "status": "proven"
+    },
+    "raw-antigravity-platform-and-models#c07": {
+      "sha256": "627a3a0621b7e23d0e77a4166199e36e0d4a4f163cb586b92228fe0c2c7d4bc5",
+      "doc_id": "raw-antigravity-platform-and-models",
+      "status": "proven"
+    },
+    "raw-antigravity-platform-and-models#c08": {
+      "sha256": "e4ed86e0f169f5b68ee55e4ce105f70b6b6c3d390bc6eb95f1eebcb0a0846b68",
+      "doc_id": "raw-antigravity-platform-and-models",
+      "status": "proven"
+    },
+    "raw-antigravity-platform-and-models#c09": {
+      "sha256": "1ad0e0e2f0b04316c19b7c3c08ec03732cabcc3313dcca6b7a2ee7be4555a72c",
+      "doc_id": "raw-antigravity-platform-and-models",
+      "status": "proven"
+    },
+    "raw-antigravity-python-sdk#c01": {
+      "sha256": "73c4d4fa2e56aff218e4435d8db1a4971dd1c5092fb31bb97990efe2f1f00ccc",
+      "doc_id": "raw-antigravity-python-sdk",
+      "status": "proven"
+    },
+    "raw-antigravity-python-sdk#c02": {
+      "sha256": "e234d50953e95c1bdb263cb6e8515bb59493da13133dae03eaec71508655a7a9",
+      "doc_id": "raw-antigravity-python-sdk",
+      "status": "proven"
+    },
+    "raw-antigravity-python-sdk#c03": {
+      "sha256": "58ba49fb4e0d84a3e653db0cd9490697e8729ccc24d20d61bfe89b1c3b88d54a",
+      "doc_id": "raw-antigravity-python-sdk",
+      "status": "proven"
+    },
+    "raw-antigravity-python-sdk#c04": {
+      "sha256": "0fc2e0abcb18faccbc003af7d0ebe7e69060d37e0ba2d0570b8fda0a6dbe9a7f",
+      "doc_id": "raw-antigravity-python-sdk",
+      "status": "proven"
+    },
+    "raw-antigravity-python-sdk#c05": {
+      "sha256": "f03d14e30a9b4a5da5b80cfc7c6822fd2f42fdf52c57c3bc0fe7bdadbdad602d",
+      "doc_id": "raw-antigravity-python-sdk",
+      "status": "proven"
+    },
+    "raw-antigravity-python-sdk#c06": {
+      "sha256": "a7c034b5270e2736d896e5d9fb881ea7b80eed7223aefccb41e0b8c58e0b7314",
+      "doc_id": "raw-antigravity-python-sdk",
+      "status": "proven"
+    },
+    "raw-antigravity-python-sdk#c07": {
+      "sha256": "c5d74aae4cde4aea1c5c5fe7eb57fb439f9141b4887324e4f0f1d2006a450eb0",
+      "doc_id": "raw-antigravity-python-sdk",
+      "status": "proven"
+    },
+    "raw-antigravity-python-sdk#c08": {
+      "sha256": "53fdfa133660e1d003c9cd5f64c786b92e5f9daa52be8e7c32a10e63d7268507",
+      "doc_id": "raw-antigravity-python-sdk",
+      "status": "proven"
+    },
+    "raw-antigravity-remote-and-ssh#c01": {
+      "sha256": "e21bdc1101f72027f7e08ec819105bdf324352fbf50da21fd15dd8972f4c39a1",
+      "doc_id": "raw-antigravity-remote-and-ssh",
+      "status": "proven"
+    },
+    "raw-antigravity-remote-and-ssh#c02": {
+      "sha256": "1fd8bbc15715022afa1593d8f4b29f5eed0ea34fc437babf11f2ed1f38371d75",
+      "doc_id": "raw-antigravity-remote-and-ssh",
+      "status": "proven"
+    },
+    "raw-antigravity-remote-and-ssh#c03": {
+      "sha256": "9c984451f174dac4bff776f478d0760d652e13fd88fa1e44538226dfcdee2c75",
+      "doc_id": "raw-antigravity-remote-and-ssh",
+      "status": "proven"
+    },
+    "raw-antigravity-remote-and-ssh#c04": {
+      "sha256": "d03b41736bb2ceef70219dbc914ad01573c86f0abbc210547ff39c9003541fb0",
+      "doc_id": "raw-antigravity-remote-and-ssh",
+      "status": "proven"
+    },
+    "raw-antigravity-remote-and-ssh#c05": {
+      "sha256": "5570f11e81dcb2795b71729c37e2abe5bb7efade65a8df7e176cf9be6dd53cd5",
+      "doc_id": "raw-antigravity-remote-and-ssh",
+      "status": "proven"
+    },
+    "raw-antigravity-remote-and-ssh#c06": {
+      "sha256": "a75ed3eff2cec6d767921d0cb7009db8f639d4a30be61c8a46206032ce9fc6b4",
+      "doc_id": "raw-antigravity-remote-and-ssh",
+      "status": "proven"
+    },
+    "raw-antigravity-remote-and-ssh#c07": {
+      "sha256": "b3715cce15a0960db7890baac9fc5f9ce31f5bf2d18e0c3eb4799ea1ef6e0c15",
+      "doc_id": "raw-antigravity-remote-and-ssh",
+      "status": "proven"
+    },
     "raw-google-antigravity-and-gemini-guide#c01": {
       "sha256": "9365cee91bd44bc713895e425a92e3ae07ce50411d797a3fa633bdb5ab2b3edc",
       "doc_id": "raw-google-antigravity-and-gemini-guide",
@@ -198,6 +813,11 @@
     },
     "raw-google-antigravity-and-gemini-guide#c03": {
       "sha256": "523464d078cff00e355fb8e2e6864a710cd892cb72d681dc7594d0a12a926d07",
+      "doc_id": "raw-google-antigravity-and-gemini-guide",
+      "status": "proven"
+    },
+    "raw-google-antigravity-and-gemini-guide#c04": {
+      "sha256": "7f585f835712f1d8abab5d06c13e783a6c5a9e4956ed3daed4fc021bb333e040",
       "doc_id": "raw-google-antigravity-and-gemini-guide",
       "status": "proven"
     },
@@ -517,31 +1137,46 @@
       "status": "proven"
     },
     "antigravity-large-codebase-context-guide#c10": {
-      "sha256": "d43e833b2537a66a0c591e5840ebd226a5636b4dc70ec394c04761b2fb4d55c2",
+      "sha256": "5bcb1b0b5c007ae2659f0b61593a2e88f7755a2473ab4ea81012a69a9b53c560",
       "doc_id": "antigravity-large-codebase-context-guide",
       "status": "proven"
     },
     "antigravity-large-codebase-context-guide#c11": {
-      "sha256": "f27702a04c26d10af850aa2712f1182874eb6c3e75b0fa56f215b728fa9fa38b",
+      "sha256": "52fe3acacfadaec144993cd23f3d2e7da3138e62d1ca2b6665b53f0a86b5b4c9",
       "doc_id": "antigravity-large-codebase-context-guide",
       "status": "proven"
     },
     "antigravity-large-codebase-context-guide#c12": {
-      "sha256": "0b6b95e824cfd22b9cac15242e4e7359e2019325a47de9e23d086ffd380003c1",
+      "sha256": "3f180a9672830093a3706437a242c3935abb0f0542372ae2a170e5405a16b05d",
       "doc_id": "antigravity-large-codebase-context-guide",
       "status": "proven"
     },
     "antigravity-large-codebase-context-guide#c13": {
-      "sha256": "2164e3d43ae592423bf6ee23257c6e5170d9bc108662dfe1a73e9e1ef343376b",
+      "sha256": "97ffb9623813c378ad90bb8f59f7fb95aaa8df42fa4902e7b40eb5af4aabeea5",
       "doc_id": "antigravity-large-codebase-context-guide",
       "status": "proven"
     },
     "antigravity-large-codebase-context-guide#c14": {
-      "sha256": "441d69c1165399fe30fad7d53158520631b11efce5f39f1c594f6c863257e102",
+      "sha256": "f27702a04c26d10af850aa2712f1182874eb6c3e75b0fa56f215b728fa9fa38b",
       "doc_id": "antigravity-large-codebase-context-guide",
       "status": "proven"
     },
     "antigravity-large-codebase-context-guide#c15": {
+      "sha256": "e130185322a29572cb24f9700e4d4ac85333a3b7e6ec5b09a63fa72fd183fbe9",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c16": {
+      "sha256": "2164e3d43ae592423bf6ee23257c6e5170d9bc108662dfe1a73e9e1ef343376b",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c17": {
+      "sha256": "441d69c1165399fe30fad7d53158520631b11efce5f39f1c594f6c863257e102",
+      "doc_id": "antigravity-large-codebase-context-guide",
+      "status": "proven"
+    },
+    "antigravity-large-codebase-context-guide#c18": {
       "sha256": "ac4a623f98f4d6b1ccd4b0b3240a44c5a185964f3de81e6d80006962dad57054",
       "doc_id": "antigravity-large-codebase-context-guide",
       "status": "proven"

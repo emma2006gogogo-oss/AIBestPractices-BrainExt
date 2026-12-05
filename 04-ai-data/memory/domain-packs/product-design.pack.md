@@ -21,8 +21,9 @@
 - `skill-kb-steward` (`03-reusable-assets/skills/kb-steward/SKILL.md`): 知识库日常维护专用 Skill，覆盖口述记入 Inbox、提炼晋升、过期废弃、为新项目生成定制 AGENTS.md 及重编 04-ai-data。
 
 ## 权威溯源锚点 (`01-raw-sources/`)
+- `raw-antigravity-browser-and-ide` (`01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-browser-and-ide.md`)
 - `raw-xai-grok-guide` (`01-raw-sources/official-guides/xai/raw-xai-grok-guide.md`)
-- `raw-google-antigravity-and-gemini-guide` (`01-raw-sources/official-guides/google/raw-google-antigravity-and-gemini-guide.md`)
+- `raw-antigravity-hooks-mcp-plugins` (`01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-hooks-mcp-plugins.md`)
 
 ## 高频避坑铁律
 - [playbook-product-design] 跳过异常态（空状态、加载超时、权限拒绝）直接产出静态美观截图。

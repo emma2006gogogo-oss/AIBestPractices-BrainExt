@@ -154,15 +154,51 @@ implements:
 
 ## 4. 冷启动初始化与日常防全库扫描工作流
 
-1. **首次初始化（Explore → Plan → Execute）**：新建独立会话（可开启 `/plan` 模式；超大仓库可用 `/swarm` 按子系统并行只读调研），指示 Antigravity：
-   - 先派发 `research` subagent 分模块调研目录边界、构建/单测命令与数据流，并**只读**参考仓库中既有的 `CLAUDE.md`、`.cursorrules` 等文件；
-   - 仅写入 `GEMINI.md`（≤ 100 行）、核心子目录 `GEMINI.md`（各 ≤ 50 行）与 `.agents/skills/repo-architecture/`，**严禁改动任何外部 AI 配置文件或业务源码**；
-   - 人工审阅后补充代码里看不出的隐性约束（历史遗留禁区、上线门禁），同步写入 `.agents/index/sync-state.json` 的初始 `last_synced_commit`。
-2. **日常防全库扫描 4 条习惯**：
-   - 对话开局善用 **`@目录`** 或 **`@入口文件`** 精确锚定起点；
-   - 跨模块调用链追踪一律交由只读 **`research` subagent** 在独立上下文中完成，主会话只接收精确文件路径、行号与结论；
-   - 每次修改绑定**局部验证命令**（如 `pytest tests/unit/test_billing.py`），形成官方推崇的 Verification Loop；
-   - 单任务完成即开新会话（L0～L2 下冷启动极快），长任务中途及时执行 **`/compact`** 防止上下文腐化。
+### 4.1 10 分钟快速落地实操（Antigravity 版 `/init` 四步法）
+
+1. **第 1 步：项目级轻量准备（1 分钟）**
+   - **个人局部隔离 vs 团队共享**：若团队共享 Antigravity 配置，后续直接提交 `GEMINI.md` 与 `.agents/`；若仅个人在团队仓库中使用且不想提交任何痕迹，在仓库本地 **`.git/info/exclude`** 中追加以下 3 行（不动团队 `.gitignore`）：
+     ```text
+     GEMINI.md
+     **/GEMINI.md
+     .agents/
+     ```
+   - **配置权限硬锁**：在 Antigravity **Project-Level Settings → Permission Grants** 中将仓库已有的外部 AI 文件加入 `Deny`（`write_file(CLAUDE.md)`、`write_file(.claude/)`、`write_file(.cursor/)`、`write_file(.cursorrules)`、`write_file(.github/copilot-instructions.md)`）。
+
+2. **第 2 步：在 `/plan` 模式下直接粘贴“Antigravity 版 `/init` 引导 Prompt”（5 分钟）**
+   在目标项目打开 Antigravity，输入 **`/plan`**（若仓库超大型，可先用 `/swarm` 按顶层子目录并行做只读调研再汇总），粘贴以下提示词：
+   ```text
+   请帮我为当前项目执行一次 Antigravity 渐进式上下文初始化（类似 Claude Code 的 /init，但按分层渐进披露设计），严格遵守以下要求：
+
+   【绝对红线】
+   1. 严禁修改任何业务源码。
+   2. 严禁修改、覆盖、格式化或用 symlink 替换仓库中其他 AI 工具生成的文件（包括但不限于 CLAUDE.md、**/CLAUDE.md、.claude/、.cursor/、.cursorrules、.github/copilot-instructions.md、.windsurfrules，以及已存在的 AGENTS.md）；这些文件只能作为【只读参考】。
+   3. 所有新增文件必须严格落在 Antigravity 独占路径：GEMINI.md、子目录 GEMINI.md 以及 .agents/ 下。
+
+   【执行步骤】
+   1. 先用只读方式派发 research subagent 分模块调研仓库，并只读参考现有的 CLAUDE.md / README / 构建配置（不要把所有源码一次性塞进主上下文）。
+   2. 先输出规划方案让我确认，确认后再生成以下 5 项：
+      - 根目录 GEMINI.md（严格 ≤ 100 行）：包含一句话项目与技术栈、顶层目录职责表（路径 | 职责 | 核心入口 | 局部文档/外部只读参考指针）、单模块/单文件测试与构建命令、Always/Ask First/Never 三层红线、以及“禁止全库扫描，跨模块探路先派 research 子代理”的检索协议。
+      - 最核心的 3~5 个子模块的 <module>/GEMINI.md（各 ≤ 50 行）：写清模块边界、关键入口文件、局部单测命令和常见坑点。
+      - .agents/skills/repo-architecture/SKILL.md 及按子域拆分的 references/*.md：承载详细架构拓扑、数据流与标杆参考实现（按需加载，不占常驻 Token）。
+      - .agents/hooks.json + .agents/scripts/guard_foreign_ai_files.py：配置 PreToolUse 钩子（matcher 严格写 edit_file|write_file|run_command），拦截一切对外部 AI 文件的写操作。
+      - .agents/index/sync-state.json：记录当前 Git HEAD（last_synced_commit）、日期（last_verified）以及已参考的外部 AI 文件的 SHA-256 哈希，供后续增量更新使用。
+   ```
+
+3. **第 3 步：人工 3 分钟“删减 + 补暗坑”与新会话验效**
+   - **做减法**：删掉模型早已知道的通用废话（如“写出优雅代码”）与易过时的细粒度文件列表，确保根 `GEMINI.md` 压在 **100 行以内**、远低于官方 24 KB 上限。
+   - **补暗坑**：补上代码里看不出来的团队隐性约束（历史遗留禁区、不可破坏的对外契约、运行局部单测的前置环境变量）。
+   - **快速验效**：新开一个空白会话，配合 `@目录名` 询问具体模块问题，确认 Agent 直接按 `GEMINI.md` 地图精准打开目标文件而非全库扫描。
+
+4. **第 4 步：接入 `/automation` 周级增量更新与 `/learn` 日常沉淀**
+   在项目会话中运行 `/automation`，填入第 5.1 节的增量巡检提示词并执行一次 **Dry-run 试运行**记录最小权限；日常开发中每次纠偏项目习惯时顺手使用 `/learn` 即时固化。
+
+### 4.2 日常防全库扫描 4 条习惯
+
+- 对话开局善用 **`@目录`** 或 **`@入口文件`** 精确锚定起点；
+- 跨模块调用链追踪一律交由只读 **`research` subagent** 在独立上下文中完成，主会话只接收精确文件路径、行号与结论；
+- 每次修改绑定**局部验证命令**（如 `pytest tests/unit/test_billing.py`），形成官方推崇的 Verification Loop；
+- 单任务完成即开新会话（L0～L2 下冷启动极快），长任务中途及时执行 **`/compact`** 防止上下文腐化。
 
 ## 5. 定期与增量更新体系（四级防漂移闭环）
 
@@ -180,6 +216,13 @@ implements:
 依据官方 `automation` 与 `sidecars.md` 规范，持久化定期任务应使用 **Automations**（`~/.gemini/config/sidecars/<automation-id>/sidecar.json`），而非会话内易失的 `/schedule`（`/schedule` 仅绑定当前会话，关闭即失效）：
 
 - **机制特点**：`builtin: "schedule"` 按 `CRON_TZ=<IANA 时区>` 周期触发，每次默认以无状态新会话执行（`agentapi new-conversation -- "<自包含提示词>"`），因此提示词必须完整自包含。
+- **可直接粘贴给 `/automation` 向导的中文增量巡检 Prompt**：
+  ```text
+  读取 .agents/index/sync-state.json 中的 last_synced_commit 和外部文件哈希。
+  仅运行 git log <last_synced_commit>..HEAD --oneline 和 git diff <last_synced_commit>..HEAD --stat，并只读检查 CLAUDE.md 等外部 AI 文件是否有变动。
+  严禁扫描全库，严禁修改任何业务源码或外部 AI 文件（CLAUDE.md/.claude/.cursor 等）。
+  仅针对发生结构、命令或边界变化的模块，增量更新对应 GEMINI.md、.agents/skills/repo-architecture/ 与 sync-state.json，并将改动放在独立分支或输出变更报告等我审阅。
+  ```
 - **配置要点（`sidecar.json` 示例）**：
   ```json
   {

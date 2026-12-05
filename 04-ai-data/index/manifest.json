@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "doc_count": 58,
+  "doc_count": 70,
   "documents": [
     {
       "id": "constitution",
@@ -214,6 +214,413 @@
       "approx_tokens": 364
     },
     {
+      "id": "raw-antigravity-app-core-workflows",
+      "slug": "raw-antigravity-app-core-workflows",
+      "path": "01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-app-core-workflows.md",
+      "title": "Antigravity 官方指南：App 核心交互、上下文引用、Artifacts 与变更审阅",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-05",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini"
+      ],
+      "tags": [
+        "official-docs",
+        "antigravity",
+        "app",
+        "artifacts",
+        "at-mentions",
+        "review-changes",
+        "settings"
+      ],
+      "trigger_summary": "依据 Google Antigravity 官方文档整理 App 端 @ 引用与文本摘引、Projects 多目录与 Worktree 隔离、Artifacts 与 Plan 审批、Git Review 面板及分层设置体系。",
+      "approx_tokens": 2030
+    },
+    {
+      "id": "raw-antigravity-browser-and-ide",
+      "slug": "raw-antigravity-browser-and-ide",
+      "path": "01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-browser-and-ide.md",
+      "title": "Antigravity 官方指南：浏览器自动化验证与 IDE 扩展生态",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-05",
+      "domains": [
+        "software-engineering",
+        "product-design",
+        "research-and-writing"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini"
+      ],
+      "tags": [
+        "official-docs",
+        "antigravity",
+        "browser",
+        "ide",
+        "extensions",
+        "tab"
+      ],
+      "trigger_summary": "依据 Google Antigravity 官方文档整理内置浏览器与 Chrome DevTools MCP 双轨自动化机制、Browser Actuation Rules 与安全护栏、多端模式对照及 IDE Extensions / Antigravity IDE 核心能力。",
+      "approx_tokens": 1767
+    },
+    {
+      "id": "raw-antigravity-cli-best-practices",
+      "slug": "raw-antigravity-cli-best-practices",
+      "path": "01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-cli-best-practices.md",
+      "title": "Antigravity 官方最佳实践：CLI（agy）核心工作流、执行模式与无头自动化",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-05",
+      "domains": [
+        "software-engineering",
+        "scientific-research",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini"
+      ],
+      "tags": [
+        "official-docs",
+        "antigravity",
+        "cli",
+        "best-practices",
+        "headless",
+        "modes",
+        "acp"
+      ],
+      "trigger_summary": "依据 Google Antigravity CLI 官方文档整理终端工作流六大最佳实践、四大执行模式切换与持久化、Headless 无头自动化与流式 JSON 协议、会话生命周期管理及 ACP 集成参考。",
+      "approx_tokens": 2185
+    },
+    {
+      "id": "raw-antigravity-customization-rules-skills",
+      "slug": "raw-antigravity-customization-rules-skills",
+      "path": "01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-customization-rules-skills.md",
+      "title": "Antigravity 官方指南：定制发现机制、Rules 规则、Agent Skills 与自定义 Subagents",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-05",
+      "domains": [
+        "software-engineering",
+        "scientific-research",
+        "research-and-writing",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini"
+      ],
+      "tags": [
+        "official-docs",
+        "antigravity",
+        "customization",
+        "rules",
+        "skills",
+        "subagents"
+      ],
+      "trigger_summary": "依据 Google Antigravity 官方文档整理定制项作用域与发现优先级（含 Discovery Manifests）、Rules 四种触发与预算约束、Agent Skills 渐进披露与负向触发最佳实践、Custom Subagents 配置及旧 Workflows 迁移规范。",
+      "approx_tokens": 1693
+    },
+    {
+      "id": "raw-antigravity-hooks-mcp-plugins",
+      "slug": "raw-antigravity-hooks-mcp-plugins",
+      "path": "01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-hooks-mcp-plugins.md",
+      "title": "Antigravity 官方指南：Hooks 确定性拦截、MCP / MCP Apps、Plugins 与 Sidecars",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-05",
+      "domains": [
+        "software-engineering",
+        "scientific-research",
+        "product-design",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini"
+      ],
+      "tags": [
+        "official-docs",
+        "antigravity",
+        "hooks",
+        "mcp",
+        "mcp-apps",
+        "plugins",
+        "sidecars",
+        "marketplace"
+      ],
+      "trigger_summary": "依据 Google Antigravity 官方文档整理 Hooks 生命周期事件与 stdin/stdout JSON 契约、MCP 配置与 Lazy/Eager 加载及 OAuth 鉴权、MCP Apps (SEP-1865) 宿主扩展、Plugins 打包发布校验与 Sidecars 守护机制。",
+      "approx_tokens": 1628
+    },
+    {
+      "id": "raw-antigravity-learn-foundations",
+      "slug": "raw-antigravity-learn-foundations",
+      "path": "01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-learn-foundations.md",
+      "title": "Antigravity 官方最佳实践：提示工程、上下文窗口、Agent 机制与验证护栏",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-05",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini"
+      ],
+      "tags": [
+        "official-docs",
+        "antigravity",
+        "best-practices",
+        "prompting",
+        "context-window",
+        "verification",
+        "guardrails"
+      ],
+      "trigger_summary": "依据 Google Antigravity Learn 官方基础指南整理 AI 工程四大基石：提示词四要素与分层指令、上下文工作集管理、Agent 循环与多模式选型、分层验证闭环与防幻觉护栏。",
+      "approx_tokens": 2352
+    },
+    {
+      "id": "raw-antigravity-migration-guides",
+      "slug": "raw-antigravity-migration-guides",
+      "path": "01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-migration-guides.md",
+      "title": "Antigravity 官方指南：从 Claude Code、Codex 与 Cursor 迁移配置与插件",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-05",
+      "domains": [
+        "software-engineering",
+        "scientific-research"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini",
+        "claude",
+        "gpt-and-codex"
+      ],
+      "tags": [
+        "official-docs",
+        "antigravity",
+        "migration",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "trigger_summary": "依据 Google Antigravity 官方迁移文档整理从 Claude Code、Codex 与 Cursor 一键非破坏式迁移至 ~/.gemini/config/plugins/ 的规则映射、MCP 转换、CLI 插件导入与不可自动迁移项边界。",
+      "approx_tokens": 1014
+    },
+    {
+      "id": "raw-antigravity-orchestration-commands",
+      "slug": "raw-antigravity-orchestration-commands",
+      "path": "01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-orchestration-commands.md",
+      "title": "Antigravity 官方指南：斜杠命令、深度推理与多智能体编排",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-05",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini"
+      ],
+      "tags": [
+        "official-docs",
+        "antigravity",
+        "slash-commands",
+        "plan",
+        "boost",
+        "swarm",
+        "teamwork",
+        "run-workflow",
+        "automation"
+      ],
+      "trigger_summary": "依据 Google Antigravity 官方文档整理全站斜杠命令矩阵、/grill-me 与 /plan 规划流、/goal 与 /boost 深度执行、/run-workflow /swarm /teamwork 多智能体编排对比、/compact /learn 与定时自动化。",
+      "approx_tokens": 2304
+    },
+    {
+      "id": "raw-antigravity-permissions-and-sandbox",
+      "slug": "raw-antigravity-permissions-and-sandbox",
+      "path": "01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-permissions-and-sandbox.md",
+      "title": "Antigravity 官方指南：Agent 权限治理与 OS 原生终端沙箱",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-05",
+      "domains": [
+        "software-engineering",
+        "scientific-research",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini"
+      ],
+      "tags": [
+        "official-docs",
+        "antigravity",
+        "permissions",
+        "sandbox",
+        "security"
+      ],
+      "trigger_summary": "依据 Google Antigravity 官方文档整理 Deny/Ask/Allow 权限引擎优先级与七类 action(target) 语法、Shell 精确匹配防御边界、四档权限预设及 Linux/macOS/Windows OS 原生终端沙箱隔离机制。",
+      "approx_tokens": 1842
+    },
+    {
+      "id": "raw-antigravity-platform-and-models",
+      "slug": "raw-antigravity-platform-and-models",
+      "path": "01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-platform-and-models.md",
+      "title": "Antigravity 官方指南：平台形态选型、快速上手与模型策略",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-05",
+      "domains": [
+        "software-engineering",
+        "paper-learning",
+        "scientific-research",
+        "product-design",
+        "research-and-writing",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini",
+        "claude"
+      ],
+      "tags": [
+        "official-docs",
+        "antigravity",
+        "overview",
+        "getting-started",
+        "models",
+        "features"
+      ],
+      "trigger_summary": "依据 Google Antigravity 官方文档整理五大产品形态选型对比、安装与项目启动流程、核心平台能力支柱、模型矩阵与 Orchestrator 双模型协同策略。",
+      "approx_tokens": 2285
+    },
+    {
+      "id": "raw-antigravity-python-sdk",
+      "slug": "raw-antigravity-python-sdk",
+      "path": "01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-python-sdk.md",
+      "title": "Antigravity 官方指南：Python SDK 编程式 Agent、策略、工具与本地模型",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-05",
+      "domains": [
+        "software-engineering",
+        "scientific-research",
+        "data-analysis"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini",
+        "open-weights"
+      ],
+      "tags": [
+        "official-docs",
+        "antigravity",
+        "sdk",
+        "python",
+        "policies",
+        "subagents",
+        "local-models"
+      ],
+      "trigger_summary": "依据 Google Antigravity Python SDK 官方文档整理安装与 Gemini Enterprise 接入、Personas、内置/自定义工具与 MCP、声明式安全策略、Subagents、流式/Pydantic 结构化输出、生命周期钩子及 LiteRT/OpenAI 本地模型运行指南。",
+      "approx_tokens": 1285
+    },
+    {
+      "id": "raw-antigravity-remote-and-ssh",
+      "slug": "raw-antigravity-remote-and-ssh",
+      "path": "01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-remote-and-ssh.md",
+      "title": "Antigravity 官方指南：Remote Agents、Remote Control 与 SSH 远程开发",
+      "layer": "raw-sources",
+      "doc_type": "raw-source",
+      "status": "proven",
+      "confidence": "high",
+      "last_verified": "2026-12-05",
+      "domains": [
+        "software-engineering",
+        "scientific-research"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gemini"
+      ],
+      "tags": [
+        "official-docs",
+        "antigravity",
+        "remote-agents",
+        "remote-control",
+        "ssh"
+      ],
+      "trigger_summary": "依据 Google Antigravity 官方文档整理 Remote Agents 云端托管、Remote Control 跨设备控制本地会话、App Connect over SSH 远程主机开发三大远程方案对比、环境凭据安全与排查指引。",
+      "approx_tokens": 1466
+    },
+    {
       "id": "raw-google-antigravity-and-gemini-guide",
       "slug": "raw-google-antigravity-and-gemini-guide",
       "path": "01-raw-sources/official-guides/google/raw-google-antigravity-and-gemini-guide.md",
@@ -222,7 +629,7 @@
       "doc_type": "raw-source",
       "status": "proven",
       "confidence": "high",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-05",
       "domains": [
         "software-engineering",
         "paper-learning",
@@ -246,7 +653,7 @@
         "long-context"
       ],
       "trigger_summary": "汇总 Google Antigravity 官方文档 Sitemap（llms.txt）、Gemini 长上下文与多模态开发指南及 NotebookLM 官方文档指针。",
-      "approx_tokens": 394
+      "approx_tokens": 659
     },
     {
       "id": "raw-openai-codex-and-reasoning-guide",
@@ -696,7 +1103,7 @@
         "official-docs"
       ],
       "trigger_summary": "依据 Google Antigravity 官方文档与大仓上下文工程实践，规范中大规模代码库中的四层渐进式项目认知架构、多 AI 工具文件只读隔离与三重零污染守护，以及四级定期增量防漂移更新闭环。",
-      "approx_tokens": 3935
+      "approx_tokens": 4762
     },
     {
       "id": "antigravity-overview-and-setup",

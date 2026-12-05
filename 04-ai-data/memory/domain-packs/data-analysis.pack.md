@@ -22,8 +22,8 @@
 
 ## 权威溯源锚点 (`01-raw-sources/`)
 - `raw-anthropic-claude-code-guide` (`01-raw-sources/official-guides/anthropic/raw-anthropic-claude-code-guide.md`)
-- `raw-openai-codex-and-reasoning-guide` (`01-raw-sources/official-guides/openai/raw-openai-codex-and-reasoning-guide.md`)
-- `raw-google-antigravity-and-gemini-guide` (`01-raw-sources/official-guides/google/raw-google-antigravity-and-gemini-guide.md`)
+- `raw-antigravity-cli-best-practices` (`01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-cli-best-practices.md`)
+- `raw-antigravity-permissions-and-sandbox` (`01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-permissions-and-sandbox.md`)
 
 ## 高频避坑铁律
 - [playbook-data-analysis] 直接把 500 行 CSV 粘贴进聊天框让模型“总结趋势并计算同比增长率”（极易出现计算错误和行对齐幻觉）。

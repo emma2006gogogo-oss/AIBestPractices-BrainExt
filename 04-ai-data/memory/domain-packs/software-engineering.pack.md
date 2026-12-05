@@ -24,9 +24,9 @@
 - `skill-kb-steward` (`03-reusable-assets/skills/kb-steward/SKILL.md`): 知识库日常维护专用 Skill，覆盖口述记入 Inbox、提炼晋升、过期废弃、为新项目生成定制 AGENTS.md 及重编 04-ai-data。
 
 ## 权威溯源锚点 (`01-raw-sources/`)
+- `raw-antigravity-migration-guides` (`01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-migration-guides.md`)
+- `raw-antigravity-remote-and-ssh` (`01-raw-sources/official-guides/antigravity/official-docs/raw-antigravity-remote-and-ssh.md`)
 - `raw-anthropic-claude-code-guide` (`01-raw-sources/official-guides/anthropic/raw-anthropic-claude-code-guide.md`)
-- `raw-openai-codex-and-reasoning-guide` (`01-raw-sources/official-guides/openai/raw-openai-codex-and-reasoning-guide.md`)
-- `raw-google-antigravity-and-gemini-guide` (`01-raw-sources/official-guides/google/raw-google-antigravity-and-gemini-guide.md`)
 
 ## 高频避坑铁律
 - [playbook-software-engineering] 用单一模型“自写自审”，导致隐藏的边界假设共振漏网（见 [[case-cross-model-code-review|跨模型代码审计战例]]）。
